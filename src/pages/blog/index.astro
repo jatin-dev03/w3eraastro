@@ -1,0 +1,121 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SiteHeader from '../../components/layout/SiteHeader.astro';
+import SiteFooter from '../../components/layout/SiteFooter.astro';
+import { getBlogListing } from '../../features/blog/data-access/blog-readers';
+
+const listing = getBlogListing(1);
+const meta = listing.meta;
+---
+<BaseLayout
+  title={meta?.title || 'W3era Blog – SEO, SEM, Google Ads & Strategy Insights'}
+  description={meta?.description || 'Explore expert SEO, SEM, Google Ads, Local SEO, and digital marketing insights from W3Era.'}
+  meta={meta}
+  bodyClass="w3-v2-root"
+>
+  <SiteHeader />
+  <main id="main-content" class="bg-white">
+    <section class="w3-v2-hero-bg border-b border-slate-100 py-12 sm:py-16">
+      <div class="w3-v2-container">
+        <nav aria-label="Breadcrumb" class="mb-4 flex items-center gap-2 text-xs sm:text-sm text-[#535353]">
+          <a href="/" class="text-[#1090D0] hover:underline font-medium">Home</a>
+          <span aria-hidden="true">/</span>
+          <span class="font-medium text-[#333333]">Blog</span>
+        </nav>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#100E2E] tracking-tight max-w-3xl">
+          Drive Growth with Expert Search Marketing Insights
+        </h1>
+        <p class="mt-3 text-base sm:text-lg text-[#535353] max-w-2xl">
+          Actionable guides on Technical SEO, Local Search, Google Ads, Content Strategy, and AI Search ({listing.count} published articles).
+        </p>
+
+        <div class="mt-6 flex flex-wrap gap-2">
+          {listing.categories.map((cat) => (
+            <a
+              href={`/blog/${cat.category_slug}/`}
+              class="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-xs sm:text-sm font-semibold text-[#100E2E] hover:border-[#1090D0] hover:text-[#1090D0] transition-colors"
+            >
+              <span>{cat.name}</span>
+              <span class="text-[#7E8287]">({cat.count})</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12 sm:py-16">
+      <div class="w3-v2-container">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {listing.blogs.map((post) => (
+            <article class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col justify-between">
+              <div>
+                {post.image && (
+                  <a href={`/blog/${post.category.category_slug}/${post.slug_link}/`} class="block aspect-[16/9] bg-slate-100 overflow-hidden">
+                    <img
+                      src={post.image}
+                      alt={post.image_alt || post.title}
+                      loading="lazy"
+                      class="h-full w-full object-cover hover:scale-105 transition-transform duration-300"
+                    />
+                  </a>
+                )}
+                <div class="p-6">
+                  <div class="flex items-center justify-between text-xs font-semibold">
+                    <a href={`/blog/${post.category.category_slug}/`} class="text-[#EF1649] hover:underline uppercase tracking-wide">
+                      {post.category.name}
+                    </a>
+                    <span class="text-[#7E8287]">{post.blog_date}</span>
+                  </div>
+                  <h2 class="mt-2.5 text-lg font-bold text-[#100E2E] leading-snug">
+                    <a href={`/blog/${post.category.category_slug}/${post.slug_link}/`} class="hover:text-[#1090D0]">
+                      {post.title}
+                    </a>
+                  </h2>
+                  {post.summary && (
+                    <p class="mt-2.5 text-sm text-[#535353] line-clamp-3">{post.summary}</p>
+                  )}
+                </div>
+              </div>
+              <div class="px-6 pb-5 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-[#7E8287]">
+                <span>{post.blog_author?.name || 'W3Era Editorial'}</span>
+                <a href={`/blog/${post.category.category_slug}/${post.slug_link}/`} class="font-semibold text-[#1090D0] hover:underline">
+                  Read Article →
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <nav aria-label="Blog pagination" class="mt-12 flex flex-wrap items-center justify-center gap-2">
+          <span class="rounded-lg bg-[#1090D0] px-3.5 py-2 text-sm font-semibold text-white">1</span>
+          {Array.from({ length: Math.min(8, listing.totalPages - 1) }, (_, i) => i + 2).map((p) => (
+            <a
+              href={`/blog/page/${p}/`}
+              class="rounded-lg border border-slate-200 px-3.5 py-2 text-sm font-semibold text-[#100E2E] hover:border-[#1090D0] hover:text-[#1090D0]"
+            >
+              {p}
+            </a>
+          ))}
+          {listing.totalPages > 9 && (
+            <>
+              <span class="px-2 text-slate-400">…</span>
+              <a
+                href={`/blog/page/${listing.totalPages}/`}
+                class="rounded-lg border border-slate-200 px-3.5 py-2 text-sm font-semibold text-[#100E2E] hover:border-[#1090D0] hover:text-[#1090D0]"
+              >
+                {listing.totalPages}
+              </a>
+            </>
+          )}
+          <a
+            href="/blog/page/2/"
+            class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-semibold text-[#1090D0] hover:border-[#1090D0]"
+          >
+            Next →
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+  <SiteFooter />
+</BaseLayout>

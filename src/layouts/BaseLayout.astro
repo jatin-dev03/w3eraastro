@@ -1,0 +1,142 @@
+---
+import '../styles/global.css';
+import { ANALYTICS_CONFIG } from '../config/analytics-config';
+import { SITE_CONFIG } from '../config/site-config';
+import GlobalFloatingActions from '../components/layout/GlobalFloatingActions.astro';
+
+interface Props {
+  title?: string;
+  description?: string;
+  canonical?: string;
+  noindex?: boolean;
+  meta?: Record<string, any> | null;
+  bodyClass?: string;
+}
+
+const {
+  title = 'W3era® | Performance Driven Digital Marketing Company',
+  description = 'W3Era helps businesses turn search visibility into measurable growth through SEO, Google Ads, Local SEO, and our proprietary WRanker platform.',
+  canonical,
+  noindex = false,
+  meta,
+  bodyClass = '',
+} = Astro.props;
+
+const pathname = Astro.url.pathname === '/' ? '/' : `/${Astro.url.pathname.replace(/^\/+|\/+$/g, '')}/`;
+const mainContentId = pathname === '/' ? 'v2-main-content' : 'main-content';
+const canonicalUrl = canonical ?? `${SITE_CONFIG.url}${pathname}`;
+const resolvedTitle = meta?.title || title;
+const resolvedDescription = meta?.description || description;
+const ogTitle = meta?.openGraph?.title || resolvedTitle;
+const ogDescription = meta?.openGraph?.description || resolvedDescription;
+const ogType = meta?.openGraph?.type || 'website';
+const ogImage = meta?.blog?.image || meta?.openGraph?.images?.[0]?.url || '';
+const twitterCard = meta?.twitter?.card || 'summary_large_image';
+const twitterTitle = meta?.twitter?.title || resolvedTitle;
+const twitterDescription = meta?.twitter?.description || resolvedDescription;
+const keywords = meta?.keywords || '';
+const scripts = Array.isArray(meta?.scripts) ? meta.scripts : [];
+const shouldNoIndex = noindex || meta?.robots?.index === false;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <link rel="preload" href="/fonts/geist-sans-variable.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+    <link rel="preload" href="/fonts/geist-serif-variable.woff2" as="font" type="font/woff2" crossorigin="anonymous" />
+    <title>{resolvedTitle}</title>
+    <meta name="description" content={resolvedDescription} />
+    {keywords && <meta name="keywords" content={keywords} />}
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={ogTitle} />
+    <meta property="og:description" content={ogDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content={meta?.openGraph?.siteName || 'W3Era'} />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta name="twitter:card" content={twitterCard} />
+    <meta name="twitter:title" content={twitterTitle} />
+    <meta name="twitter:description" content={twitterDescription} />
+    {ogImage && <meta name="twitter:image" content={ogImage} />}
+    {shouldNoIndex
+      ? <meta name="robots" content="noindex, follow" />
+      : <meta name="robots" content="index, follow" />}
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
+    <link rel="preconnect" href="https://www.google-analytics.com" />
+    <link rel="icon" type="image/png" href="https://www.w3era.com/media/metadata/Icon-W3era.png" sizes="32x32" />
+    <link rel="icon" type="image/png" href="https://www.w3era.com/media/metadata/Icon-W3era.png" sizes="192x192" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="https://www.w3era.com/media/metadata/Icon-W3era_6HfkRmS.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="google-site-verification" content="ZGKRQAh5oMkK8yeCtO_Ga5pb-HCwcV0JqzDQWtmobFg" />
+    <script is:inline define:vars={{ gtmId: ANALYTICS_CONFIG.gtmId, ga4Id: ANALYTICS_CONFIG.ga4Id, metaPixelId: ANALYTICS_CONFIG.metaPixelId }}>
+      // TrackingParamsCleaner: clean UTM/gclid/fbclid after capture
+      (function () {
+        try {
+          var url = new URL(window.location.href);
+          var params = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid'];
+          var changed = false;
+          params.forEach(function (p) { if (url.searchParams.has(p)) { url.searchParams.delete(p); changed = true; } });
+          if (changed) window.history.replaceState({}, '', url.pathname + (url.search || '') + url.hash);
+        } catch (e) {}
+      })();
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+      window.gtag('set', 'linker', { domains: ['www.w3era.com'] });
+      window.gtag('set', 'developer_id.dZTNiMT', true);
+      (function(w,d,s,l,i){
+        w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+        var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+        j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+        f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer',gtmId);
+      window.gtag('js', new Date());
+      window.gtag('config', ga4Id);
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      window.fbq('init', metaPixelId);
+      window.fbq('track', 'PageView');
+    </script>
+    {scripts.map((script: any) =>
+      script?.content ? (
+        <script
+          is:inline
+          type="application/ld+json"
+          set:html={typeof script.content === 'string' ? script.content : JSON.stringify(script.content)}
+        />
+      ) : null
+    )}
+    <slot name="head" />
+  </head>
+  <body class={bodyClass}>
+    <a
+      href={`#${mainContentId}`}
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:bg-[#1090D0] focus:text-white focus:rounded-lg focus:font-semibold"
+    >
+      Skip to main content
+    </a>
+    <noscript>
+      <iframe
+        src={`https://www.googletagmanager.com/ns.html?id=${ANALYTICS_CONFIG.gtmId}`}
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"
+      ></iframe>
+    </noscript>
+    <slot />
+    <GlobalFloatingActions />
+    <noscript>
+      <img
+        alt=""
+        height="1"
+        width="1"
+        style="display:none"
+        src={`https://www.facebook.com/tr?id=${ANALYTICS_CONFIG.metaPixelId}&ev=PageView&noscript=1`}
+      />
+    </noscript>
+  </body>
+</html>

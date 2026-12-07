@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SiteHeader from '../../components/layout/SiteHeader.astro';
+import SiteFooter from '../../components/layout/SiteFooter.astro';
+import { getAuthorDetails } from '../../features/blog/data-access/blog-readers';
+import { readMeta, readRouteManifest } from '../../lib/static-data';
+
+export function getStaticPaths() {
+  const manifest = readRouteManifest();
+  return (manifest.authorSlugs || []).map((slug) => ({
+    params: { slug },
+  }));
+}
+
+const { slug } = Astro.params as { slug: string };
+const author = getAuthorDetails(slug);
+const formattedName = slug.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+const resolvedAuthor = author ?? {
+  name: formattedName,
+  slug,
+  designation: 'SEO & Digital Marketing Contributor',
+  description: `Articles and search marketing insights contributed by ${formattedName} at W3Era.`,
+  blogs: [],
+};
+const meta = resolvedAuthor.seo_meta ?? readMeta(`authors/${slug}`);
+---
+<BaseLayout
+  title={meta?.title || `${resolvedAuthor.name} | W3era Author`}
+  description={meta?.description || `Explore articles by ${resolvedAuthor.name} on W3Era.`}
+  meta={meta}
+  bodyClass="w3-v2-root"
+>
+  <SiteHeader />
+  <main id="main-content" class="bg-white py-12 sm:py-16">
+    <div class="w3-v2-container">
+      <nav aria-label="Breadcrumb" class="mb-6 flex items-center gap-2 text-xs sm:text-sm text-[#535353]">
+        <a href="/" class="text-[#1090D0] hover:underline font-medium">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/authors/" class="text-[#1090D0] hover:underline font-medium">Authors</a>
+        <span aria-hidden="true">/</span>
+        <span class="font-medium text-[#333333]">{resolvedAuthor.name}</span>
+      </nav>
+
+      <div class="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6 sm:p-8 mb-10">
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-[#100E2E]">{resolvedAuthor.name}</h1>
+        {resolvedAuthor.designation && (
+          <p class="mt-1 text-sm font-semibold text-[#1090D0]">{resolvedAuthor.designation}</p>
+        )}
+        {resolvedAuthor.description && (
+          <div class="mt-4 text-base text-[#535353] max-w-3xl" set:html={resolvedAuthor.description} />
+        )}
+      </div>
+
+      {resolvedAuthor.blogs?.length > 0 && (
+        <div>
+          <h2 class="text-2xl font-bold text-[#100E2E] mb-6">
+            Articles by {resolvedAuthor.name} ({resolvedAuthor.blogs.length})
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {resolvedAuthor.blogs.slice(0, 24).map((post: any) => {
+              const catSlug = post.category?.category_slug || 'seo';
+              return (
+                <article class="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                  <span class="text-xs font-bold uppercase text-[#EF1649]">{post.category?.name || catSlug}</span>
+                  <h3 class="mt-2 text-base font-bold text-[#100E2E]">
+                    <a href={`/blog/${catSlug}/${post.slug_link}/`} class="hover:text-[#1090D0]">
+                      {post.title}
+                    </a>
+                  </h3>
+                  {post.blog_date && <p class="mt-2 text-xs text-[#7E8287]">{post.blog_date}</p>}
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      )}
+    </div>
+  </main>
+  <SiteFooter />
+</BaseLayout>

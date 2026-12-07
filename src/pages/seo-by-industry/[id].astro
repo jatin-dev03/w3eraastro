@@ -1,0 +1,130 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SiteHeader from '../../components/layout/SiteHeader.astro';
+import SiteFooter from '../../components/layout/SiteFooter.astro';
+import '../../components/shared/pages/ServiceV2/serviceV2.css';
+import ServiceHero from '../../features/services/components/sections/ServiceHero.astro';
+import HomeClosingCtaSection from '../../features/home/components/HomeClosingCtaSection.astro';
+import { getIndustryBySlug } from '../../features/services/data-access/service-readers';
+import { readRouteManifest, stripHtml } from '../../lib/static-data';
+import { htmlContent } from '../../lib/utilities/html';
+
+export function getStaticPaths() {
+  const manifest = readRouteManifest();
+  return (manifest.industryIds || []).map((id) => ({
+    params: { id },
+  }));
+}
+
+const { id } = Astro.params as { id: string };
+const industry = getIndustryBySlug(id);
+const data = industry?.data || {};
+const title = data?.banner_title || data?.title || `${id.replace(/-/g, ' ')} SEO Services`;
+const label = (id || title).replace(/-/g, ' ');
+const breadcrumbs = [
+  { label: 'SEO by Industry', href: '/seo-by-industry/' },
+  { label },
+];
+const industryHighlights = [
+  'High-Intent Industry Keyword Mapping',
+  'Technical & Local Search Optimization',
+  'Conversion-Focused Landing Copy',
+  'Transparent WRanker Performance Tracking',
+];
+---
+<BaseLayout
+  title={industry?.meta?.title || title}
+  description={industry?.meta?.description}
+  meta={industry?.meta}
+  noindex={!industry}
+  bodyClass="w3-v2-root"
+>
+  <SiteHeader />
+  <main id="main-content">
+    <div class="w3-svc-root">
+      <ServiceHero
+        title={title}
+        description={data?.banner_description}
+        badgeText="Industry-Specific SEO Strategy"
+        primaryLabel={data?.link_text || 'Get a Free Quote'}
+        primaryHref="#service-proposal-form"
+        secondaryLabel="All Industries"
+        secondaryHref="/seo-by-industry/"
+        breadcrumbs={breadcrumbs}
+      />
+
+      {(data?.title || data?.description || data?.image) && (
+        <section class="bg-white py-14 sm:py-16 border-b border-slate-100">
+          <div class="w3-svc-container">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+              <div class={data?.image ? 'lg:col-span-7' : 'lg:col-span-10'}>
+                {data?.title && (
+                  <h2 class="text-[26px] sm:text-[34px] font-bold text-[#333333] tracking-tight leading-[1.18]">
+                    {data.title}
+                  </h2>
+                )}
+                {data?.description ? (
+                  <div
+                    class="w3-svc-prose mt-4"
+                    set:html={htmlContent(data.description).__html}
+                  />
+                ) : (
+                  <p class="mt-4 text-base text-[#535353] leading-relaxed max-w-[62ch]">
+                    {stripHtml(data?.banner_description)}
+                  </p>
+                )}
+
+                <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {industryHighlights.map((item) => (
+                    <div class="flex items-center gap-2 text-sm font-medium text-[#333333]">
+                      <svg class="w-4 h-4 text-[#1090D0] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                        <path d="m9 11 3 3L22 4" />
+                      </svg>
+                      <span>{item}</span>
+                    </div>
+                  ))}
+                </div>
+
+                <div class="mt-7 flex flex-wrap gap-3">
+                  <a
+                    href="/get-a-free-quote/"
+                    class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-[#DA103F] hover:bg-[#b80d34] text-white font-semibold text-sm transition-colors"
+                  >
+                    <span>Request Custom Industry Strategy</span>
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </a>
+                  <a
+                    href="/seo/pricing/seo-packages/"
+                    class="inline-flex items-center gap-2 px-5 py-3 rounded-lg border border-slate-300 hover:border-[#1090D0] text-[#333333] hover:text-[#1090D0] font-semibold text-sm transition-colors"
+                  >
+                    <span>View SEO Packages</span>
+                  </a>
+                </div>
+              </div>
+
+              {data?.image && (
+                <div class="lg:col-span-5">
+                  <div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden border border-slate-200 bg-[#F8FAFC] shadow-[0_10px_30px_rgba(16,14,46,0.05)]">
+                    <img
+                      src={data.image}
+                      alt={data.image_alt || title}
+                      loading="lazy"
+                      class="absolute inset-0 h-full w-full object-cover"
+                    />
+                  </div>
+                </div>
+              )}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <HomeClosingCtaSection />
+    </div>
+  </main>
+  <SiteFooter />
+</BaseLayout>

@@ -1,0 +1,143 @@
+{
+  "recent_blogs": [
+    {
+      "id": 833,
+      "title": "Google Clarifies AEO & GEO for AI Search: You Need to Know Everything",
+      "slug_link": "google-clarifies-aeo-and-geo-ai-search-era",
+      "blog_date": "2026-12-04",
+      "image": "https://www.w3era.com/media/images/W3Era-AEO-GEO-AI-Search-Feature-Image.webp",
+      "image_alt": "Google Clarifies AEO & GEO for AI Search",
+      "category": {
+        "category_slug": "artificial-intelligence",
+        "name": "Artificial Intelligence"
+      }
+    },
+    {
+      "id": 1277,
+      "title": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "slug_link": "forum-posting-sites-list",
+      "blog_date": "2026-11-28",
+      "image": "https://www.w3era.com/media/images/Forum_Posting_Sites_List_for_SEO_2027_High-Authority_Forum_Submission_Sites_1.webp",
+      "image_alt": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "category": {
+        "category_slug": "seo",
+        "name": "SEO"
+      }
+    },
+    {
+      "id": 1636,
+      "title": "How to Choose Your Next Service Area Using Search Demand and Booked Jobs",
+      "slug_link": "how-to-choose-your-next-service-area",
+      "blog_date": "2026-11-25",
+      "image": "https://www.w3era.com/media/images/how-to-choose-your-next-service-area.webp",
+      "image_alt": "How to Choose a Service Area for Your Business",
+      "category": {
+        "category_slug": "seo",
+        "name": "SEO"
+      }
+    },
+    {
+      "id": 752,
+      "title": "Voice Search Optimisation: How UK Businesses Can Get Found When Customers Search by Voice",
+      "slug_link": "voice-search-optimisation-guide-for-uk-businesses",
+      "blog_date": "2026-11-24",
+      "image": "https://www.w3era.com/media/images/Voice_Search_Optimisation_-_How_UK_Businesses_Can_Get_Found_When_Customers_Searc_Khs96TL.webp",
+      "image_alt": "Voice Search Optimisation: How UK Businesses Can Get Found When Customers Search by Voice",
+      "category": {
+        "category_slug": "local-seo",
+        "name": "Local Seo"
+      }
+    },
+    {
+      "id": 767,
+      "title": "3 Common SEO Mistakes UK Businesses Need to Avoid in 2027",
+      "slug_link": "common-seo-mistakes-uk-businesses-make",
+      "blog_date": "2026-11-21",
+      "image": "https://www.w3era.com/media/images/w3era_common_seo_mistakes_creative_feature_1024x462.webp",
+      "image_alt": "3 Common SEO Mistakes UK Businesses Need to Avoid in 2027",
+      "category": {
+        "category_slug": "seo",
+        "name": "SEO"
+      }
+    },
+    {
+      "id": 1635,
+      "title": "Multi-Location SEO for US Businesses: How to Audit and Prioritise Each Location",
+      "slug_link": "multi-location-seo-for-us-businesses",
+      "blog_date": "2026-11-19",
+      "image": "https://www.w3era.com/media/images/multi-location-seo-for-us-businesses.webp",
+      "image_alt": "Multi-Location SEO for US Businesses",
+      "category": {
+        "category_slug": "local-seo",
+        "name": "Local Seo"
+      }
+    }
+  ],
+  "category": [
+    {
+      "id": 9,
+      "name": "SEO",
+      "category_slug": "seo"
+    },
+    {
+      "id": 10,
+      "name": "PPC",
+      "category_slug": "ppc"
+    },
+    {
+      "id": 13,
+      "name": "Website Development",
+      "category_slug": "website-development"
+    },
+    {
+      "id": 14,
+      "name": "Performance Marketing",
+      "category_slug": "performance-marketing"
+    },
+    {
+      "id": 16,
+      "name": "Artificial Intelligence",
+      "category_slug": "artificial-intelligence"
+    },
+    {
+      "id": 19,
+      "name": "Content Marketing",
+      "category_slug": "content-marketing"
+    },
+    {
+      "id": 20,
+      "name": "Google Analytics",
+      "category_slug": "google-analytics"
+    },
+    {
+      "id": 24,
+      "name": "Guest Post",
+      "category_slug": "guest-post"
+    },
+    {
+      "id": 26,
+      "name": "Local Seo",
+      "category_slug": "local-seo"
+    },
+    {
+      "id": 28,
+      "name": "Reputation Management",
+      "category_slug": "reputation-management"
+    },
+    {
+      "id": 31,
+      "name": "Youtube",
+      "category_slug": "youtube"
+    },
+    {
+      "id": 33,
+      "name": "SEM",
+      "category_slug": "sem"
+    },
+    {
+      "id": 39,
+      "name": "PR",
+      "category_slug": "pr"
+    }
+  ]
+}

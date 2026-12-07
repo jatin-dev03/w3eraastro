@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SiteHeader from '../../components/layout/SiteHeader.astro';
+import SiteFooter from '../../components/layout/SiteFooter.astro';
+import '../../components/shared/pages/ServiceV2/serviceV2.css';
+import DisciplineServicePage from '../../features/services/components/families/DisciplineServicePage.astro';
+import StandardServicePage from '../../features/services/components/families/StandardServicePage.astro';
+import ServiceHero from '../../features/services/components/sections/ServiceHero.astro';
+import ClientTrustSection from '../../features/home/components/ClientTrustSection.astro';
+import HomeClosingCtaSection from '../../features/home/components/HomeClosingCtaSection.astro';
+import { getServiceBySlug } from '../../features/services/data-access/service-readers';
+import { readMeta } from '../../lib/static-data';
+
+const service = getServiceBySlug('local-seo/services');
+const meta = service?.meta ?? readMeta('local-seo/services');
+---
+<BaseLayout
+  title={meta?.title || 'Local SEO Services & Consulting | W3era'}
+  description={meta?.description || 'W3era provides Local SEO services that improve Google Business Profile visibility, Google Maps rankings, and local search performance.'}
+  meta={meta}
+  bodyClass="w3-v2-root"
+>
+  <SiteHeader />
+  <main id="main-content" class="w3-svc-root">
+    {service ? (
+      service.profile?.family === 'discipline' ? (
+        <DisciplineServicePage service={service} />
+      ) : (
+        <StandardServicePage service={service} />
+      )
+    ) : (
+      <>
+        <ServiceHero
+          title="Local SEO Services That Grow Your Local Visibility"
+          description="Dominate Google Maps, local search results, and multi-location discovery with W3Era’s Google Business Profile, citation, and local landing page experts."
+          badgeText="Local SEO & Google Maps Specialists"
+          primaryLabel="Get a Free Audit"
+          primaryHref="/get-a-free-quote/"
+          secondaryLabel="View Local SEO Plans"
+          secondaryHref="/seo/pricing/local-seo-packages/"
+          trustPoints={['3X More Local Visibility', 'Google Business Profile Experts', '50+ Countries Served']}
+        />
+        <ClientTrustSection showHeader={false} />
+        <HomeClosingCtaSection />
+      </>
+    )}
+  </main>
+  <SiteFooter />
+</BaseLayout>

@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/layout/SiteHeader.astro';
+import SiteFooter from '../components/layout/SiteFooter.astro';
+import { SITE_CONFIG } from '../config/site-config';
+import { readMeta } from '../lib/static-data';
+
+const meta = readMeta('get-a-free-quote');
+---
+<BaseLayout
+  title={meta?.title || 'Get a Free Quote | W3era Digital Marketing'}
+  description={meta?.description || 'Request a custom SEO, Google Ads, or Web Development quote from W3era.'}
+  meta={meta}
+  bodyClass="w3-v2-root"
+>
+  <SiteHeader />
+  <main id="main-content" class="bg-white py-12 sm:py-16">
+    <div class="w3-v2-container max-w-4xl">
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-[#100E2E] tracking-tight">Get a Free Growth Quote</h1>
+      <p class="mt-3 text-base text-[#535353]">
+        Share your website URL and target goals directly with our strategy team. No automated form submission is executed in static mode—use the direct links below to start your proposal.
+      </p>
+
+      <div class="mt-8 rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6 sm:p-8 space-y-4">
+        <a
+          href={`mailto:sales@w3era.com?subject=${encodeURIComponent('Free Quote Request — W3Era')}`}
+          class="inline-flex items-center justify-center rounded-lg bg-[#DA103F] hover:bg-[#b80d34] px-6 py-3.5 text-base font-semibold text-white transition-colors"
+        >
+          Email sales@w3era.com for a Custom Quote →
+        </a>
+        <div class="text-sm text-[#535353]">
+          Or call <a href={`tel:${SITE_CONFIG.phone.replace(/[^+\d]/g, '')}`} class="font-semibold text-[#1090D0] hover:underline">{SITE_CONFIG.phone}</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <SiteFooter />
+</BaseLayout>

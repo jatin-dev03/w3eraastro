@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/layout/SiteHeader.astro';
+import SiteFooter from '../components/layout/SiteFooter.astro';
+import { SITE_CONFIG } from '../config/site-config';
+import { readMeta } from '../lib/static-data';
+
+const meta = readMeta('contact-us');
+---
+<BaseLayout
+  title={meta?.title || 'Contact W3era | Get in Touch with Our Search Marketing Team'}
+  description={meta?.description || 'Contact W3era for SEO, Google Ads, Local SEO, and Web Development inquiries.'}
+  meta={meta}
+  bodyClass="w3-v2-root"
+>
+  <SiteHeader />
+  <main id="main-content" class="bg-white py-12 sm:py-16">
+    <div class="w3-v2-container max-w-5xl">
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-[#100E2E] tracking-tight">Contact W3Era</h1>
+      <p class="mt-3 text-base text-[#535353] max-w-2xl">
+        Reach out directly to our sales, partnerships, or support teams. Because this site is pure static HTML without a backend form server, please use our direct contact channels below.
+      </p>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6">
+          <p class="text-xs font-bold uppercase tracking-wide text-[#1090D0]">Sales &amp; Proposals</p>
+          <h2 class="mt-2 text-lg font-bold text-[#100E2E]">Email Us</h2>
+          <a href="mailto:sales@w3era.com" class="mt-3 inline-block font-semibold text-[#1090D0] hover:underline">
+            sales@w3era.com
+          </a>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6">
+          <p class="text-xs font-bold uppercase tracking-wide text-[#EF1649]">Speak With Us</p>
+          <h2 class="mt-2 text-lg font-bold text-[#100E2E]">Call Directly</h2>
+          <a href={`tel:${SITE_CONFIG.phone.replace(/[^+\d]/g, '')}`} class="mt-3 inline-block font-semibold text-[#100E2E] hover:text-[#1090D0]">
+            {SITE_CONFIG.phone}
+          </a>
+        </div>
+        <div class="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6">
+          <p class="text-xs font-bold uppercase tracking-wide text-[#25D366]">Instant Chat</p>
+          <h2 class="mt-2 text-lg font-bold text-[#100E2E]">WhatsApp</h2>
+          <a href={SITE_CONFIG.whatsappUrl} target="_blank" rel="noopener noreferrer" class="mt-3 inline-block font-semibold text-[#045E8B] hover:underline">
+            Chat on WhatsApp →
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <SiteFooter />
+</BaseLayout>

@@ -1,0 +1,33 @@
+---
+import { SITE_CONFIG } from '../../../config/site-config';
+---
+<section class="bg-[#1090D0] text-white py-14 sm:py-16">
+  <div class="w3-v2-container flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+    <div class="max-w-2xl">
+      <p class="text-xs font-bold uppercase tracking-wider text-white/85">
+        Ready to Scale Your Search Growth?
+      </p>
+      <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+        Turn Organic &amp; Paid Search Into a Predictable Revenue Channel
+      </h2>
+      <p class="mt-2 text-sm sm:text-base text-white/90 leading-relaxed">
+        Get a tailored SEO &amp; growth roadmap built by W3Era’s senior strategists—backed by 15+ years of execution.
+      </p>
+    </div>
+    <div class="flex flex-wrap items-center gap-3 shrink-0">
+      <a
+        href="/get-a-free-quote/"
+        class="inline-flex items-center justify-center gap-2 rounded-lg bg-[#DA103F] hover:bg-[#b80d34] px-6 py-3.5 text-sm sm:text-base font-semibold text-white transition-colors shadow-sm"
+      >
+        <span>Get a Free Quote</span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a
+        href={`tel:${SITE_CONFIG.phone.replace(/[^+\d]/g, '')}`}
+        class="inline-flex items-center justify-center rounded-lg bg-white text-[#045E8B] hover:bg-[#F1F8FC] px-5 py-3.5 text-sm sm:text-base font-semibold transition-colors"
+      >
+        <span>Call {SITE_CONFIG.phone}</span>
+      </a>
+    </div>
+  </div>
+</section>

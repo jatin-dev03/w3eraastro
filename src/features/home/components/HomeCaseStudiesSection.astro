@@ -1,0 +1,53 @@
+---
+interface Props {
+  provenResults?: any[];
+}
+const { provenResults = [] } = Astro.props;
+const items = Array.isArray(provenResults) ? provenResults.slice(0, 3) : [];
+---
+{items.length > 0 && (
+  <section class="bg-white py-14 sm:py-20 border-b border-slate-100">
+    <div class="w3-v2-container">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="inline-flex items-center px-3 py-1 rounded-full bg-[#FEF1F4] text-[#EF1649] text-xs font-semibold uppercase tracking-wide">
+            Proven Client Impact
+          </span>
+          <h2 class="mt-3 text-2xl sm:text-3xl font-bold text-[#100E2E] tracking-tight">
+            Verified Results Across Global Industries
+          </h2>
+        </div>
+        <a href="/case-studies/" class="text-sm font-semibold text-[#1090D0] hover:underline shrink-0">
+          View All Case Studies →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {items.map((cs: any) => (
+          <article class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col justify-between">
+            {cs.image && (
+              <div class="aspect-[16/10] bg-slate-50 overflow-hidden border-b border-slate-100">
+                <img src={cs.image} alt={cs.image_alt || cs.title || 'W3Era Case Study'} loading="lazy" class="h-full w-full object-cover" />
+              </div>
+            )}
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-bold text-[#100E2E]">{cs.title || cs.name}</h3>
+                {cs.description && (
+                  <p class="mt-2 text-sm text-[#535353] line-clamp-3">{String(cs.description).replace(/<[^>]+>/g, ' ')}</p>
+                )}
+              </div>
+              <a
+                href={cs.slug ? `/case-studies/${String(cs.slug).replace(/^\/+|\/+$/g, '')}/` : '/case-studies/'}
+                class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1090D0] hover:underline"
+              >
+                <span>Read Case Study</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+)}

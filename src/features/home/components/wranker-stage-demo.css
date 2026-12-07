@@ -1,0 +1,651 @@
+/*
+ * WRanker SEO Product Demo — StageShow styles
+ *
+ * Scope: every selector is under .wr-stage (the Stage className) so nothing leaks.
+ * @keyframes are outside the scope rule as required by the craft recipe.
+ *
+ * Framing:
+ *   Wide (720×400): the window reserves a quiet 146px right margin. The
+ *   268px satellite straddles its right edge and stays inside the stage.
+ *   Compact (358×440): the audit window and history card stack with a gutter.
+ *
+ *   One gutter = 24px (wide) / 10px (compact); used for all edge insets.
+ *
+ * Satellite — Position History:
+ *   Wide: x=414, width=268; the card straddles the window edge at x=560.
+ *   Compact: x=10, y=272, below the 338×252 audit window.
+ *
+ * "The stage is the shot." No plate or well around the stage.
+ * The .ss-stage background IS the marketing ground.
+ */
+
+/* ─────────────────────────────────────────────────────────────────────────── */
+/* Shell                                                                        */
+/* ─────────────────────────────────────────────────────────────────────────── */
+
+.wr-demo-shell {
+  width: 100%;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────── */
+/* Stage canvas — this is the ground, no plate above it                         */
+/* ─────────────────────────────────────────────────────────────────────────── */
+
+.wr-stage .ss-stage {
+  background: linear-gradient(155deg, #EAF4FB 0%, #DCF0F8 100%);
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────── */
+/* Main window — corner bleed positioning                                       */
+/* ─────────────────────────────────────────────────────────────────────────── */
+
+.wr-stage .wr-window {
+  position: absolute;
+  top: 16px;
+  left: 24px;
+  width: 536px;
+  height: 420px;
+  /* Hero shadow — the one shadow for the page's hero window */
+  box-shadow: var(--ss-shadow-hero);
+}
+
+.wr-stage .ss-stage[data-layout="compact"] .wr-window {
+  top: 90px;
+  left: 16px;
+  width: 326px;
+  height: 260px;
+}
+
+/* Window body: flex column, all content visible inside the visible portion */
+.wr-stage .wr-window-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 146px 10px 16px;
+  background: #fff;
+  /* Fill the full window height — the stage crops the bottom */
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.wr-stage .ss-stage[data-layout="compact"] .wr-window-body {
+  padding: 8px 10px;
+  gap: 3px;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────── */
+/* Header row                                                                   */
+/* ─────────────────────────────────────────────────────────────────────────── */
+
+.wr-stage .wr-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.wr-stage .wr-crawl-btn {
+  flex-shrink: 0;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────── */
+/* Section heading                                                              */
+/* ─────────────────────────────────────────────────────────────────────────── */
+
+.wr-stage .wr-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.wr-stage .wr-section-head > div:first-child {
+  min-width: 0;
+  padding-left: 6px;
+}
+
+.wr-stage .ss-stage[data-layout="compact"] .wr-section-head {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.wr-stage .wr-section-title {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ss-text-strong);
+  line-height: 1.3;
+}
+
+.wr-stage .wr-section-sub {
+  display: block;
+  font-size: 11.5px;
+  color: var(--ss-text-faint);
+  margin-top: 2px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.wr-stage .wr-section-pages {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.wr-stage .wr-section-badges {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────── */
+/* KPI strip                                                                    */
+/* ─────────────────────────────────────────────────────────────────────────── */
+
+.wr-stage .wr-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.wr-stage .wr-kpi-strip[data-compact] {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.wr-stage .wr-kpi {
+  border: 1px solid var(--ss-line);
+  border-radius: var(--ss-radius-md);
+  padding: 6px;
+  background: var(--ss-canvas);
+}
+
+.wr-stage .wr-kpi-label {
+  display: block;
+  font-size: 11.5px;
+  color: var(--ss-text);
+  line-height: 1.3;
+}
+
+.wr-stage .wr-kpi-value {
+  display: block;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-top: 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────── */
+/* Lower section — chart + breakdown                                            */
+/* ─────────────────────────────────────────────────────────────────────────── */
+
+.wr-stage .wr-lower {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.wr-stage .wr-lower[data-compact] {
+  grid-template-columns: 1fr;
+}
+
+.wr-stage .ss-stage[data-layout="compact"] .wr-section-badges,
+.wr-stage .ss-stage[data-layout="compact"] .wr-lower {
+  display: none;
+}
+
+.wr-stage .wr-compact-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px;
+  border: 1px solid var(--ss-line);
+  border-radius: var(--ss-radius-lg);
+  background: #fff;
+}
+
+.wr-stage .ss-stage[data-layout="compact"] .wr-compact-summary {
+  position: absolute;
+  top: 330px;
+  left: 16px;
+  width: 326px;
+  box-sizing: border-box;
+}
+
+.wr-stage .wr-compact-chart {
+  border: 1px solid var(--ss-line);
+  border-radius: var(--ss-radius-lg);
+  padding: 8px;
+  background: #fff;
+}
+
+.wr-stage .wr-compact-chart-label {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ss-text-strong);
+  margin-bottom: 4px;
+}
+
+.wr-stage .wr-compact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 16px;
+}
+
+.wr-stage .wr-compact-label {
+  font-size: 11.5px;
+  color: var(--ss-text-faint);
+}
+
+.wr-stage .wr-compact-value {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ss-text-strong);
+  text-align: right;
+}
+
+.wr-stage .wr-compact-delta {
+  font-size: 11px;
+  color: #059669;
+}
+
+.wr-stage .wr-chart-panel,
+.wr-stage .wr-breakdown-panel {
+  border: 1px solid var(--ss-line);
+  border-radius: var(--ss-radius-lg);
+  padding: 12px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow: hidden;
+}
+
+.wr-stage .wr-chart-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.wr-stage .wr-panel-label {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ss-text-strong);
+}
+
+.wr-stage .wr-panel-meta {
+  display: block;
+  font-size: 11.5px;
+  color: var(--ss-text-faint);
+}
+
+/* Severity rows */
+.wr-stage .wr-breakdown-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.wr-stage .wr-sev-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 16px;
+  padding: 0 2px;
+}
+
+.wr-stage .wr-sev-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.wr-stage .wr-sev-label {
+  font-size: 11.5px;
+  color: var(--ss-text);
+  flex: 1;
+}
+
+.wr-stage .wr-sev-value {
+  font-size: 11.5px;
+  color: var(--ss-text-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────── */
+/* Bottom strip — keyword positions + task + performance                        */
+/* ─────────────────────────────────────────────────────────────────────────── */
+
+.wr-stage .wr-bottom-strip {
+  display: grid;
+  /* Keyword column narrower; task + perf share the rest */
+  grid-template-columns: 1fr 1.3fr 1.5fr;
+  gap: 8px;
+  flex-shrink: 0;
+  margin-right: -146px;
+  /* This panel bleeds off the bottom — only content above the crop matters */
+}
+
+.wr-stage .wr-bottom-card {
+  border: 1px solid var(--ss-line);
+  border-radius: var(--ss-radius-lg);
+  padding: 12px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.wr-stage .wr-bottom-card-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ss-text-strong);
+  margin-bottom: 4px;
+  display: block;
+}
+
+/* Keyword positions */
+.wr-stage .wr-kw-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.wr-stage .wr-kw-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 16px;
+}
+
+.wr-stage .wr-kw-label {
+  font-size: 11px;
+  color: var(--ss-text);
+  flex: 1;
+  min-width: 0;
+}
+
+.wr-stage .wr-kw-value {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ss-text-strong);
+  font-variant-numeric: tabular-nums;
+  width: 20px;
+  text-align: right;
+}
+
+.wr-stage .wr-kw-pct {
+  font-size: 11px;
+  color: var(--ss-text-faint);
+  font-variant-numeric: tabular-nums;
+  width: 28px;
+  text-align: right;
+}
+
+/* Task board card */
+.wr-stage .wr-task-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.wr-stage .wr-task-title {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ss-text-strong);
+  line-height: 1.3;
+  margin-bottom: 4px;
+  padding-left: 8px;
+}
+
+.wr-stage .wr-task-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 3px;
+}
+
+.wr-stage .wr-task-due {
+  font-size: 11px;
+  color: var(--ss-text-faint);
+}
+
+/* Performance metrics */
+.wr-stage .wr-bottom-card--perf {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  padding: 8px 12px;
+}
+
+.wr-stage .wr-perf-metric {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  padding: 0 4px;
+}
+
+.wr-stage .wr-perf-divider {
+  width: 1px;
+  background: var(--ss-line);
+  margin: 2px 0;
+  flex-shrink: 0;
+}
+
+.wr-stage .wr-perf-label {
+  font-size: 11px;
+  color: var(--ss-text-faint);
+  text-align: center;
+  line-height: 1.3;
+  white-space: normal;
+}
+
+.wr-stage .wr-perf-value {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--ss-text-strong);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.wr-stage .wr-perf-delta {
+  font-size: 10.5px;
+  color: var(--ss-text-faint);
+  text-align: center;
+}
+
+.wr-stage .wr-perf-delta[data-positive] {
+  color: #059669;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────── */
+/* Position History satellite                                                   */
+/*                                                                              */
+/* Positioned over the window's reserved right margin, with a clear overlap.   */
+/* ─────────────────────────────────────────────────────────────────────────── */
+
+.wr-stage .wr-satellite {
+  position: absolute;
+  left: 414px;
+  top: 16px;
+  width: 268px;
+  padding: 14px 16px 12px;
+  background: var(--ss-surface);
+  border-radius: 12px;
+  /* Satellite shadow — tighter than hero, sits on top of the window */
+  box-shadow: var(--ss-shadow-satellite);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+
+  /* Entrance animation — slides in from right, scales up slightly */
+  opacity: 0;
+  transform: translateX(24px);
+  will-change: transform;
+  transition:
+    opacity 0.4s cubic-bezier(0.25, 0.8, 0.25, 1),
+    transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  pointer-events: none;
+}
+
+.wr-stage .wr-satellite[data-show] {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Compact: overlay over the bottom portion of the window, full width */
+/* Satellite header */
+.wr-stage .wr-sat-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 3px;
+}
+
+.wr-stage .wr-sat-title {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ss-text-strong);
+}
+
+.wr-stage .wr-sat-rank-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  text-align: right;
+}
+
+.wr-stage .wr-sat-rank-num {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ss-accent);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  display: block;
+}
+
+.wr-stage .wr-sat-rank-delta {
+  font-size: 11px;
+  color: #059669;
+  white-space: nowrap;
+  display: block;
+}
+
+.wr-stage .wr-sat-query {
+  display: block;
+  font-size: 11.5px;
+  color: var(--ss-text-faint);
+  margin-bottom: 3px;
+  line-height: 1.4;
+}
+
+.wr-stage .wr-sat-axis-hint {
+  display: block;
+  font-size: 11px;
+  color: var(--ss-text-faint);
+  margin-bottom: 5px;
+}
+
+/* Y-axis labels beside chart */
+.wr-stage .wr-sat-chart-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.wr-stage .wr-sat-y-axis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 60px;
+  padding: 2px 0;
+}
+
+.wr-stage .wr-sat-y-tick {
+  font-size: 11px;
+  color: var(--ss-text-faint);
+  line-height: 1;
+}
+
+/* X-axis date labels */
+.wr-stage .wr-sat-x-axis {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+  /* Align under chart portion, past the y-axis (22px + 6px gap) */
+  padding-left: 28px;
+}
+
+.wr-stage .wr-sat-x-tick {
+  font-size: 11px;
+  color: var(--ss-text-faint);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────── */
+/* Playback controls                                                            */
+/* ─────────────────────────────────────────────────────────────────────────── */
+
+.wr-demo-controls {
+  margin-top: 10px;
+  padding: 0 2px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.wr-demo-label {
+  font-size: 11px;
+  color: #535353;
+  line-height: 1.4;
+}
+
+.wr-demo-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wr-demo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  font-size: 12px;
+  font-weight: 600;
+  color: #333333;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+  line-height: 1;
+}
+
+.wr-demo-btn:hover {
+  border-color: #1090D0;
+  color: #1090D0;
+}
+
+.wr-demo-btn__icon {
+  width: 13px;
+  height: 13px;
+}

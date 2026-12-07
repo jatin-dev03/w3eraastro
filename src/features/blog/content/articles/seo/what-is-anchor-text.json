@@ -1,0 +1,415 @@
+{
+  "id": 1570,
+  "page": "blog",
+  "slug_link": "what-is-anchor-text",
+  "tag": {},
+  "image": "https://www.w3era.com/media/images/What-Is-Anchor-Text-A-Complete-Guide.webp",
+  "image_alt": "What Is Anchor Text? A Complete Guide",
+  "excel_upload": null,
+  "title": "What Is Anchor Text? A Complete Guide",
+  "blog_date": "2026-08-25",
+  "faq_title": "FAQ",
+  "category": "SEO",
+  "category_slug": "seo",
+  "reading_time": 5,
+  "tag_blogs": [
+    {
+      "id": 833,
+      "title": "Google Clarifies AEO & GEO for AI Search: You Need to Know Everything",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-clarifies-aeo-and-geo-ai-search-era",
+      "blog_date": "2026-12-04",
+      "image": "https://www.w3era.com/media/images/W3Era-AEO-GEO-AI-Search-Feature-Image.webp",
+      "image_alt": "Google Clarifies AEO & GEO for AI Search",
+      "summary": ""
+    },
+    {
+      "id": 378,
+      "title": "The Future of Search: How AI is Personalizing Search Intent",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "future-of-search-how-ai-personalizing-search-intent",
+      "blog_date": "2026-12-03",
+      "image": "https://www.w3era.com/media/images/ai_personalized_search_original_feature_1024x462.webp",
+      "image_alt": "The Future of Search: How AI is Personalizing Search Intent",
+      "summary": "The future of search is AI-driven, focusing on personalized, intuitive results that anticipate user needs while addressing ethical concerns like privacy and bias. Businesses must adapt by prioritizing user-centric content, transparency, and ethical AI practices to stay competitive in this evolving landscape."
+    },
+    {
+      "id": 1636,
+      "title": "How to Choose Your Next Service Area Using Search Demand and Booked Jobs",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "how-to-choose-your-next-service-area",
+      "blog_date": "2026-11-25",
+      "image": "https://www.w3era.com/media/images/how-to-choose-your-next-service-area.webp",
+      "image_alt": "How to Choose a Service Area for Your Business",
+      "summary": ""
+    },
+    {
+      "id": 1277,
+      "title": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "forum-posting-sites-list",
+      "blog_date": "2026-11-28",
+      "image": "https://www.w3era.com/media/images/Forum_Posting_Sites_List_for_SEO_2027_High-Authority_Forum_Submission_Sites_1.webp",
+      "image_alt": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "summary": ""
+    }
+  ],
+  "blog_author": {
+    "name": "Vikash Bharia",
+    "slug": "vikash-bharia",
+    "designation": "Digital Marketing Head",
+    "profile_image": "https://www.w3era.com/media/Author/vikash-bharia-department-head.webp",
+    "description": "<div>As the W3era Head of Digital Marketing, Vikash Bharia oversees a multinational team of more than 150 marketing experts and has delivered more than 10,000 campaigns across industries with success. Vikash comes with a background in paid and organic channels, which enables him to develop and execute integrated campaigns that yield awareness, engagement, and return on investment. Vikash is defined by futuristically inclined leadership and is strongly results-driven.</div>"
+  },
+  "recent_news": [
+    {
+      "id": 1604,
+      "title": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "category": {
+        "id": 21,
+        "name": "Digital Marketing",
+        "category_slug": "digital-marketing",
+        "description": null,
+        "news_description": null
+      },
+      "slug_link": "dpdp-act-2026",
+      "blog_date": "2026-09-26",
+      "image": "https://www.w3era.com/media/images/How-Indias-New-Data-Privacy-Rules-Are-Changing-Digital-Marketing.jpg?format=webp&quality=40",
+      "image_alt": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "summary": ""
+    },
+    {
+      "id": 1511,
+      "title": "Google Adds New FAQ Section to AI Max Help Document, And Quietly Removes API Warning",
+      "category": {
+        "id": 23,
+        "name": "Google Updates",
+        "category_slug": "google-updates",
+        "description": "<h1>Stay Ahead with the Latest Google Algorithm Updates</h1>\r\n\r\n<p>Google constantly refines its search algorithm to deliver more relevant and trustworthy results&mdash;impacting everything from rankings to visibility. In this blog category, we break down every major Google update, from core algorithm changes to spam filters and helpful content rollouts. Whether you&rsquo;re an SEO expert or a business owner, understanding these updates helps you adapt faster, avoid penalties, and maintain your competitive edge. Learn how each change affects site performance, what actions to take, and how to future-proof your SEO strategy in a rapidly evolving search landscape.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-ai-max-faq-update",
+      "blog_date": "2026-07-09",
+      "image": "https://www.w3era.com/media/images/google-ai-max-faq-update.webp",
+      "image_alt": "Google AI Max FAQ Update",
+      "summary": ""
+    },
+    {
+      "id": 1506,
+      "title": "Google Search Console Now Lets Creators Track Instagram, TikTok, X, and YouTube Performance",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-search-console-social-performance",
+      "blog_date": "2026-07-08",
+      "image": "https://www.w3era.com/media/images/google-search-console-social-performance.webp",
+      "image_alt": "Google Search Console Social Performance",
+      "summary": ""
+    },
+    {
+      "id": 1501,
+      "title": "Google Confirms It Does Not Use llms-author.txt or Content-Signal Headers",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-lcp-fixes",
+      "blog_date": "2026-07-07",
+      "image": "https://www.w3era.com/media/images/google-lcp-fixes.webp",
+      "image_alt": "Google LCP Fixes",
+      "summary": ""
+    },
+    {
+      "id": 1490,
+      "title": "Google Business Profile Review Penalties Are Now Additive  Repeat Violations, Double the Restriction",
+      "category": {
+        "id": 26,
+        "name": "Local Seo",
+        "category_slug": "local-seo",
+        "description": "<h1>Local SEO Blog: Dominate Your Local Market</h1>\r\n\r\n<p>Targeting customers in a specific region? Our Local SEO blog shares everything from Google Business Profile optimization to citation building and local link strategies. Learn how to rank for &ldquo;near me&rdquo; searches, improve map pack visibility, and turn local traffic into loyal customers.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-business-profile-review-penalties",
+      "blog_date": "2026-07-04",
+      "image": "https://www.w3era.com/media/images/google-business-profile-review-penalties.webp",
+      "image_alt": "google-business-profile-review-penalties",
+      "summary": ""
+    }
+  ],
+  "blog_faq": [
+    {
+      "faq_title": "What is anchor text in SEO?",
+      "faq_description": "<p>Anchor text is the visible, clickable text of a hyperlink. In SEO, it gives users and search engines context about the page the link points to.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Why is anchor text important?",
+      "faq_description": "<p>Anchor text tells readers what to expect before they click and helps search engines understand the linked page and how pages on a site relate to each other.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What are the main types of anchor text?",
+      "faq_description": "<p>The eight common types are exact-match, partial-match, phrase-match, branded, naked URL, generic, image (alt text), and compound or brand-plus-keyword anchors.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Is exact-match anchor text bad?",
+      "faq_description": "<p>No. Exact-match anchor text is fine when it naturally describes the destination. It becomes a problem when keyword-rich anchors are repeated or built mainly to manipulate rankings.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How long should anchor text be?",
+      "faq_description": "<p>Long enough to describe the destination and short enough to stay readable. Google recommends anchor text that is descriptive and reasonably concise, which is usually a few words rather than a full sentence.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Should internal links use exact-match keywords?",
+      "faq_description": "<p>They can, when the phrase accurately describes the destination and fits the sentence. Because you control internal links, vary the wording naturally rather than repeating one exact phrase on every link.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Should every backlink use branded anchor text?",
+      "faq_description": "<p>No. Natural backlink profiles include branded, descriptive, URL, and generic anchors chosen by the linking sites. You usually can&#39;t control backlink wording, and you shouldn&#39;t try to force one type.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Do image links have anchor text?",
+      "faq_description": "<p>Yes. When an image is used as a link, Google uses the image&#39;s alt attribute as the anchor text, so linked images should have descriptive alt text.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What is the difference between anchor text and a backlink?",
+      "faq_description": "<p>A backlink is a link from another website to yours. Anchor text is the clickable wording of any link, including backlinks and internal links.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What is the difference between anchor text and a hyperlink?",
+      "faq_description": "<p>A hyperlink is the whole link, including its destination URL. Anchor text is only the visible, clickable part of that hyperlink.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Can anchor text affect rankings?",
+      "faq_description": "<p>Anchor text provides context that helps Google understand linked pages, so it can contribute to relevance. It works alongside many other factors, and manipulative anchor patterns can violate Google&#39;s spam policies.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What is anchor text over-optimization?",
+      "faq_description": "<p>Over-optimization is an unnatural concentration of keyword-rich, often commercial, anchors pointing to a page. It usually results from link building that dictates exact anchors rather than earning editorial links.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How can I audit anchor text?",
+      "faq_description": "<p>Export your internal links with a crawler such as Screaming Frog and your backlink anchors from Ahrefs, Semrush, or Search Console. Then categorize the anchors, look for generic, irrelevant, or repeated patterns, and compare your profile with pages that rank for your target keywords.</p>",
+      "faq_publish": true
+    }
+  ],
+  "body": "<blockquote>\n<p>Anchor text is the visible, clickable text inside a hyperlink that tells users and search engines what the linked page or resource is about. For example, in a link that reads \"SEO guide\", the words \"SEO guide\" are the anchor text.</p>\n<p>Anchor text matters because links help search engines discover pages and understand relationships between them. Google recommends anchor text that is descriptive, reasonably concise, relevant to the source and destination pages, and written naturally rather than packed with keywords.</p>\n<p>There are eight common types of anchor text: exact-match, partial-match, phrase-match, branded, naked URL, generic, image, and compound (brand plus keyword) anchors. The right choice depends on context. For internal links, the primary goal is to make the destination obvious and useful to the reader. For backlinks, you generally have less control over the wording, so focus on earning relevant, editorially natural links rather than forcing a particular anchor distribution.</p>\n<p>The practical rule is simple: write anchor text as a clear description of the destination, not as a list of keywords you want the destination to rank for.</p>\n</blockquote>\n<h2>Key Takeaways</h2>\n<ul>\n<li>Anchor text is the clickable wording of a hyperlink and provides context about the linked destination.</li>\n<li>Descriptive, concise, relevant anchor text is generally better for users and search engines than vague text such as \"click here.\"</li>\n<li>Exact-match anchor text is one type of anchor, not a requirement for every link. Repeating keyword-rich anchors unnaturally creates an over-optimized pattern.</li>\n<li>Internal anchor text is especially useful for clarifying relationships between pages and helping search engines understand site structure.</li>\n<li>Image links use the image's alt text as anchor text, so linked images need descriptive alt text.</li>\n<li>There is no universal \"perfect\" anchor-text ratio. Benchmarking against pages that rank in your niche is more useful than any generic percentage table.</li>\n<li>Every link should pass a simple coherence test: the anchor describes the destination, the sentence explains why the link is there, and the destination delivers what the anchor promised.</li>\n</ul>\n<h2>What Is Anchor Text?</h2>\n<p>Anchor text is the visible, clickable text used in a hyperlink. It describes or provides context about the page, document, resource, or location the link points to.</p>\n<p>For example:</p>\n<pre>\r\n<code>&lt;a href=\"https://www.example.com/technical-seo\"&gt;technical SEO&lt;/a&gt;</code></pre>\n<p>In this example:</p>\n<ul>\n<li><code>&lt;a&gt;</code> is the HTML anchor element.</li>\n<li><code>href</code> contains the destination URL.</li>\n<li>\"technical SEO\" is the anchor text.</li>\n</ul>\n<p>A reader sees \"technical SEO\" as the clickable wording, while the underlying HTML tells the browser where the link goes.</p>\n<p>Understanding anchor text matters when you manage internal linking, build backlinks, audit a link profile, or design an SEO information architecture. The objective is not to force a target keyword into every link. It is to make the relationship between the linking page and the linked page clear.</p>\n<h3>Why is it called anchor text?</h3>\n<p>The term comes from the HTML <code>&lt;a&gt;</code> element, historically called the anchor element. Today, \"anchor text\" and \"link text\" are used interchangeably to describe the visible words of a hyperlink.</p>\n<h2>Why Is Anchor Text Important for SEO?</h2>\n<p>Anchor text matters because links do several jobs at once: they help users navigate, help crawlers discover pages, and provide context about how documents relate. Google's <a href=\"https://developers.google.com/search/docs/crawling-indexing/links-crawlable\">link best practices</a> state that good anchor text makes it easier for people and Google to understand the page being linked to.</p>\n<h3>1. It gives users a clear expectation</h3>\n<p>Compare \"Read our guide by clicking here\" with \"Read our <a href=\"https://www.w3era.com/blog/seo/what-is-technical-seo-guide/\">technical SEO guide</a>.\" The second link tells the reader what they will find before they click. Good anchor text answers one question: what will I find when I follow this link?</p>\n<h3>2. It helps search engines understand linked content</h3>\n<p>A hyperlink connects two resources. The destination URL provides one signal, and the anchor text provides another. For example: \"Learn how to improve <a href=\"https://www.w3era.com/blog/seo/internal-site-architecture-guide/\">internal linking for SEO</a>.\" The phrase establishes a meaningful relationship between the source content and the destination.</p>\n<p>This does not mean that placing a keyword in anchor text guarantees rankings. It means descriptive link text provides useful context about the linked resource.</p>\n<h3>3. It supports internal site architecture</h3>\n<p>Internal links connect related pages within the same website. A strong internal linking system helps search engines discover important URLs and understand how pages relate. For example, an SEO guide might link to keyword research, search intent, <a href=\"https://www.w3era.com/blog/seo/what-is-content-optimization-guide/\">content optimization</a>, and internal linking, with anchors that make each relationship explicit.</p>\n<p>Google recommends that every page you care about has a link from at least one other page on your site, and says there's no magical ideal number of links a page should contain.</p>\n<h3>4. It can help contextualize external links</h3>\n<p>Anchor text also matters when you link to another website. A link to Google's link best practices tells the reader what type of source they are about to visit. Relevant, useful citations to external sources can also help readers trust your content.</p>\n<h2>How Does Anchor Text Work?</h2>\n<p>A hyperlink has a destination and a visible or accessible description. A simple HTML link looks like this:</p>\n<pre>\r\n<code>&lt;a href=\"https://www.example.com/seo-services\"&gt;SEO services&lt;/a&gt;</code></pre>\n<p>The source page contains the link, the anchor text describes it, and the link points to the destination URL. The anchor text provides context about that destination, which is why the best anchor text makes sense without the reader having to guess.</p>\n<p>Google suggests a simple test: read the anchor text on its own and ask whether it is specific enough to make sense.</p>\n<h2>Types of Anchor Text</h2>\n<p>No single taxonomy is used by every SEO platform, but these eight categories appear consistently in SEO practice.</p>\n<h3>Exact-Match Anchor Text</h3>\n<p>Exact-match anchor text uses the exact keyword or phrase associated with the target topic, such as \"technical SEO services.\" If the destination page specifically covers technical SEO services, this can be perfectly natural in context. The problem arises when exact-match wording is repeatedly forced into links where it doesn't belong.</p>\n<h3>Partial-Match Anchor Text</h3>\n<p>Partial-match anchor text includes some of the important terms in a different construction, such as \"technical SEO strategies for websites.\" Instead of copying one exact keyword every time, the link describes the destination more naturally.</p>\n<h3>Phrase-Match Anchor Text</h3>\n<p>Phrase-match anchors place the target phrase within a longer expression, such as \"learn more about technical SEO.\" This is useful when the sentence needs to stay conversational.</p>\n<h3>Branded Anchor Text</h3>\n<p>Branded anchor text uses a company, product, publication, or organization name, such as <a href=\"https://www.w3era.com/\">W3Era</a>, Google Search Central, or Semrush. Branded anchors are especially common in naturally earned backlinks, because people often reference a source by name.</p>\n<h3>Naked URL Anchor Text</h3>\n<p>A naked URL displays the web address itself, such as <code>https://www.example.com/</code>. It suits contexts where showing the URL is appropriate, such as citations, although a descriptive anchor usually provides more context.</p>\n<h3>Generic Anchor Text</h3>\n<p>Generic anchors use vague phrases such as \"click here,\" \"read more,\" \"this page,\" or \"learn more.\" They are not broken, but they tell readers and search engines little about the destination. Google lists \"Click here\" and \"Read more\" as examples of anchor text that is too generic.</p>\n<h3>Image Anchor Text</h3>\n<p>When an image is used as a link, the image's alt text serves as its anchor text:</p>\n<pre>\r\n<code>&lt;a href=\"/seo-guide\"&gt;&lt;img src=\"/seo-guide.png\" alt=\"SEO guide\"&gt;&lt;/a&gt;</code></pre>\n<p>Google states that for image links it uses the <code>alt</code> attribute of the image as anchor text, which makes descriptive alt text important for every linked image.</p>\n<h3>Compound or Brand-plus-Keyword Anchors</h3>\n<p>Compound anchors combine a brand and a topic, such as \"W3Era SEO guide.\" They communicate both the source and the subject. Some SEO tools classify anchors into categories such as money, compound, branded, and generic anchors when evaluating link profiles.</p>\n<h2>Anchor Text Examples</h2>\n<table>\n<thead>\n<tr>\n<th>Anchor type</th>\n<th>Example</th>\n<th>Primary characteristic</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Exact match</td>\n<td>technical SEO</td>\n<td>Matches the target phrase closely</td>\n</tr>\n<tr>\n<td>Partial match</td>\n<td>technical SEO strategies</td>\n<td>Includes core terms with variation</td>\n</tr>\n<tr>\n<td>Phrase match</td>\n<td>learn about technical SEO</td>\n<td>Uses the concept naturally in a phrase</td>\n</tr>\n<tr>\n<td>Branded</td>\n<td>W3Era</td>\n<td>Uses the brand name</td>\n</tr>\n<tr>\n<td>Naked URL</td>\n<td>https://example.com</td>\n<td>Displays the URL</td>\n</tr>\n<tr>\n<td>Generic</td>\n<td>read more</td>\n<td>Provides little topic context</td>\n</tr>\n<tr>\n<td>Image</td>\n<td>Descriptive image alt text</td>\n<td>Uses the linked image's alt text</td>\n</tr>\n<tr>\n<td>Compound (brand plus topic)</td>\n<td>W3Era SEO guide</td>\n<td>Combines brand and subject</td>\n</tr>\n</tbody>\n</table>\n<p>The goal is not to maximize one category. It is to choose the anchor that best describes the destination in the context of the sentence.</p>\n<h2>What Is the Difference Between Internal and External Anchor Text?</h2>\n<p>The biggest difference is control.</p>\n<h3>Internal Anchor Text</h3>\n<p>Internal links point from one page on your website to another page on the same site, for example: \"Learn more about <a href=\"https://www.w3era.com/blog/seo/why-keyword-research-matters-for-seo/\">keyword research</a> before planning your content.\" You have full editorial control over these anchors, which makes them a useful part of your information architecture.</p>\n<p>Because you control them, internal links can use keyword-rich anchors more freely than backlinks, as long as they describe the destination. Vary the phrasing across placements. If three posts link to your keyword research guide, \"keyword research,\" \"how to do keyword research,\" and \"keyword research for SEO\" are all appropriate, and together they reinforce the page's topic.</p>\n<h3>External Anchor Text</h3>\n<p>External links point to another website. With earned backlinks, the referring site chooses the wording. That means you cannot legitimately engineer an exact anchor phrase across every backlink, which is important to remember when evaluating link profiles.</p>\n<h2>What Is a Good Anchor Text?</h2>\n<p>A good anchor text meets four conditions:</p>\n<ul>\n<li><strong>Relevant:</strong> it accurately represents the destination.</li>\n<li><strong>Descriptive:</strong> it tells the reader what to expect.</li>\n<li><strong>Concise:</strong> it communicates the topic without unnecessary words.</li>\n<li><strong>Natural:</strong> it fits the surrounding sentence.</li>\n</ul>\n<p>For example, \"Our technical audit identified several <a href=\"https://www.w3era.com/blog/seo/what-is-search-engine-crawling-guide/\">crawlability issues</a> that need to be resolved\" is far more useful than \"Our technical audit identified several issues that you can 'click here' to learn about.\" The first link names the subject of the destination. The second forces the reader to rely on the surrounding text.</p>\n<h2>How to Choose Anchor Text for Internal Links</h2>\n<p>For any website, and especially a large one, use this workflow.</p>\n<ol>\n<li><strong>Identify the destination page.</strong> Decide exactly which URL the reader should reach before you choose the anchor.</li>\n<li><strong>Define the destination's primary topic.</strong> Ask what the page is actually about. For a page at /blog/semantic-seo/, the core topic is semantic SEO.</li>\n<li><strong>Find contextual source pages.</strong> Look for pages where the destination genuinely expands the current topic.</li>\n<li><strong>Draft candidate anchors.</strong> For the semantic SEO page, options include \"semantic SEO,\" \"semantic SEO strategy,\" \"how semantic SEO works,\" and \"semantic search optimization.\"</li>\n<li><strong>Select the anchor that fits the sentence.</strong> Choose the wording that reads naturally and describes the destination, not simply the phrase with the highest search volume.</li>\n<li><strong>Check the surrounding text.</strong> Avoid chains of adjacent links such as \"SEO | keywords | links | schema.\" Build real sentences instead: \"Before restructuring the site, review the relationship between keyword research, <a href=\"https://www.w3era.com/blog/seo/internal-links-best-practices-for-seo/\">internal linking</a>, and technical SEO.\"</li>\n<li><strong>Check for unnecessary repetition.</strong> If 40 pages all link to the same destination with \"professional SEO services,\" allow natural variation where the context calls for it.</li>\n<li><strong>Validate the destination.</strong> Click the link and confirm the page fulfills the expectation the anchor creates.</li>\n<li><strong>Crawl the site.</strong> Confirm the link exists in crawlable HTML and returns the expected status code, and watch for duplication created by CMS templates.</li>\n<li><strong>Review commercial intent and reassess after changes.</strong> Make sure informational articles aren't overloaded with links to money pages, and re-run the audit when URLs, templates, or content clusters change.</li>\n</ol>\n<h2>Is Exact-Match Anchor Text Good or Bad?</h2>\n<p>Exact-match anchor text is neither automatically good nor automatically bad. The real issue is context.</p>\n<p>If a sentence naturally includes the phrase that describes the destination, an exact-match anchor is appropriate, for example: \"For a deeper explanation, read our guide to <a href=\"https://www.w3era.com/blog/seo/what-is-search-intent-seo-guide/\">search intent</a>.\"</p>\n<p>The problem is creating links primarily to manipulate rankings through repeated keyword-rich wording. Google's <a href=\"https://developers.google.com/search/docs/essentials/spam-policies\">spam policies</a> treat keyword stuffing and link spam as violations, and its link guidance warns against cramming keywords into anchor text.</p>\n<h2>What Is Anchor Text Over-Optimization?</h2>\n<p>Anchor-text over-optimization happens when link wording becomes unnaturally focused on particular keywords instead of accurately reflecting the content.</p>\n<p>Imagine a page about technical SEO receiving hundreds of links with variations such as \"technical SEO services,\" \"best technical SEO services,\" \"affordable technical SEO services,\" \"technical SEO company,\" and \"professional technical SEO services.\" A high concentration of commercial phrases like these becomes a warning sign when it doesn't look editorially natural.</p>\n<p>A natural backlink profile, by contrast, contains many forms of reference, including brand names, URLs, <a href=\"https://www.w3era.com/blog/seo/topical-relevance/\">topic references</a>, and other language chosen independently by linking websites. The objective is not to hit a specific percentage. It is to avoid manipulative linking patterns.</p>\n<h2>How to Recover from Anchor Text Over-Optimization</h2>\n<p>If your rankings dropped and your anchor profile shows heavy concentrations of commercial anchors, work through these steps in order.</p>\n<ol>\n<li><strong>Check for a manual action.</strong> Open the Manual Actions report in Google Search Console. A manual action for unnatural links tells you Google has identified the problem directly.</li>\n<li><strong>Stop the pattern.</strong> Pause any link building that dictates keyword-rich anchors, including paid placements and link exchanges.</li>\n<li><strong>Clean up links you control.</strong> Remove links you paid for or arranged primarily for rankings, or ask for them to be marked with <code>rel=\"nofollow\"</code> or <code>rel=\"sponsored\"</code>. Fix over-optimized anchors on your own internal links.</li>\n<li><strong>Use disavow as a last resort.</strong> Disavow only links that clearly come from manipulative schemes you can't get removed. Don't mass-disavow legitimate links simply because they use exact-match anchors.</li>\n<li><strong>Request reconsideration if you had a manual action.</strong> Document what you removed and submit a reconsideration request through Search Console.</li>\n<li><strong>Earn editorial links going forward.</strong> Recovery comes from removing manipulation and earning genuine references, not from building artificial \"offset\" links to dilute your ratios.</li>\n</ol>\n<p>For a broader look at protecting your site, see our guide to <a href=\"https://www.w3era.com/blog/seo/avoiding-google-penalties-with-safe-link-building/\">avoiding Google penalties</a> with safe link building.</p>\n<h2>Is There a Perfect Anchor Text Ratio?</h2>\n<p>No universal anchor-text ratio applies to every website. Many SEO guides publish recommended percentages, but these are not Google requirements, and websites differ: a major brand, a local business, a publisher, a software company, and a personal blog naturally earn very different link profiles.</p>\n<p>For reference, these are the ranges commonly cited in SEO guides for external backlinks:</p>\n<table>\n<thead>\n<tr>\n<th>Anchor type</th>\n<th>Commonly cited range</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Branded</td>\n<td>30–50%</td>\n</tr>\n<tr>\n<td>Partial match</td>\n<td>15–25%</td>\n</tr>\n<tr>\n<td>Generic</td>\n<td>10–20%</td>\n</tr>\n<tr>\n<td>Naked URL</td>\n<td>5–15%</td>\n</tr>\n<tr>\n<td>Exact match</td>\n<td>1–5%</td>\n</tr>\n</tbody>\n</table>\n<p>Treat these as a rough sanity check, not a target. They are industry rules of thumb, not Google guidance, and your niche may look very different.</p>\n<h3>Natural anchor patterns differ by page type</h3>\n<ul>\n<li><strong>Homepage:</strong> mostly branded and naked URL anchors, because people link to a company by name.</li>\n<li><strong>Service pages:</strong> a mix of branded and partial-match anchors describing the service.</li>\n<li><strong>Blog and informational pages:</strong> descriptive anchors that reference the topic or the article title.</li>\n<li><strong>Local landing pages:</strong> branded anchors plus descriptive references to the service and location.</li>\n<li><strong>Product pages:</strong> product names, brand names, and descriptive references.</li>\n</ul>\n<h3>Use competitor benchmarking instead of a generic table</h3>\n<ol>\n<li>Search for your primary target keyword and note the top three organic results, excluding directories and aggregators.</li>\n<li>Enter each ranking URL into the backlinks report of Ahrefs or Semrush and open the anchors report.</li>\n<li>Export each page's anchor distribution across branded, partial-match, exact-match, generic, and naked URL anchors.</li>\n<li>Calculate the average across the three pages to see what a natural profile looks like for that query.</li>\n<li>Compare your own page's anchor profile with that average. Large gaps, such as far more exact-match anchors than any ranking competitor, show where to look more closely.</li>\n</ol>\n<p>Anchor distribution should be a diagnostic tool, not a rigid target. Alongside it, evaluate relevance, referring-domain quality, editorial context, brand mentions, acquisition patterns, and commercial versus informational intent.</p>\n<h2>Anchor Text Optimization: The DESCRIBE Framework</h2>\n<p>Use this framework whenever you write or review an anchor:</p>\n<ul>\n<li><strong>Describe the destination:</strong> tell the reader what the linked page contains.</li>\n<li><strong>Ensure relevance:</strong> the anchor and the destination should cover the same subject.</li>\n<li><strong>Stay concise:</strong> use enough words to communicate the topic without turning the whole sentence into a link.</li>\n<li><strong>Contextualize the link:</strong> the words around the anchor should explain the relationship.</li>\n<li><strong>Rotate naturally:</strong> where you control internal links, use natural variations instead of repeating one phrase.</li>\n<li><strong>Avoid manipulation:</strong> don't force keywords into links simply because they have search volume.</li>\n</ul>\n<h2>Anchor Text and Link Relevance</h2>\n<p>Relevance is one of the most important principles of anchor text. Consider this sentence:</p>\n<p>\"Our ecommerce team uses a detailed <a href=\"https://www.w3era.com/blog/seo/technical-seo-checklist/\">technical SEO audit checklist</a> before launching major site changes.\"</p>\n<p>That anchor works because the linked page genuinely contains a technical SEO audit checklist. Now consider this version:</p>\n<p>\"Our ecommerce team uses a detailed 'best SEO company USA' before launching major site changes.\"</p>\n<p>Even if those words are valuable keywords, they don't describe a destination or fit the sentence. That is exactly the pattern to avoid.</p>\n<p>Another example: a SaaS comparison guide that cites \"CRM adoption data\" and links to a page of original statistics passes scrutiny, because the sentence introduces the data and the page delivers it. A generic marketing article that links \"best CRM software\" to a thin affiliate list, in a sentence that never discusses CRM systems, fails, however good the anchor looks on paper.</p>\n<h3>The coherence test</h3>\n<p>Before you publish a link, check three things:</p>\n<ol>\n<li>Does the anchor accurately describe the destination page?</li>\n<li>Does the surrounding sentence naturally introduce the reason for the link?</li>\n<li>Does the destination deliver on the anchor's promise?</li>\n</ol>\n<p>If any answer is no, the link placement is wrong, not just the anchor text. Write the sentence first and choose the anchor second.</p>\n<h2>Anchor Text and Backlinks</h2>\n<p><a href=\"https://www.w3era.com/blog/seo/what-are-backlinks-guide/\">Backlinks</a> are links from external websites to your pages. If an industry publication links to a guide using \"technical SEO checklist,\" the wording gives readers and search systems useful information about the linked page. But the referring site controls that wording.</p>\n<p>A sustainable <a href=\"https://www.w3era.com/blog/seo/what-is-link-building-guide/\">link building</a> approach therefore prioritizes editorial relevance, useful resources, genuine relationships, original research, digital PR, expert contributions, and citations from authoritative publications. It should not depend on mass-produced backlinks with controlled exact-match anchors. Earning those references is the core of a broader <a href=\"https://www.w3era.com/seo/services/off-page-seo/\">off-page SEO</a> strategy, and our <a href=\"https://www.w3era.com/blog/seo/link-building-complete-guide/\">link building complete guide</a> covers the full process.</p>\n<p>Google's spam policies prohibit link schemes intended primarily to manipulate rankings, including buying or selling links that pass ranking credit. Paid links are not a violation when they are qualified with <code>rel=\"nofollow\"</code> or <code>rel=\"sponsored\"</code>.</p>\n<h2>Anchor Text, Internal Linking and Topical Authority</h2>\n<p>Internal anchor text is especially valuable on large websites, because it communicates relationships across the whole site. It supports <a href=\"https://www.w3era.com/blog/seo/website-architecture-seo/\">site architecture</a>, connects related content, and reinforces topic relationships so both users and search engines can navigate the website.</p>\n<p>Consider an SEO website organized as SEO → technical SEO → crawlability → robots.txt and XML sitemaps. A page about crawlability might naturally link to a <a href=\"https://www.w3era.com/blog/seo/what-is-robots-txt/\">robots.txt guide</a> with the anchor \"robots.txt best practices.\" That anchor describes the destination and strengthens the relationship between the two concepts.</p>\n<p>From a semantic SEO perspective, anchor text works best when it describes relationships between concepts. For example, technical SEO improves crawlability, and robots.txt tells compliant crawlers which URLs not to crawl. A link between \"technical SEO\" and \"crawlability\" is stronger when the surrounding content explains that relationship. This is why semantic internal linking is more valuable than inserting exact-match anchors wherever a keyword appears. For larger content programs, our <a href=\"https://www.w3era.com/seo/services/semantic-seo/\">semantic SEO services</a> plan these relationships across a whole site.</p>\n<p>Internal linking is most powerful when it is planned as an information architecture, not added randomly after content is written.</p>\n<h2>Anchor Text for Programmatic SEO</h2>\n<p>Large programmatic SEO sites need a more disciplined approach. Suppose a site automatically generates 10,000 location pages. A weak internal-linking template might insert <code>SEO services in [city]</code> on every page, regardless of context.</p>\n<p>A stronger system uses a controlled semantic linking model: a location page links to a local SEO guide, location-specific technical content, an industry-specific SEO guide, and a broader service hub, with anchors that vary according to each destination and sentence.</p>\n<p>A programmatic linking system should validate:</p>\n<ul>\n<li>Destination relevance</li>\n<li>Anchor uniqueness where useful</li>\n<li>Contextual placement</li>\n<li>Crawlability and orphan-page prevention</li>\n<li>Anchor concentration and template-level repetition</li>\n<li>Commercial-page overlinking and link density</li>\n<li>Rendered HTML output</li>\n</ul>\n<p>Scaling a poor linking pattern simply creates thousands of poor links. For sites at this scale, <a href=\"https://www.w3era.com/seo/services/technical-seo/\">technical SEO services</a> can build and monitor the linking rules alongside crawl and rendering checks.</p>\n<p> </p>\n<h2>Anchor Text for International SEO</h2>\n<p>International websites add another layer of complexity. Suppose a company has a US service page, a UK service page, and an India service page. When linking to the UK-focused destination, wording such as <a href=\"https://www.w3era.com/seo/services/uk/\">SEO services for UK businesses</a> clearly communicates the page's geographic and topical relevance. The same applies to <a href=\"https://www.w3era.com/seo/services/usa/\">SEO services in the USA</a> for the US page.</p>\n<p>International anchor text should reflect the destination's real audience and language, rather than artificially repeating location modifiers.</p>\n<h2>Anchor Text and AI Search</h2>\n<p>As AI Overviews and LLM-generated answers increasingly cite web pages, a useful way to think about anchor text is as a short description attached to a relationship between two documents. For retrieval systems and human readers alike, anchors work best when they are unambiguous, topic-specific, contextually relevant, concise, and naturally written.</p>\n<p>When content provides something unique, such as research, data studies, or detailed technical guides, other sites tend to reference it descriptively. Those are citation behaviors, not manipulations. Pages that attract natural, descriptive anchors from genuine editorial sources build stronger topical signals than pages with engineered keyword anchors.</p>\n<p>The goal is not to write anchors specifically for an AI system. It is to make relationships between documents explicit enough that both people and machines can understand them.</p>\n<h2>How to Audit Anchor Text</h2>\n<p>An anchor-text audit should cover both internal links and backlinks.</p>\n<h3>Internal Anchor Audit</h3>\n<p>For each link, review the anchor, source URL, destination URL, destination topic, context, and link type. Look for:</p>\n<ul>\n<li>Generic anchors on important links</li>\n<li>Irrelevant anchors that don't match the destination</li>\n<li>Excessive repetition of one phrase</li>\n<li>Orphan pages with no internal links</li>\n<li>Overlinked commercial pages and underlinked informational pages</li>\n<li>Links placed outside meaningful context</li>\n</ul>\n<h3>Backlink Anchor Audit</h3>\n<ol>\n<li><strong>Export your anchor profile</strong> using Ahrefs, Semrush, or the <a href=\"https://www.w3era.com/seo-tools/backlink-checker/\">W3Era Backlink Checker</a>.</li>\n<li><strong>Categorize every anchor</strong> as branded, exact match, partial match, phrase match, compound, naked URL, generic, or image.</li>\n<li><strong>Calculate your current distribution</strong> by dividing each category's count by the total number of anchors.</li>\n<li><strong>Flag patterns for review:</strong> a high share of exact-match or commercial anchors on one page, very few branded anchors, anchors from irrelevant sites, and sudden spikes in new links with similar anchors.</li>\n<li><strong>Check anchor-to-page alignment.</strong> For your most-linked pages, confirm the anchors describe those pages and point to the right URLs.</li>\n<li><strong>Identify cannibalization.</strong> If several of your pages receive similar keyword-rich anchors, decide which page should own that topic and focus future links on it.</li>\n</ol>\n<p>For a deeper walkthrough of reviewing anchor patterns and cleaning harmful links safely, follow our guide on <a href=\"https://www.w3era.com/blog/seo/backlink-audit-remove-toxic-links/\">how to audit backlinks</a>.</p>\n<h3>Tools for Anchor Text Analysis</h3>\n<table>\n<thead>\n<tr>\n<th>Tool</th>\n<th>Best For</th>\n<th>Cost</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Google Search Console</td>\n<td>External top linking text and top linked pages in the Links report</td>\n<td>Free</td>\n</tr>\n<tr>\n<td>Ahrefs</td>\n<td>Full backlink anchor exports and per-page anchor breakdowns</td>\n<td>Paid</td>\n</tr>\n<tr>\n<td>Semrush</td>\n<td>Anchor distribution, Backlink Audit, and competitive research</td>\n<td>Paid</td>\n</tr>\n<tr>\n<td>Moz Link Explorer</td>\n<td>Anchor text overview alongside Spam Score</td>\n<td>Freemium</td>\n</tr>\n<tr>\n<td>Majestic</td>\n<td>Anchor text and topical Trust Flow</td>\n<td>Paid</td>\n</tr>\n<tr>\n<td>Screaming Frog</td>\n<td>Internal anchor text audits across every page</td>\n<td>Free up to 500 URLs; paid licence above that</td>\n</tr>\n<tr>\n<td>Sitebulb</td>\n<td>Visualizing internal linking and site structure</td>\n<td>Paid</td>\n</tr>\n<tr>\n<td>W3Era Backlink Checker</td>\n<td>A quick snapshot of your anchor profile</td>\n<td>Free</td>\n</tr>\n</tbody>\n</table>\n<p>A practical minimum stack is Ahrefs or Semrush for external anchors, Screaming Frog for internal anchors, and Google Search Console for cross-referencing. To find the natural phrases people use for a topic before drafting internal anchors, try the W3Era <a href=\"https://www.w3era.com/tool/keywords-research-tool/\">keyword research tool</a>.</p>\n<h2>What Anchor Text Should You Use for Backlinks?</h2>\n<p>You usually don't control natural backlinks, and that is a feature, not a problem. The best long-term strategy is to create something worth citing and let publishers, journalists, bloggers, and other websites reference it in their own words.</p>\n<p>Link-worthy assets include original research, industry studies, statistics you collected yourself, expert interviews, useful tools, detailed guides, proprietary datasets, original frameworks, and calculators.</p>\n<p>One publication might link using your brand, another might use the article title, and another a descriptive phrase. That variation is natural. When you do outreach, suggest the resource rather than dictating the anchor. Our <a href=\"https://www.w3era.com/blog/guest-post/guest-post-outreach-email-templates/\">guest post outreach email templates</a> show how to pitch a resource without forcing keyword-rich wording.</p>\n<h2>Common Anchor Text Mistakes</h2>\n<h3>Using \"Click Here\" Everywhere</h3>\n<p>\"Click here\" provides almost no topical information. A descriptive anchor such as \"SEO audit checklist\" tells the reader and search engines what the destination contains.</p>\n<h3>Linking an Entire Sentence or Paragraph</h3>\n<p>Long linked passages make it hard for readers to identify the destination and create awkward user experiences. Keep the clickable wording focused on the words that describe the destination.</p>\n<h3>Repeating One Exact Anchor on Every Internal Link</h3>\n<p>Internal linking should support information architecture, not become a keyword-placement exercise. If every post links to your link building guide with the exact phrase \"link building guide,\" vary the wording across placements.</p>\n<h3>Using Irrelevant Anchors</h3>\n<p>An anchor should never promise one topic and deliver another.</p>\n<h3>Adding Links Only for SEO</h3>\n<p>A link should provide value to the reader. If the destination doesn't help the reader understand the current subject, the link probably doesn't belong there.</p>\n<h3>Placing Too Many Links Together</h3>\n<p>Google advises against placing links next to each other, because readers struggle to tell them apart and each link loses its surrounding context.</p>\n<h3>Ignoring Linked Image Alt Text</h3>\n<p>When an image itself is the link, descriptive alt text matters, because Google uses the alt attribute as the anchor text.</p>\n<h2>Does Anchor Text Still Matter for SEO?</h2>\n<p>Yes, but it should be understood correctly. Google says anchor text helps people and Google understand linked pages, and links are used for relevance and discovery. That does not make anchor text an isolated ranking lever.</p>\n<p>The meaning and usefulness of a link depend on destination relevance, source-page context, link placement, content quality, site architecture, the overall link profile, page intent, trust signals, and crawlability. Anchor text is one component of that system.</p>\n<div class=\"w3era-usa-cta\">\n<div class=\"w3era-usa-cta-inner\">\n<div class=\"w3era-usa-cta-label\">SEO Growth for U.S. Businesses</div>\n<h3 class=\"w3era-usa-cta-title\">Build an Internal Linking System That Search Engines Understand</h3>\n<p class=\"w3era-usa-cta-description\">W3Era's SEO team audits your internal and external anchor text, maps every important page to the topics it should own, and builds a linking plan your content team can follow across the US and UK markets.</p>\n<div class=\"w3era-usa-cta-buttons\"><a class=\"w3era-usa-cta-primary\" href=\"https://www.w3era.com/seo/services/usa/\">Explore USA SEO Services </a> <a class=\"w3era-usa-cta-secondary\" href=\"https://www.w3era.com/contact-us/\"> Talk to Our SEO Team </a></div>\n</div>\n</div>\n<h2>Conclusion</h2>\n<p>Anchor text is the clickable wording of a hyperlink, but its SEO value goes beyond containing a keyword. Good anchor text tells readers what to expect, gives search engines useful context, connects related pages, and strengthens your information architecture.</p>\n<p>For internal links, think in terms of topical relationships and user navigation. For backlinks, focus on earning relevant editorial links rather than manufacturing a particular anchor-text ratio. Above all, avoid keyword stuffing and manipulative link practices.</p>\n<p>The best anchor text is not the one with the most keywords. It is the one that makes the relationship between two resources clearest. For more practical guides, explore the <a href=\"https://www.w3era.com/blog/\">W3Era SEO blog</a>.</p>\n<p><!--{C}%3C!%2D%2D%20%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%0A%20%20%20%20%20W3ERA%20UK%20SEO%20CTA%0A%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%3D%20%2D%2D%3E--></p>\n<style type=\"text/css\">.w3era-usa-cta {\r\n    margin: 45px 0;\r\n    padding: 42px 35px;\r\n    position: relative;\r\n    overflow: hidden;\r\n    border-radius: 16px;\r\n    background: #100e2e;\r\n    border: 1px solid rgba(27, 148, 209, 0.35);\r\n    box-shadow: 0 10px 35px rgba(16, 14, 46, 0.14);\r\n    font-family: Arial, Helvetica, sans-serif;\r\n}\r\n\r\n.w3era-usa-cta::before {\r\n    content: \"\";\r\n    position: absolute;\r\n    top: 0;\r\n    left: 0;\r\n    right: 0;\r\n    height: 5px;\r\n    background: linear-gradient(\r\n        90deg,\r\n        #1b94d1 0%,\r\n        #1b94d1 55%,\r\n        #f7254b 100%\r\n    );\r\n}\r\n\r\n.w3era-usa-cta::after {\r\n    content: \"\";\r\n    position: absolute;\r\n    width: 180px;\r\n    height: 180px;\r\n    right: -80px;\r\n    top: -80px;\r\n    border-radius: 50%;\r\n    background: rgba(27, 148, 209, 0.08);\r\n}\r\n\r\n.w3era-usa-cta-inner {\r\n    max-width: 820px;\r\n    margin: 0 auto;\r\n    position: relative;\r\n    z-index: 2;\r\n    text-align: center;\r\n}\r\n\r\n.w3era-usa-cta-label {\r\n    display: inline-block;\r\n    margin-bottom: 14px;\r\n    padding: 7px 14px;\r\n    border: 1px solid rgba(27, 148, 209, 0.5);\r\n    border-radius: 30px;\r\n    color: #8fd5f5;\r\n    font-size: 12px;\r\n    font-weight: 700;\r\n    line-height: 1.2;\r\n    letter-spacing: 0.7px;\r\n    text-transform: uppercase;\r\n}\r\n\r\n.w3era-usa-cta-title {\r\n    margin: 0 0 13px;\r\n    color: #ffffff;\r\n    font-size: 28px;\r\n    line-height: 1.3;\r\n    font-weight: 700;\r\n}\r\n\r\n.w3era-usa-cta-description {\r\n    max-width: 690px;\r\n    margin: 0 auto 25px;\r\n    color: #d9dbe8;\r\n    font-size: 16px;\r\n    line-height: 1.7;\r\n}\r\n\r\n.w3era-usa-cta-buttons {\r\n    display: flex;\r\n    align-items: center;\r\n    justify-content: center;\r\n    flex-wrap: wrap;\r\n    gap: 12px;\r\n}\r\n\r\n.w3era-usa-cta-primary,\r\n.w3era-usa-cta-secondary {\r\n    display: inline-flex;\r\n    align-items: center;\r\n    justify-content: center;\r\n    min-height: 46px;\r\n    padding: 12px 23px;\r\n    border-radius: 7px;\r\n    text-decoration: none !important;\r\n    font-size: 15px;\r\n    line-height: 1.2;\r\n    font-weight: 700;\r\n    transition: all 0.25s ease;\r\n    box-sizing: border-box;\r\n}\r\n\r\n.w3era-usa-cta-primary {\r\n    background: #1b94d1;\r\n    color: #ffffff !important;\r\n    border: 1px solid #1b94d1;\r\n}\r\n\r\n.w3era-usa-cta-primary:hover {\r\n    background: #147eaf;\r\n    border-color: #147eaf;\r\n    transform: translateY(-2px);\r\n    box-shadow: 0 7px 18px rgba(27, 148, 209, 0.25);\r\n}\r\n\r\n.w3era-usa-cta-secondary {\r\n    background: transparent;\r\n    color: #ffffff !important;\r\n    border: 1px solid rgba(255, 255, 255, 0.45);\r\n}\r\n\r\n.w3era-usa-cta-secondary:hover {\r\n    background: #ffffff;\r\n    color: #100e2e !important;\r\n    border-color: #ffffff;\r\n    transform: translateY(-2px);\r\n}\r\n\r\n@media (max-width: 600px) {\r\n    .w3era-usa-cta {\r\n        margin: 35px 0;\r\n        padding: 32px 22px;\r\n        border-radius: 12px;\r\n    }\r\n\r\n    .w3era-usa-cta-title {\r\n        font-size: 23px;\r\n    }\r\n\r\n    .w3era-usa-cta-description {\r\n        font-size: 15px;\r\n    }\r\n\r\n    .w3era-usa-cta-buttons {\r\n        flex-direction: column;\r\n        width: 100%;\r\n    }\r\n\r\n    .w3era-usa-cta-primary,\r\n    .w3era-usa-cta-secondary {\r\n        width: 100%;\r\n    }\r\n}\r\n</style>",
+  "summary": "Anchor text is the visible, clickable text inside a hyperlink that tells users and search engines what the linked page or resource is about. For example, in a link that reads \"SEO guide\", the words \"SEO guide\" are the an",
+  "is_favourite": false,
+  "canonical_url": "https://www.w3era.com/blog/seo/what-is-anchor-text/",
+  "seo_meta": {
+    "slug": "blog/seo/what-is-anchor-text",
+    "title": "What Is Anchor Text? A Complete SEO Guide",
+    "description": "Learn what anchor text is, why it matters for SEO, the main types, best practices, examples, internal linking strategies, and common anchor text mistakes.",
+    "authors": "Vikash Bharia",
+    "hreflang": "x-default",
+    "openGraph": {
+      "type": "article",
+      "title": "What Is Anchor Text? A Complete SEO Guide",
+      "description": "Learn what anchor text is, why it matters for SEO, the main types, best practices, examples, internal linking strategies, and common anchor text mistakes.",
+      "authors": [
+        "Vikash Bharia"
+      ],
+      "publishedTime": "2026-08-25T13:23:04"
+    },
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "blog": {
+      "id": 1570,
+      "page": "blog",
+      "image": "https://www.w3era.com/media/images/What-Is-Anchor-Text-A-Complete-Guide.webp",
+      "created_at": "2026-08-25T12:47:14.734666"
+    },
+    "scripts": [
+      {
+        "type": "application/ld+json",
+        "content": {
+          "@graph": [
+            {
+              "@type": "BlogPosting",
+              "image": "https://www.w3era.com/media/images/What-Is-Anchor-Text-A-Complete-Guide.webp",
+              "author": {
+                "name": "Vikash Bharia",
+                "@type": "Person",
+                "image": {
+                  "@id": "https://www.w3era.com/media/Author/vikash-bharia-department-head.webp",
+                  "@type": "ImageObject",
+                  "inLanguage": "en-US",
+                  "description": "As the W3era Head of Digital Marketing, Vikash Bharia oversees a multinational team of more than 150 marketing experts and has delivered more than 10,000 campaigns across industries with success. Vikash comes with a background in paid and organic channels, which enables him to develop and execute integrated campaigns that yield awareness, engagement, and return on investment. Vikash is defined by futuristically inclined leadership and is strongly results-driven."
+                }
+              },
+              "@context": "https://schema.org",
+              "headline": "What Is Anchor Text? A Complete SEO Guide",
+              "publisher": {
+                "logo": {
+                  "url": "https://www.w3era.com/_next/image/?url=%2Fimages%2Flogo.png&w=256&q=75",
+                  "@type": "ImageObject"
+                },
+                "name": "W3era",
+                "@type": "Organization"
+              },
+              "dateModified": "2026-08-25",
+              "datePublished": "2026-08-25",
+              "mainEntityOfPage": {
+                "@id": "https://www.w3era.com/blog/seo/what-is-anchor-text/",
+                "@type": "WebPage"
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "name": "What is anchor text in SEO?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Anchor text is the visible, clickable text of a hyperlink. In SEO, it gives users and search engines context about the page the link points to.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Why is anchor text important?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Anchor text tells readers what to expect before they click and helps search engines understand the linked page and how pages on a site relate to each other.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What are the main types of anchor text?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "The eight common types are exact-match, partial-match, phrase-match, branded, naked URL, generic, image (alt text), and compound or brand-plus-keyword anchors.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Is exact-match anchor text bad?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "No. Exact-match anchor text is fine when it naturally describes the destination. It becomes a problem when keyword-rich anchors are repeated or built mainly to manipulate rankings.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How long should anchor text be?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Long enough to describe the destination and short enough to stay readable. Google recommends anchor text that is descriptive and reasonably concise, which is usually a few words rather than a full sentence.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Should internal links use exact-match keywords?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "They can, when the phrase accurately describes the destination and fits the sentence. Because you control internal links, vary the wording naturally rather than repeating one exact phrase on every link.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Should every backlink use branded anchor text?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "No. Natural backlink profiles include branded, descriptive, URL, and generic anchors chosen by the linking sites. You usually can't control backlink wording, and you shouldn't try to force one type.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Do image links have anchor text?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Yes. When an image is used as a link, Google uses the image's alt attribute as the anchor text, so linked images should have descriptive alt text.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What is the difference between anchor text and a backlink?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "A backlink is a link from another website to yours. Anchor text is the clickable wording of any link, including backlinks and internal links.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What is the difference between anchor text and a hyperlink?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "A hyperlink is the whole link, including its destination URL. Anchor text is only the visible, clickable part of that hyperlink.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Can anchor text affect rankings?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Anchor text provides context that helps Google understand linked pages, so it can contribute to relevance. It works alongside many other factors, and manipulative anchor patterns can violate Google's spam policies.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What is anchor text over-optimization?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Over-optimization is an unnatural concentration of keyword-rich, often commercial, anchors pointing to a page. It usually results from link building that dictates exact anchors rather than earning editorial links.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How can I audit anchor text?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Export your internal links with a crawler such as Screaming Frog and your backlink anchors from Ahrefs, Semrush, or Search Console. Then categorize the anchors, look for generic, irrelevant, or repeated patterns, and compare your profile with pages that rank for your target keywords.",
+                    "@type": "Answer"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

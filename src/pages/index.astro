@@ -1,16 +1,60 @@
 ---
----
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/layout/SiteHeader.astro';
+import SiteFooter from '../components/layout/SiteFooter.astro';
+import HeroV2 from '../features/home/components/HomeHeroSection.astro';
+import ClientTrustV2 from '../features/home/components/ClientTrustSection.astro';
+import AwardsShowcaseV2 from '../features/home/components/AwardsShowcaseSection.astro';
+import CaseStudiesV2 from '../features/home/components/HomeCaseStudiesSection.astro';
+import ServicesShowcaseV2 from '../features/home/components/HomeServicesShowcase';
+import ConnectedRevenueV2 from '../features/home/components/ConnectedRevenueSection';
+import TestimonialsV2 from '../features/home/components/TestimonialsSection';
+import WrankerShowcaseV2 from '../features/home/components/WrankerShowcaseSection';
+import CompanyAndProcessV2 from '../features/home/components/CompanyProcessSection';
+import PricingSectionV2 from '../features/home/components/HomePricingSection.astro';
+import BlogsAndFaqV2 from '../features/home/components/HomeBlogsAndFaqSection.astro';
+import { readEndpoint, readMeta } from '../lib/static-data';
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+const home = readEndpoint<any>('home/') ?? {};
+const employeesData = readEndpoint<any>('employee/');
+const meta = readMeta('/');
+
+const valuedClients = home?.valued_clients ?? home?.brand ?? [];
+const provenResults = home?.proven_results ?? [];
+const videoStories = home?.clients_say?.[0]?.cards ?? home?.clients_say?.[0]?.card ?? [];
+const employees = employeesData?.employees ?? employeesData?.data ?? [];
+const blogs = home?.blog ?? [];
+const faqs = home?.faq ?? [];
+---
+<BaseLayout
+  title={meta?.title ?? 'W3era® | Performance Driven Digital Marketing Company'}
+  description={meta?.description ?? 'W3Era helps businesses turn search visibility into measurable growth through SEO, Google Ads, Local SEO, and our proprietary WRanker platform.'}
+  meta={meta}
+  bodyClass="w3-v2-root"
+>
+  <SiteHeader />
+  <main id="v2-main-content">
+    <div class="flex flex-col">
+      <HeroV2 />
+      <ClientTrustV2
+        apiClients={valuedClients}
+        layout="marquee"
+        showHeader={false}
+      />
+    </div>
+    <AwardsShowcaseV2 />
+    <CaseStudiesV2 provenResults={provenResults} />
+    <ServicesShowcaseV2 client:visible />
+    <ConnectedRevenueV2
+      client:visible
+      teamLeaderImage="https://www.w3era.com/media/Author/vikash-bharia-department-head.webp"
+      teamLeaderAlt="Vikash Bharia, W3Era Digital Marketing Head"
+    />
+    <TestimonialsV2 client:visible videoStories={videoStories} />
+    <WrankerShowcaseV2 client:visible />
+    <CompanyAndProcessV2 client:visible employees={employees} />
+    <PricingSectionV2 />
+    <BlogsAndFaqV2 blogs={blogs} faqs={faqs} />
+  </main>
+  <SiteFooter />
+</BaseLayout>

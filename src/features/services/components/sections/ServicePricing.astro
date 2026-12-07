@@ -1,0 +1,132 @@
+---
+interface Props {
+  pricingPackages?: any[];
+  ourPackage?: any[];
+  packageCategory?: any[];
+}
+
+const { pricingPackages = [], ourPackage = [], packageCategory = [] } = Astro.props;
+const hasStructured = Array.isArray(pricingPackages) && pricingPackages.length > 0;
+const hasOurPackage = Array.isArray(ourPackage) && ourPackage.length > 0;
+const hasPkgCategory = Array.isArray(packageCategory) && packageCategory.length > 0;
+---
+{(hasStructured || hasOurPackage || hasPkgCategory) && (
+  <section id="service-pricing" class="bg-white py-14 sm:py-16 border-b border-slate-100">
+    <div class="w3-svc-container">
+      <div class="max-w-2xl mb-10">
+        <span class="inline-flex items-center px-3 py-1 rounded-full bg-[#F1F8FC] text-[#045E8B] text-xs font-semibold uppercase tracking-wide">
+          Transparent Plans
+        </span>
+        <h2 class="mt-3 text-[26px] sm:text-[34px] font-bold text-[#333333] tracking-tight leading-[1.18]">
+          Packages Built for <span class="text-[#1090D0]">Measurable Growth</span>
+        </h2>
+      </div>
+
+      {hasStructured && (
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+          {pricingPackages.map((pkg: any, idx: number) => {
+            const isFeatured = idx === 1 || pkg.is_popular;
+            const features = Array.isArray(pkg.features) ? pkg.features : [];
+            return (
+              <article
+                class={`rounded-2xl border p-6 sm:p-7 flex flex-col justify-between ${
+                  isFeatured ? 'border-[#1090D0] bg-[#F1F8FC]/60 shadow-md' : 'border-slate-200 bg-white shadow-sm'
+                }`}
+              >
+                <div>
+                  <div class="flex items-center justify-between gap-2">
+                    <h3 class="text-xl font-bold text-[#333333]">{pkg.title || pkg.name}</h3>
+                    {isFeatured && (
+                      <span class="px-2.5 py-0.5 rounded-full bg-[#1090D0] text-white text-[11px] font-bold uppercase">
+                        Recommended
+                      </span>
+                    )}
+                  </div>
+                  {pkg.price && (
+                    <p class="mt-4 text-3xl font-extrabold text-[#333333]">
+                      {pkg.price}
+                      {pkg.period && <span class="text-sm font-medium text-[#7E8287] ml-1">{pkg.period}</span>}
+                    </p>
+                  )}
+                  {pkg.description && features.length === 0 && (
+                    <div class="w3-svc-prose mt-4 text-sm" set:html={pkg.description} />
+                  )}
+                  {features.length > 0 && (
+                    <ul class="mt-5 space-y-2 text-sm text-[#535353]">
+                      {features.map((feat: any) => (
+                        <li class="flex items-start gap-2">
+                          <span class="text-[#1090D0] font-bold" aria-hidden="true">✓</span>
+                          <span>{typeof feat === 'string' ? feat : feat?.title || ''}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+                <div class="mt-6 pt-5 border-t border-slate-200/80">
+                  <a
+                    href="/get-a-free-quote/"
+                    class={`w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg font-semibold text-sm transition-colors ${
+                      isFeatured
+                        ? 'bg-[#DA103F] hover:bg-[#b80d34] text-white'
+                        : 'bg-white border border-slate-300 hover:border-[#1090D0] text-[#333333] hover:text-[#1090D0]'
+                    }`}
+                  >
+                    <span>Get Started</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      )}
+
+      {hasOurPackage && !hasStructured && (
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          {ourPackage.slice(0, 4).map((pkg: any, idx: number) => (
+            <article class={`rounded-2xl border p-6 flex flex-col justify-between ${idx === 1 ? 'border-[#1090D0] bg-[#F1F8FC]/60' : 'border-slate-200 bg-white'}`}>
+              <div>
+                <h3 class="text-lg font-bold text-[#100E2E]">{pkg.title || pkg.name || `Plan ${idx + 1}`}</h3>
+                {pkg.price && <p class="mt-2 text-2xl font-extrabold text-[#1090D0]">{pkg.price}</p>}
+                {pkg.description && <div class="mt-3 text-sm text-[#535353]" set:html={pkg.description} />}
+              </div>
+              <a
+                href={pkg.slug ? `/${String(pkg.slug).replace(/^\/+|\/+$/g, '')}/` : '/get-a-free-quote/'}
+                class="mt-5 inline-flex items-center justify-center rounded-lg bg-[#DA103F] hover:bg-[#b80d34] px-4 py-2.5 text-sm font-semibold text-white"
+              >
+                Request Quote →
+              </a>
+            </article>
+          ))}
+        </div>
+      )}
+
+      {hasPkgCategory && (
+        <div class="mt-10 overflow-x-auto rounded-2xl border border-slate-200">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-[#100E2E] text-white">
+              <tr>
+                <th class="px-4 py-3 font-semibold">Deliverable</th>
+                <th class="px-4 py-3 font-semibold text-center">Basic</th>
+                <th class="px-4 py-3 font-semibold text-center">Advanced</th>
+                <th class="px-4 py-3 font-semibold text-center">Professional</th>
+                <th class="px-4 py-3 font-semibold text-center">Enterprise</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+              {packageCategory.flatMap((cat: any) => cat.card || []).slice(0, 24).map((row: any) => (
+                <tr class="hover:bg-[#F8FAFC]">
+                  <td class="px-4 py-3 font-medium text-[#100E2E]">{row.title}</td>
+                  <td class="px-4 py-3 text-center text-[#535353]">{row.basic_type === 'true' ? '✓' : row.basic_type === 'false' ? '—' : row.basic_type}</td>
+                  <td class="px-4 py-3 text-center text-[#535353]">{row.advance_type === 'true' ? '✓' : row.advance_type === 'false' ? '—' : row.advance_type}</td>
+                  <td class="px-4 py-3 text-center text-[#535353]">{row.professional_type === 'true' ? '✓' : row.professional_type === 'false' ? '—' : row.professional_type}</td>
+                  <td class="px-4 py-3 text-center text-[#535353]">{row.premium_type === 'true' ? '✓' : row.premium_type === 'false' ? '—' : row.premium_type}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </div>
+  </section>
+)}

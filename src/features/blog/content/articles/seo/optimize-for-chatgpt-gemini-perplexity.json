@@ -1,0 +1,376 @@
+{
+  "id": 1409,
+  "page": "blog",
+  "slug_link": "optimize-for-chatgpt-gemini-perplexity",
+  "tag": {},
+  "image": "https://www.w3era.com/media/images/How-to-Optimize-for-ChatGPT-Gemini-and-Perplexity_1.webp",
+  "image_alt": "How to Optimise for ChatGPT, Gemini, and Perplexity with LLM Optimisation",
+  "excel_upload": null,
+  "title": "How to Optimise for ChatGPT, Gemini, and Perplexity with LLM Optimisation",
+  "blog_date": "2026-06-04",
+  "faq_title": "FAQs",
+  "category": "SEO",
+  "category_slug": "seo",
+  "reading_time": 5,
+  "tag_blogs": [
+    {
+      "id": 833,
+      "title": "Google Clarifies AEO & GEO for AI Search: You Need to Know Everything",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-clarifies-aeo-and-geo-ai-search-era",
+      "blog_date": "2026-12-04",
+      "image": "https://www.w3era.com/media/images/W3Era-AEO-GEO-AI-Search-Feature-Image.webp",
+      "image_alt": "Google Clarifies AEO & GEO for AI Search",
+      "summary": ""
+    },
+    {
+      "id": 378,
+      "title": "The Future of Search: How AI is Personalizing Search Intent",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "future-of-search-how-ai-personalizing-search-intent",
+      "blog_date": "2026-12-03",
+      "image": "https://www.w3era.com/media/images/ai_personalized_search_original_feature_1024x462.webp",
+      "image_alt": "The Future of Search: How AI is Personalizing Search Intent",
+      "summary": "The future of search is AI-driven, focusing on personalized, intuitive results that anticipate user needs while addressing ethical concerns like privacy and bias. Businesses must adapt by prioritizing user-centric content, transparency, and ethical AI practices to stay competitive in this evolving landscape."
+    },
+    {
+      "id": 1636,
+      "title": "How to Choose Your Next Service Area Using Search Demand and Booked Jobs",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "how-to-choose-your-next-service-area",
+      "blog_date": "2026-11-25",
+      "image": "https://www.w3era.com/media/images/how-to-choose-your-next-service-area.webp",
+      "image_alt": "How to Choose a Service Area for Your Business",
+      "summary": ""
+    },
+    {
+      "id": 1277,
+      "title": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "forum-posting-sites-list",
+      "blog_date": "2026-11-28",
+      "image": "https://www.w3era.com/media/images/Forum_Posting_Sites_List_for_SEO_2027_High-Authority_Forum_Submission_Sites_1.webp",
+      "image_alt": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "summary": ""
+    }
+  ],
+  "blog_author": {
+    "name": "Vikash Bharia",
+    "slug": "vikash-bharia",
+    "designation": "Digital Marketing Head",
+    "profile_image": "https://www.w3era.com/media/Author/vikash-bharia-department-head.webp",
+    "description": "<div>As the W3era Head of Digital Marketing, Vikash Bharia oversees a multinational team of more than 150 marketing experts and has delivered more than 10,000 campaigns across industries with success. Vikash comes with a background in paid and organic channels, which enables him to develop and execute integrated campaigns that yield awareness, engagement, and return on investment. Vikash is defined by futuristically inclined leadership and is strongly results-driven.</div>"
+  },
+  "recent_news": [
+    {
+      "id": 1604,
+      "title": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "category": {
+        "id": 21,
+        "name": "Digital Marketing",
+        "category_slug": "digital-marketing",
+        "description": null,
+        "news_description": null
+      },
+      "slug_link": "dpdp-act-2026",
+      "blog_date": "2026-09-26",
+      "image": "https://www.w3era.com/media/images/How-Indias-New-Data-Privacy-Rules-Are-Changing-Digital-Marketing.jpg?format=webp&quality=40",
+      "image_alt": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "summary": ""
+    },
+    {
+      "id": 1511,
+      "title": "Google Adds New FAQ Section to AI Max Help Document, And Quietly Removes API Warning",
+      "category": {
+        "id": 23,
+        "name": "Google Updates",
+        "category_slug": "google-updates",
+        "description": "<h1>Stay Ahead with the Latest Google Algorithm Updates</h1>\r\n\r\n<p>Google constantly refines its search algorithm to deliver more relevant and trustworthy results&mdash;impacting everything from rankings to visibility. In this blog category, we break down every major Google update, from core algorithm changes to spam filters and helpful content rollouts. Whether you&rsquo;re an SEO expert or a business owner, understanding these updates helps you adapt faster, avoid penalties, and maintain your competitive edge. Learn how each change affects site performance, what actions to take, and how to future-proof your SEO strategy in a rapidly evolving search landscape.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-ai-max-faq-update",
+      "blog_date": "2026-07-09",
+      "image": "https://www.w3era.com/media/images/google-ai-max-faq-update.webp",
+      "image_alt": "Google AI Max FAQ Update",
+      "summary": ""
+    },
+    {
+      "id": 1506,
+      "title": "Google Search Console Now Lets Creators Track Instagram, TikTok, X, and YouTube Performance",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-search-console-social-performance",
+      "blog_date": "2026-07-08",
+      "image": "https://www.w3era.com/media/images/google-search-console-social-performance.webp",
+      "image_alt": "Google Search Console Social Performance",
+      "summary": ""
+    },
+    {
+      "id": 1501,
+      "title": "Google Confirms It Does Not Use llms-author.txt or Content-Signal Headers",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-lcp-fixes",
+      "blog_date": "2026-07-07",
+      "image": "https://www.w3era.com/media/images/google-lcp-fixes.webp",
+      "image_alt": "Google LCP Fixes",
+      "summary": ""
+    },
+    {
+      "id": 1490,
+      "title": "Google Business Profile Review Penalties Are Now Additive  Repeat Violations, Double the Restriction",
+      "category": {
+        "id": 26,
+        "name": "Local Seo",
+        "category_slug": "local-seo",
+        "description": "<h1>Local SEO Blog: Dominate Your Local Market</h1>\r\n\r\n<p>Targeting customers in a specific region? Our Local SEO blog shares everything from Google Business Profile optimization to citation building and local link strategies. Learn how to rank for &ldquo;near me&rdquo; searches, improve map pack visibility, and turn local traffic into loyal customers.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-business-profile-review-penalties",
+      "blog_date": "2026-07-04",
+      "image": "https://www.w3era.com/media/images/google-business-profile-review-penalties.webp",
+      "image_alt": "google-business-profile-review-penalties",
+      "summary": ""
+    }
+  ],
+  "blog_faq": [
+    {
+      "faq_title": "How do I optimise my website for ChatGPT?",
+      "faq_description": "<p>To optimise your website for ChatGPT, make sure important pages are crawlable, indexable, well-structured, and supported by credible sources. Allow OAI-SearchBot if you want your site considered for ChatGPT search answers, create direct answer sections, use clear schema, and submit your site to Bing Webmaster Tools because ChatGPT search may use web retrieval and search sources.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How do I optimise for Gemini and Google AI Overviews?",
+      "faq_description": "<p>To optimise for Gemini and Google AI Overviews, focus on Google SEO fundamentals: indexability, helpful content, clear structure, strong E-E-A-T, and accurate structured data. Google says AI Overviews and AI Mode use Search systems and require pages to be indexed and eligible for snippets, so strong traditional SEO remains essential. <a href=\"https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data\">(Google for Developers)</a></p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How do I get cited in Perplexity?",
+      "faq_description": "<p>To improve your chances of being cited in Perplexity, publish fresh, source-backed content that directly answers conversational questions. Allow PerplexityBot, avoid hiding key content behind scripts or paywalls, use concise paragraphs, cite primary sources, and keep pages updated. Perplexity documents PerplexityBot as a crawler designed to surface and link websites in search results. <a href=\"https://docs.perplexity.ai/docs/resources/perplexity-crawlers\">(Perplexity)</a></p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What is the difference between GEO and LLM optimisation?",
+      "faq_description": "<p>GEO focuses on improving visibility in generative search responses, while LLM optimisation is broader and includes how large language models access, understand, retrieve, and cite content. In practice, both overlap. GEO emphasizes AI answer visibility; LLM optimisation includes technical crawl access, semantic clarity, content structure, citations, and entity authority.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Does schema markup help with AI citations?",
+      "faq_description": "<p>Schema markup can help search engines understand page context, but it does not guarantee AI citations. Use Article, BreadcrumbList, Organization, Person, and FAQPage schema where appropriate. Google says structured data can help classify page content, but it also says there is no special schema required for generative AI search. <a href=\"https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data\">(Google for Developers)</a></p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Is LLM optimisation the same as SEO?",
+      "faq_description": "<p>No, LLM optimisation is not the same as SEO, but it depends on SEO fundamentals. SEO helps pages get crawled, indexed, ranked, and trusted. LLM optimisation adds <a href=\"https://www.w3era.com/seo/services/ai-content-optimization/\">answer-first formatting</a>, source citations, crawler access for AI search tools, entity consistency, and AI visibility tracking so content can be used in generated answers.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Can AI SEO guarantee ChatGPT, Gemini, or Perplexity visibility?",
+      "faq_description": "<p>No, AI SEO cannot guarantee visibility or citations in ChatGPT, Gemini, Perplexity, AI Overviews, or AI Mode. It can improve eligibility, clarity, crawlability, and citation-readiness. AI systems choose sources based on many factors, including retrieval results, authority signals, freshness, relevance, and how confidently the content supports the answer.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How often should AI SEO content be updated?",
+      "faq_description": "<p>AI SEO content should be reviewed at least quarterly, and faster for topics where platforms, tools, regulations, or search behaviour change often. Update statistics, screenshots, crawler guidance, FAQs, examples, and dateModified schema. Freshness is especially important for Perplexity-style answer engines and Google queries where current information matters.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What content formats work best for AI search engines?",
+      "faq_description": "<p>The best formats for AI search include short definitions, step-by-step instructions, comparison tables, checklists, FAQs, pros-and-cons sections, and source-backed explanations. These formats help answer engines extract specific information without distorting the context. The goal is not to write only for AI, but to make useful human content easier to parse.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How do I measure LLM optimisation performance?",
+      "faq_description": "<p>Measure LLM optimisation through AI citation tracking, brand mention tracking, referral traffic, server log analysis, prompt testing, and conversions from AI-referred users. OpenAI says ChatGPT referral URLs can include utm_source=chatgpt.com, which can help with analytics tracking. <a href=\"https://help.openai.com/en/articles/12627856-publishers-and-developers-faq\">(OpenAI Help Center)</a> Also track competitors cited for your target prompts.</p>",
+      "faq_publish": true
+    }
+  ],
+  "body": "<blockquote>\n<p>LLM optimisation is the process of making content easier for large language models and AI search engines to access, interpret, verify, and cite. It combines technical crawl access, answer-first content, semantic entity clarity, structured data, credible sources, and E-E-A-T signals so pages can be considered for ChatGPT, Gemini, Perplexity, AI Overviews, and AI Mode.</p>\n</blockquote>\n<p>Your pages can rank on Google and still be missing from answers generated by ChatGPT, Gemini, and Perplexity. The problem is no longer just keywords; it is whether AI systems can access, understand, trust, and reuse your content as supporting evidence. This matters now because Google says its generative AI features, including <strong><a href=\"https://www.w3era.com/seo/services/ai-overviews-optimization/\">AI-generated search summaries</a></strong> and AI Mode, rely on Search ranking systems, retrieval-augmented generation, and query fan-out to surface useful web sources. ChatGPT search also gives timely answers with links to web sources, while Perplexity documents crawlers designed to surface and link websites in its results. </p>\n<p>In this guide, you will learn how to optimise for ChatGPT, Gemini, and Perplexity using LLM optimisation, semantic SEO, GEO, and AEO. You will also get a practical framework, platform-specific actions, measurement steps, FAQs, and a checklist your team can implement.</p>\n<h2><span style=\"font-size:16px;\"><strong>Key Takeaways</strong></span></h2>\n<div class=\"keyTakeWay\">\n<ul>\n<li>LLM optimisation does not replace SEO; Google says its generative AI search features are rooted in core Search ranking and quality systems. </li>\n<li>AI visibility depends on four practical factors: crawlability, answer clarity, <strong><a href=\"https://www.w3era.com/seo/services/entity-seo/\">entity consistency</a></strong>, and source credibility.</li>\n<li>ChatGPT, Gemini, and Perplexity do not use identical discovery paths, so your strategy should cover Google indexing, Bing/search retrieval, AI crawlers, and citation-worthy content.</li>\n<li>Structured data helps search engines understand page context, but Google says there is no special schema required for generative AI search. </li>\n<li>AI answers can reduce clicks, so brands should track mentions, citations, referral traffic, and assisted conversions—not rankings alone.</li>\n<li>The strongest AI-search content is specific, well-sourced, experience-led, updated, and written in answer-ready sections.</li>\n</ul>\n</div>\n<h2>Why Optimising for ChatGPT, Gemini, and Perplexity Matters Now</h2>\n<p>AI search is changing how users discover brands. Google reported that AI Overviews had more than 1.5 billion monthly users across over 200 countries and territories, and AI Overviews are available in more than 40 languages. </p>\n<p>The traffic impact is already measurable. Pew Research Center found that users who encountered a Google AI summary clicked a traditional search result in 8% of visits, compared with 15% when no AI summary appeared; users clicked a link inside the AI summary in only 1% of visits. Semrush also found AI Overviews appearing for 15.69% of tracked queries in November 2025 after peaking near 24.61% in July, with commercial, transactional, and navigational AI Overview triggers increasing during 2025. </p>\n<p>For businesses, the implication is clear: ranking is still important, but it is no longer the only visibility layer. Your content must be strong enough to rank, structured enough to extract, and credible enough to cite.</p>\n<h2>How ChatGPT, Gemini, and Perplexity Find and Use Content</h2>\n<table>\n<tbody>\n<tr>\n<td><strong>Platform</strong></td>\n<td><strong>How visibility usually works</strong></td>\n<td><strong>What to optimise</strong></td>\n</tr>\n<tr>\n<td>ChatGPT</td>\n<td>ChatGPT search can return timely answers with links to relevant web sources; OpenAI’s OAI-SearchBot is used for ChatGPT search features. </td>\n<td>Allow OAI-SearchBot, submit to Bing Webmaster Tools, create clear answer blocks, and use strong citations.</td>\n</tr>\n<tr>\n<td>Gemini / Google AI Overviews / AI Mode</td>\n<td>Google says AI features use Search systems, RAG, query fan-out, and indexed pages eligible for snippets. </td>\n<td>Follow <strong><a href=\"https://www.w3era.com/seo/services/\">SEO fundamentals</a></strong>, indexability, E-E-A-T, structured content, entity clarity, and helpful content.</td>\n</tr>\n<tr>\n<td>Perplexity</td>\n<td>PerplexityBot is designed to surface and link websites in Perplexity search results; Perplexity-User may fetch pages for user-requested answers. </td>\n<td>Allow PerplexityBot, publish fresh source-backed pages, include citations, and monitor referrals/logs.</td>\n</tr>\n</tbody>\n</table>\n<h3>Training data vs. retrieval: the important difference</h3>\n<p>Do not treat every AI system as if it works the same way. Some AI responses rely on model knowledge learned during training, while AI search experiences often use live or near-live retrieval from search indexes, crawlers, or web pages. For marketers, the actionable layer is retrieval: make sure your best pages are crawlable, indexed, well-structured, and supported by sources.</p>\n<h2>The W3era SOURCE Framework for LLM Optimisation</h2>\n<p>Use the SOURCE Framework to optimise pages for Google organic results, AI Overviews, AI Mode, ChatGPT, Gemini, Perplexity, and answer engines.</p>\n<table>\n<tbody>\n<tr>\n<td><strong>Step</strong></td>\n<td><strong>Meaning</strong></td>\n<td><strong>What to do</strong></td>\n</tr>\n<tr>\n<td>S — Search-ready access</td>\n<td>AI systems need accessible content.</td>\n<td>Make pages indexable, avoid accidental noindex, check robots.txt, submit XML sitemaps, and allow relevant AI search crawlers.</td>\n</tr>\n<tr>\n<td>O — Original proof</td>\n<td>AI answers prefer useful, non-commodity evidence.</td>\n<td>Add first-hand examples, screenshots, expert commentary, benchmarks, and verified case studies.</td>\n</tr>\n<tr>\n<td>U — User-intent answers</td>\n<td>AI engines extract direct answers.</td>\n<td>Add 40–60 word answer blocks, question-based H2s, concise definitions, and step-by-step guidance.</td>\n</tr>\n<tr>\n<td>R — Retrieval-friendly structure</td>\n<td>Content must be easy to parse.</td>\n<td>Use clean H2/H3 hierarchy, tables, lists, descriptive anchors, schema, and short sections.</td>\n</tr>\n<tr>\n<td>C — Citation credibility</td>\n<td>AI answers need support.</td>\n<td>Cite official docs, research papers, reputable studies, and primary sources. Avoid unsupported stats.</td>\n</tr>\n<tr>\n<td>E — Entity consistency</td>\n<td>LLMs rely on semantic relationships.</td>\n<td>Use consistent names for W3era, ChatGPT, Gemini, Perplexity, GEO, AEO, LLM optimisation, and related entities.</td>\n</tr>\n</tbody>\n</table>\n<h2>Step-by-Step LLM Optimisation Workflow</h2>\n<h3>Step 1: Map AI-style search intent</h3>\n<p>Start with the questions users ask in AI tools, not just keywords. For this page, map prompts such as:</p>\n<p>· How do I optimise my website for ChatGPT?</p>\n<p>· How can my brand appear in Perplexity citations?</p>\n<p>· Does Gemini use Google rankings?</p>\n<p>· What is LLM optimisation?</p>\n<p>· How is GEO different from AEO?</p>\n<p>· How do I track AI search visibility?</p>\n<p>Google’s documentation says AI features may use query fan-out, meaning one user query can trigger multiple related searches across subtopics and sources. This makes <strong><a href=\"https://www.w3era.com/seo/services/topical-authority-seo/\">topical coverage and internal linking</a></strong> more important.</p>\n<h3>Step 2: Add answer-first sections</h3>\n<p>Each major section should begin with a direct answer before expanding into detail. This helps with featured snippets, People Also Ask, voice-style answers, and LLM extraction.</p>\n<p><strong>Before:</strong></p>\n<p>AI search is changing fast, and businesses need to adapt.</p>\n<p><strong>After:</strong></p>\n<p>To optimise for AI search, create crawlable, source-backed pages with direct answers, clear entities, <strong><a href=\"https://www.w3era.com/seo/services/schema-markup/\">structured data markup</a></strong> and expert proof that AI systems can understand and cite.</p>\n<h3>Step 3: Build citation-worthy evidence</h3>\n<p>The GEO research paper from Princeton-linked researchers found that <strong><a href=\"https://www.w3era.com/seo/services/generative-engine-optimization/\">Generative Engine Optimisation</a></strong> methods can improve source visibility by up to 40% across tested queries and engines, but the effect varies by domain.Treat this as a research finding, not a guarantee.</p>\n<p>Use evidence such as:</p>\n<p>· Official platform documentation</p>\n<p>· Original screenshots</p>\n<p>· Verified client examples</p>\n<p>· Expert quotes</p>\n<p>· Updated statistics</p>\n<p>· Comparison tables</p>\n<p>· Real implementation checklists</p>\n<h3>Step 4: Strengthen technical access</h3>\n<p>For ChatGPT search, OpenAI states that sites opted out of OAI-SearchBot will not be shown in ChatGPT search answers, although they may still appear as navigational links. Perplexity recommends allowing PerplexityBot to help ensure a site can appear in Perplexity search results. </p>\n<p>Example robots.txt direction:</p>\n<p>User-agent: OAI-SearchBot<br/>\r\nAllow: /<br/>\n<br/>\r\nUser-agent: PerplexityBot<br/>\r\nAllow: /</p>\n<p>Also verify that Googlebot can crawl the page, the page is indexable, canonical tags are correct, and important content is not hidden behind scripts or login walls.</p>\n<h3>Step 5: Add structured data without overclaiming</h3>\n<p>Structured data gives search engines explicit clues about page meaning and can help Google understand content, authors, dates, images, and entities.  However, Google also says there is no special schema.org markup required for generative AI search, and structured data is not a shortcut for AI Overview inclusion. </p>\n<p>Use schema because it supports clarity, not because it guarantees AI citations.</p>\n<h3>Step 6: Measure AI visibility</h3>\n<p>Track more than rankings:</p>\n<table>\n<tbody>\n<tr>\n<td><strong>Metric</strong></td>\n<td><strong>How to measure</strong></td>\n</tr>\n<tr>\n<td>AI citations</td>\n<td>Run a fixed prompt set weekly across ChatGPT, Gemini, Perplexity, and AI Mode.</td>\n</tr>\n<tr>\n<td>AI referral traffic</td>\n<td>Monitor GA4 referrals and UTM data. OpenAI says ChatGPT referral URLs include utm_source=chatgpt.com. </td>\n</tr>\n<tr>\n<td>Brand mentions</td>\n<td>Record whether the brand is mentioned, cited, ignored, or replaced by competitors.</td>\n</tr>\n<tr>\n<td>Query coverage</td>\n<td>Track which AI-style questions your page answers directly.</td>\n</tr>\n<tr>\n<td>Source freshness</td>\n<td>Review dates, citations, and outdated claims quarterly.</td>\n</tr>\n<tr>\n<td>Crawl activity</td>\n<td>Check server logs for Googlebot, OAI-SearchBot, PerplexityBot, and other relevant bots.</td>\n</tr>\n</tbody>\n</table>\n<h2>Traditional SEO vs. AI SEO vs. LLM Optimisation</h2>\n<table>\n<tbody>\n<tr>\n<td><strong>Area</strong></td>\n<td><strong>Traditional SEO</strong></td>\n<td><strong>AI SEO / LLM Optimisation</strong></td>\n</tr>\n<tr>\n<td>Primary goal</td>\n<td>Rank and earn clicks</td>\n<td>Be found, trusted, summarised, and cited</td>\n</tr>\n<tr>\n<td>Content format</td>\n<td>Keyword-targeted pages</td>\n<td>Answer-first, entity-rich, source-backed content</td>\n</tr>\n<tr>\n<td>Measurement</td>\n<td>Rankings, traffic, CTR</td>\n<td>Citations, mentions, referrals, assisted conversions</td>\n</tr>\n<tr>\n<td>Technical focus</td>\n<td>Crawlability, indexation, speed</td>\n<td>Crawlability plus AI crawler access and extractable HTML</td>\n</tr>\n<tr>\n<td>Authority</td>\n<td>Links, topical authority, E-E-A-T</td>\n<td>Links plus citations, expert proof, entity consistency</td>\n</tr>\n<tr>\n<td>Search behaviour</td>\n<td>Shorter keyword queries</td>\n<td>Conversational, multi-part, task-based prompts</td>\n</tr>\n</tbody>\n</table>\n<h2>GEO Optimisation: How to Make Content Citation-Worthy</h2>\n<p>Generative Engine Optimisation focuses on increasing the chance that your content becomes a trusted source in AI-generated answers. It is not about manipulating AI tools. It is about making useful information easier to retrieve, verify, and cite.</p>\n<p>To improve GEO readiness:</p>\n<p>· Use direct claims supported by credible sources.</p>\n<p>· Add original insights that competitors cannot easily duplicate.</p>\n<p>· Include definitions, examples, tables, and step-by-step workflows.</p>\n<p>· Keep content updated with accurate dateModified schema.</p>\n<p>· Link related pages into a topical cluster.</p>\n<p>· Avoid vague claims such as “best solution” without proof.</p>\n<p>· Add author and reviewer details to reinforce trust.</p>\n<p>Google’s own guidance emphasizes unique, helpful, people-first content and warns against simply recycling what others have already said. </p>\n<h2>AEO Optimisation: How to Structure for Answers</h2>\n<p>Answer Engine Optimisation helps your content satisfy direct-answer formats such as featured snippets, People Also Ask, voice answers, AI summaries, and zero-click search.</p>\n<p>Use these AEO patterns:</p>\n<table>\n<tbody>\n<tr>\n<td><strong>Query type</strong></td>\n<td><strong>Best content format</strong></td>\n<td><strong>Example heading</strong></td>\n</tr>\n<tr>\n<td>Definition</td>\n<td>40–60 word paragraph</td>\n<td>What is LLM optimisation?</td>\n</tr>\n<tr>\n<td>Process</td>\n<td>Numbered steps</td>\n<td>How do you optimise for ChatGPT search?</td>\n</tr>\n<tr>\n<td>Comparison</td>\n<td>Table</td>\n<td>ChatGPT vs Gemini vs Perplexity for SEO</td>\n</tr>\n<tr>\n<td>Troubleshooting</td>\n<td>Mistake/fix table</td>\n<td>Why is my content not cited by AI tools?</td>\n</tr>\n<tr>\n<td>Decision support</td>\n<td>Checklist</td>\n<td>LLM optimisation checklist for businesses</td>\n</tr>\n</tbody>\n</table>\n<p>Semrush found that People Also Ask appeared alongside AI Overviews in about 90% of the AIO SERPs it analysed, making question-led content especially useful for AI-era SEO research. </p>\n<h2>Semantic SEO Optimisation</h2>\n<p><strong><a href=\"https://www.w3era.com/seo/services/semantic-seo/\">Topical authority strategy</a> </strong>helps search engines and LLMs understand what your page is about, how concepts relate, and where your brand fits in the topic ecosystem.</p>\n<h3>Important entities to include</h3>\n<p>· ChatGPT</p>\n<p>· Gemini</p>\n<p>· Perplexity</p>\n<p>· Claude</p>\n<p>· Google AI Overviews</p>\n<p>· Google AI Mode</p>\n<p>· LLMs</p>\n<p>· Large language model optimisation</p>\n<p>· AI citations</p>\n<p>· Retrieval-augmented generation</p>\n<p>· Query fan-out</p>\n<p>· Embeddings</p>\n<p>· Structured data</p>\n<p>· Schema.org</p>\n<p>· OAI-SearchBot</p>\n<p>· PerplexityBot</p>\n<p>· E-E-A-T</p>\n<p>· Generative Engine Optimisation</p>\n<p>· Answer Engine Optimisation</p>\n<p>· Semantic SEO</p>\n<h2>AI SEO Optimisation for Google AI Overviews and AI Mode</h2>\n<p>Google says the same foundational SEO practices apply to AI features, and pages must be indexed and eligible to appear with a snippet to be shown as supporting links in AI Overviews or AI Mode.</p>\n<p>For AI SEO readiness:</p>\n<p>· Make the page indexable and crawlable.</p>\n<p>· Add a concise answer near the top.</p>\n<p>· Use descriptive headings.</p>\n<p>· Include supporting data and source citations.</p>\n<p>· Add original expert analysis.</p>\n<p>· Use schema for Article, BreadcrumbList, Organization, Person, and visible FAQs.</p>\n<p>· Build related cluster pages.</p>\n<p>· Keep the page updated.</p>\n<p>· Avoid creating many thin pages for every possible fan-out query; Google warns against scaled content abuse and over-optimisation for query variations. </p>\n<h2>Practical LLM Optimisation Checklist</h2>\n<table>\n<tbody>\n<tr>\n<td><strong>Task</strong></td>\n<td><strong>Status</strong></td>\n</tr>\n<tr>\n<td>Primary keyword appears in SEO title, H1, intro, and one H2.</td>\n<td>☐</td>\n</tr>\n<tr>\n<td>Page includes a 40–60 word quick answer.</td>\n<td>☐</td>\n</tr>\n<tr>\n<td>Each major section answers one clear user question.</td>\n<td>☐</td>\n</tr>\n<tr>\n<td>Content includes platform-specific guidance for ChatGPT, Gemini, and Perplexity.</td>\n<td>☐</td>\n</tr>\n<tr>\n<td>OAI-SearchBot and PerplexityBot are not accidentally blocked.</td>\n<td>☐</td>\n</tr>\n<tr>\n<td>Googlebot can crawl and index the page.</td>\n<td>☐</td>\n</tr>\n<tr>\n<td>Article schema includes author, publisher, datePublished, dateModified, and image.</td>\n<td>☐</td>\n</tr>\n<tr>\n<td>FAQs are visible on the page before FAQPage schema is added.</td>\n<td>☐</td>\n</tr>\n<tr>\n<td>The page links to the GEO pillar and relevant AI SEO service pages.</td>\n<td>☐</td>\n</tr>\n<tr>\n<td>Claims are supported by credible sources.</td>\n<td>☐</td>\n</tr>\n<tr>\n<td>Original examples, screenshots, or expert commentary are included.</td>\n<td>☐</td>\n</tr>\n<tr>\n<td>AI citation tracking is added to the reporting process.</td>\n<td>☐</td>\n</tr>\n</tbody>\n</table>\n<h2>Common Mistakes to Avoid</h2>\n<table>\n<tbody>\n<tr>\n<td><strong>Mistake</strong></td>\n<td><strong>Why it hurts</strong></td>\n<td><strong>Fix</strong></td>\n</tr>\n<tr>\n<td>Treating AI SEO as a replacement for SEO</td>\n<td>Google’s AI features still rely on Search systems.</td>\n<td>Keep <strong><a href=\"https://www.w3era.com/seo/services/technical-seo/\">technical website health</a></strong>, content quality, and authority as the foundation.</td>\n</tr>\n<tr>\n<td>Blocking AI search crawlers accidentally</td>\n<td>ChatGPT and Perplexity have documented search crawlers.</td>\n<td>Review robots.txt, WAF rules, and server logs.</td>\n</tr>\n<tr>\n<td>Publishing generic AI-written summaries</td>\n<td>Commodity content is harder to differentiate.</td>\n<td>Add first-hand examples, expert commentary, and original data.</td>\n</tr>\n<tr>\n<td>Overusing FAQ schema</td>\n<td>FAQ markup is not a magic AI citation tactic.</td>\n<td>Use it only when FAQs are visible and useful.</td>\n</tr>\n<tr>\n<td>Writing long content without answer blocks</td>\n<td>AI systems need extractable sections.</td>\n<td>Start sections with concise answers, then expand.</td>\n</tr>\n<tr>\n<td>Ignoring entity consistency</td>\n<td>Mixed terminology weakens semantic clarity.</td>\n<td>Use stable names and connect related entities.</td>\n</tr>\n<tr>\n<td>Making unsupported ranking claims</td>\n<td>AI citations cannot be guaranteed.</td>\n<td>Use cautious language and cite credible evidence.</td>\n</tr>\n<tr>\n<td>Measuring only organic clicks</td>\n<td>AI search may create visibility without clicks.</td>\n<td>Track citations, mentions, referrals, and assisted conversions.</td>\n</tr>\n<tr>\n<td>Creating thin pages for every prompt variation</td>\n<td>Google warns against scaled content created to manipulate rankings.</td>\n<td>Build stronger pillar and cluster pages instead.</td>\n</tr>\n</tbody>\n</table>\n<h2>W3era Expert Tips</h2>\n<p>· Write for extraction, then for depth. Start with the answer, then add examples, data, and implementation detail.</p>\n<p>· Create a fixed AI prompt benchmark. Test the same 25–50 prompts weekly across ChatGPT, Gemini, Perplexity, and AI Mode.</p>\n<p>· Use source-backed claims. Replace “AI search is growing fast” with a cited data point or official platform update.</p>\n<p>· Separate crawler access from training concerns. Search visibility bots and training crawlers are not always the same thing.</p>\n<p>· Build entity clusters. Connect this page to GEO, AEO, Semantic SEO, AI Overviews, schema, and LLM optimisation service pages.</p>\n<p>· Refresh quarterly. Update examples, platform guidance, and source citations at least every 90 days.</p>\n<p>· Make conversion paths clear. Add CTAs for a free <strong><a href=\"https://www.w3era.com/seo/services/ai-seo-audit/\">AI-powered SEO analysis</a></strong>, LLM visibility review, or GEO strategy session.</p>\n<h2><strong>Conclusion</strong></h2>\n<p>Optimising for ChatGPT, Gemini, and Perplexity is not about chasing shortcuts or creating content only for machines. The winning approach is to make your pages useful for people, technically accessible, semantically clear, and credible enough for AI systems to use as supporting evidence. That means combining SEO fundamentals with LLM optimisation, GEO, AEO, structured data, entity consistency, and measurable AI visibility tracking.</p>\n<p>For businesses, the value is bigger than rankings. AI search can influence brand discovery, consideration, comparisons, and purchase decisions before a user ever clicks. W3era can help you audit your current AI search visibility, identify citation gaps, optimise high-value pages, and build a practical AI SEO strategy for Google, ChatGPT, Gemini, Perplexity, and emerging answer engines.</p>\n<p>Talk to W3era’s <strong><a href=\"https://www.w3era.com/seo/services/seo-consulting/\">SEO professionals</a></strong> or request a free AI SEO audit to see where your brand appears—and where competitors are being cited instead.</p>",
+  "summary": "LLM optimisation is the process of making content easier for large language models and AI search engines to access, interpret, verify, and cite. It combines technical crawl access, answer-first content, semantic entity c",
+  "is_favourite": false,
+  "canonical_url": "https://www.w3era.com/blog/seo/optimize-for-chatgpt-gemini-perplexity/",
+  "seo_meta": {
+    "slug": "blog/seo/optimize-for-chatgpt-gemini-perplexity",
+    "title": "LLM Optimisation: How to Optimise for ChatGPT, Gemini & Perplexity",
+    "description": "Learn how LLM optimisation helps content get discovered, understood, and cited by ChatGPT, Gemini, Perplexity, AI Overviews, and other AI search systems.",
+    "keywords": "optimize for ChatGPT Gemini Perplexity; LLM optimization",
+    "authors": "Vikash Bharia",
+    "hreflang": "x-default",
+    "openGraph": {
+      "type": "article",
+      "title": "LLM Optimisation: How to Optimise for ChatGPT, Gemini & Perplexity",
+      "description": "Learn how LLM optimisation helps content get discovered, understood, and cited by ChatGPT, Gemini, Perplexity, AI Overviews, and other AI search systems.",
+      "authors": [
+        "Vikash Bharia"
+      ],
+      "publishedTime": "2026-06-04T19:17:15"
+    },
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "blog": {
+      "id": 1409,
+      "page": "blog",
+      "image": "https://www.w3era.com/media/images/How-to-Optimize-for-ChatGPT-Gemini-and-Perplexity_1.webp",
+      "created_at": "2026-06-04T11:39:07.771693"
+    },
+    "scripts": [
+      {
+        "type": "application/ld+json",
+        "content": {
+          "@graph": [
+            {
+              "@type": "BlogPosting",
+              "author": {
+                "name": "Vikash Bharia",
+                "@type": "Person",
+                "image": {
+                  "@id": "https://www.w3era.com/media/Author/vikash-bharia-department-head.webp",
+                  "@type": "ImageObject",
+                  "inLanguage": "en-US",
+                  "description": "As the W3era Head of Digital Marketing, Vikash Bharia oversees a multinational team of more than 150 marketing experts and has delivered more than 10,000 campaigns across industries with success. Vikash comes with a background in paid and organic channels, which enables him to develop and execute integrated campaigns that yield awareness, engagement, and return on investment. Vikash is defined by futuristically inclined leadership and is strongly results-driven."
+                }
+              },
+              "@context": "https://schema.org",
+              "headline": "LLM Optimisation: How to Optimise for ChatGPT, Gemini & Perplexity",
+              "publisher": {
+                "logo": {
+                  "url": "https://www.w3era.com/_next/image/?url=%2Fimages%2Flogo.png&w=256&q=75",
+                  "@type": "ImageObject"
+                },
+                "name": "W3era",
+                "@type": "Organization"
+              },
+              "dateModified": "2026-06-04",
+              "datePublished": "2026-06-04",
+              "mainEntityOfPage": {
+                "@id": "https://www.w3era.com/blog/seo/optimize-for-chatgpt-gemini-perplexity/",
+                "@type": "WebPage"
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "name": "How do I optimise my website for ChatGPT?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>To optimise your website for ChatGPT, make sure important pages are crawlable, indexable, well-structured, and supported by credible sources. Allow OAI-SearchBot if you want your site considered for ChatGPT search answers, create direct answer sections, use clear schema, and submit your site to Bing Webmaster Tools because ChatGPT search may use web retrieval and search sources.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How do I optimise for Gemini and Google AI Overviews?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>To optimise for Gemini and Google AI Overviews, focus on Google SEO fundamentals: indexability, helpful content, clear structure, strong E-E-A-T, and accurate structured data. Google says AI Overviews and AI Mode use Search systems and require pages to be indexed and eligible for snippets, so strong traditional SEO remains essential. <a href=\"https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data\">(Google for Developers)</a></p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How do I get cited in Perplexity?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>To improve your chances of being cited in Perplexity, publish fresh, source-backed content that directly answers conversational questions. Allow PerplexityBot, avoid hiding key content behind scripts or paywalls, use concise paragraphs, cite primary sources, and keep pages updated. Perplexity documents PerplexityBot as a crawler designed to surface and link websites in search results. <a href=\"https://docs.perplexity.ai/docs/resources/perplexity-crawlers\">(Perplexity)</a></p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What is the difference between GEO and LLM optimisation?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>GEO focuses on improving visibility in generative search responses, while LLM optimisation is broader and includes how large language models access, understand, retrieve, and cite content. In practice, both overlap. GEO emphasizes AI answer visibility; LLM optimisation includes technical crawl access, semantic clarity, content structure, citations, and entity authority.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Does schema markup help with AI citations?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Schema markup can help search engines understand page context, but it does not guarantee AI citations. Use Article, BreadcrumbList, Organization, Person, and FAQPage schema where appropriate. Google says structured data can help classify page content, but it also says there is no special schema required for generative AI search. <a href=\"https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data\">(Google for Developers)</a></p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Is LLM optimisation the same as SEO?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>No, LLM optimisation is not the same as SEO, but it depends on SEO fundamentals. SEO helps pages get crawled, indexed, ranked, and trusted. LLM optimisation adds <a href=\"https://www.w3era.com/seo/services/ai-content-optimization/\">answer-first formatting</a>, source citations, crawler access for AI search tools, entity consistency, and AI visibility tracking so content can be used in generated answers.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Can AI SEO guarantee ChatGPT, Gemini, or Perplexity visibility?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>No, AI SEO cannot guarantee visibility or citations in ChatGPT, Gemini, Perplexity, AI Overviews, or AI Mode. It can improve eligibility, clarity, crawlability, and citation-readiness. AI systems choose sources based on many factors, including retrieval results, authority signals, freshness, relevance, and how confidently the content supports the answer.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How often should AI SEO content be updated?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>AI SEO content should be reviewed at least quarterly, and faster for topics where platforms, tools, regulations, or search behaviour change often. Update statistics, screenshots, crawler guidance, FAQs, examples, and dateModified schema. Freshness is especially important for Perplexity-style answer engines and Google queries where current information matters.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What content formats work best for AI search engines?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>The best formats for AI search include short definitions, step-by-step instructions, comparison tables, checklists, FAQs, pros-and-cons sections, and source-backed explanations. These formats help answer engines extract specific information without distorting the context. The goal is not to write only for AI, but to make useful human content easier to parse.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How do I measure LLM optimisation performance?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Measure LLM optimisation through AI citation tracking, brand mention tracking, referral traffic, server log analysis, prompt testing, and conversions from AI-referred users. OpenAI says ChatGPT referral URLs can include utm_source=chatgpt.com, which can help with analytics tracking. <a href=\"https://help.openai.com/en/articles/12627856-publishers-and-developers-faq\">(OpenAI Help Center)</a> Also track competitors cited for your target prompts.</p>",
+                    "@type": "Answer"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

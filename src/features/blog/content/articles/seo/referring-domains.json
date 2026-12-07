@@ -1,0 +1,401 @@
+{
+  "id": 1572,
+  "page": "blog",
+  "slug_link": "referring-domains",
+  "tag": {},
+  "image": "https://www.w3era.com/media/images/What-Is-a-Referring-Domain-A-Complete-Guide.webp",
+  "image_alt": "What Are Referring Domains? How They Affect SEO and How to Get More",
+  "excel_upload": null,
+  "title": "What Are Referring Domains? How They Affect SEO and How to Get More",
+  "blog_date": "2026-08-26",
+  "faq_title": "FAQ",
+  "category": "SEO",
+  "category_slug": "seo",
+  "reading_time": 5,
+  "tag_blogs": [
+    {
+      "id": 833,
+      "title": "Google Clarifies AEO & GEO for AI Search: You Need to Know Everything",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-clarifies-aeo-and-geo-ai-search-era",
+      "blog_date": "2026-12-04",
+      "image": "https://www.w3era.com/media/images/W3Era-AEO-GEO-AI-Search-Feature-Image.webp",
+      "image_alt": "Google Clarifies AEO & GEO for AI Search",
+      "summary": ""
+    },
+    {
+      "id": 378,
+      "title": "The Future of Search: How AI is Personalizing Search Intent",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "future-of-search-how-ai-personalizing-search-intent",
+      "blog_date": "2026-12-03",
+      "image": "https://www.w3era.com/media/images/ai_personalized_search_original_feature_1024x462.webp",
+      "image_alt": "The Future of Search: How AI is Personalizing Search Intent",
+      "summary": "The future of search is AI-driven, focusing on personalized, intuitive results that anticipate user needs while addressing ethical concerns like privacy and bias. Businesses must adapt by prioritizing user-centric content, transparency, and ethical AI practices to stay competitive in this evolving landscape."
+    },
+    {
+      "id": 1636,
+      "title": "How to Choose Your Next Service Area Using Search Demand and Booked Jobs",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "how-to-choose-your-next-service-area",
+      "blog_date": "2026-11-25",
+      "image": "https://www.w3era.com/media/images/how-to-choose-your-next-service-area.webp",
+      "image_alt": "How to Choose a Service Area for Your Business",
+      "summary": ""
+    },
+    {
+      "id": 1277,
+      "title": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "forum-posting-sites-list",
+      "blog_date": "2026-11-28",
+      "image": "https://www.w3era.com/media/images/Forum_Posting_Sites_List_for_SEO_2027_High-Authority_Forum_Submission_Sites_1.webp",
+      "image_alt": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "summary": ""
+    }
+  ],
+  "blog_author": {
+    "name": "Vikash Bharia",
+    "slug": "vikash-bharia",
+    "designation": "Digital Marketing Head",
+    "profile_image": "https://www.w3era.com/media/Author/vikash-bharia-department-head.webp",
+    "description": "<div>As the W3era Head of Digital Marketing, Vikash Bharia oversees a multinational team of more than 150 marketing experts and has delivered more than 10,000 campaigns across industries with success. Vikash comes with a background in paid and organic channels, which enables him to develop and execute integrated campaigns that yield awareness, engagement, and return on investment. Vikash is defined by futuristically inclined leadership and is strongly results-driven.</div>"
+  },
+  "recent_news": [
+    {
+      "id": 1604,
+      "title": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "category": {
+        "id": 21,
+        "name": "Digital Marketing",
+        "category_slug": "digital-marketing",
+        "description": null,
+        "news_description": null
+      },
+      "slug_link": "dpdp-act-2026",
+      "blog_date": "2026-09-26",
+      "image": "https://www.w3era.com/media/images/How-Indias-New-Data-Privacy-Rules-Are-Changing-Digital-Marketing.jpg?format=webp&quality=40",
+      "image_alt": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "summary": ""
+    },
+    {
+      "id": 1511,
+      "title": "Google Adds New FAQ Section to AI Max Help Document, And Quietly Removes API Warning",
+      "category": {
+        "id": 23,
+        "name": "Google Updates",
+        "category_slug": "google-updates",
+        "description": "<h1>Stay Ahead with the Latest Google Algorithm Updates</h1>\r\n\r\n<p>Google constantly refines its search algorithm to deliver more relevant and trustworthy results&mdash;impacting everything from rankings to visibility. In this blog category, we break down every major Google update, from core algorithm changes to spam filters and helpful content rollouts. Whether you&rsquo;re an SEO expert or a business owner, understanding these updates helps you adapt faster, avoid penalties, and maintain your competitive edge. Learn how each change affects site performance, what actions to take, and how to future-proof your SEO strategy in a rapidly evolving search landscape.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-ai-max-faq-update",
+      "blog_date": "2026-07-09",
+      "image": "https://www.w3era.com/media/images/google-ai-max-faq-update.webp",
+      "image_alt": "Google AI Max FAQ Update",
+      "summary": ""
+    },
+    {
+      "id": 1506,
+      "title": "Google Search Console Now Lets Creators Track Instagram, TikTok, X, and YouTube Performance",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-search-console-social-performance",
+      "blog_date": "2026-07-08",
+      "image": "https://www.w3era.com/media/images/google-search-console-social-performance.webp",
+      "image_alt": "Google Search Console Social Performance",
+      "summary": ""
+    },
+    {
+      "id": 1501,
+      "title": "Google Confirms It Does Not Use llms-author.txt or Content-Signal Headers",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-lcp-fixes",
+      "blog_date": "2026-07-07",
+      "image": "https://www.w3era.com/media/images/google-lcp-fixes.webp",
+      "image_alt": "Google LCP Fixes",
+      "summary": ""
+    },
+    {
+      "id": 1490,
+      "title": "Google Business Profile Review Penalties Are Now Additive  Repeat Violations, Double the Restriction",
+      "category": {
+        "id": 26,
+        "name": "Local Seo",
+        "category_slug": "local-seo",
+        "description": "<h1>Local SEO Blog: Dominate Your Local Market</h1>\r\n\r\n<p>Targeting customers in a specific region? Our Local SEO blog shares everything from Google Business Profile optimization to citation building and local link strategies. Learn how to rank for &ldquo;near me&rdquo; searches, improve map pack visibility, and turn local traffic into loyal customers.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-business-profile-review-penalties",
+      "blog_date": "2026-07-04",
+      "image": "https://www.w3era.com/media/images/google-business-profile-review-penalties.webp",
+      "image_alt": "google-business-profile-review-penalties",
+      "summary": ""
+    }
+  ],
+  "blog_faq": [
+    {
+      "faq_title": "What is a referring domain in SEO?",
+      "faq_description": "<p>A referring domain is a unique external website that contains at least one backlink pointing to your website or one of its pages. If the same website links to you multiple times, it is generally counted as one referring domain.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What is the difference between referring domains and backlinks?",
+      "faq_description": "<p>A backlink is an individual hyperlink pointing to your website. A referring domain is the unique website that provides that backlink. One domain can produce many backlinks but still count as only one referring domain.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Are more referring domains better for SEO?",
+      "faq_description": "<p>Not necessarily. More relevant, trustworthy referring domains can strengthen the breadth of a website&#39;s external link profile, but the number alone does not determine SEO performance. Relevance, editorial context, quality, and natural acquisition matter.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How do I check my referring domains?",
+      "faq_description": "<p>You can use Google Search Console&#39;s Links report to see top linking sites. Third-party SEO platforms such as Ahrefs, Semrush, Majestic, Moz, and Ubersuggest can provide additional backlink and referring-domain analysis. Google notes that Search Console&#39;s Links report is a sample rather than a comprehensive list of every link.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Can one website give me multiple backlinks?",
+      "faq_description": "<p>Yes. A single referring domain can link to your website from multiple pages or multiple locations. Those links can increase your backlink count without increasing your referring-domain count.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How can I get more referring domains?",
+      "faq_description": "<p>Focus on earning links from relevant websites. Effective approaches include publishing original research, creating useful tools and resources, finding legitimate unlinked mentions, pursuing relevant broken-link opportunities, contributing genuine expertise, and building relationships with publishers in your industry.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Is buying backlinks a good way to increase referring domains?",
+      "faq_description": "<p>Buying links for the purpose of manipulating search rankings violates Google&#39;s link-spam policies. Google specifically lists buying or selling links for ranking purposes among examples of link spam.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Why do Ahrefs, Semrush, and Google Search Console show different backlink numbers?",
+      "faq_description": "<p>Each platform has its own crawler, index, processing methodology, and reporting limitations. Google also states that its Search Console Links report is not a comprehensive list of all links. Therefore, different tools can legitimately report different totals.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Should I track referring domains or backlinks?",
+      "faq_description": "<p>Track both. Referring domains help you understand the breadth of unique linking sources, while backlinks help you understand total link volume and distribution. Together they provide a more useful picture of your link profile.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What is a good number of referring domains?",
+      "faq_description": "<p>There is no universal benchmark. A sensible target depends on your industry, competitors, website age, geographic market, content strategy, and existing link profile. Competitor-level benchmarking is more useful than choosing an arbitrary number.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Can spammy referring domains hurt my SEO?",
+      "faq_description": "<p>Unwanted links do not automatically mean your website will be penalized. Google has systems designed to detect and neutralize spammy links, but deliberately participating in manipulative link schemes can violate Google&#39;s spam policies.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Do referring domains need to be from websites in the same industry?",
+      "faq_description": "<p>No. Exact industry matching is not required. However, topical and audience relevance can make a link more logically useful. A relevant relationship between the source, linked page, and reader is generally more meaningful than obtaining links from unrelated websites solely to increase a metric.</p>",
+      "faq_publish": true
+    }
+  ],
+  "body": "<p>A site can show 1,000 backlinks in an SEO tool and still have only 20 websites linking to it. That gap between link volume and link sources is what referring domains measure, and it changes how you should read any backlink report.</p>\n<p>A referring domain is a unique external website that links to your website or one of its pages. For example, if example.com links to your site five times, you have five backlinks but only one referring domain. If five different websites link to you once each, you have five backlinks and five referring domains.</p>\n<p>Referring domains matter because they show the breadth of websites linking to your content, while backlinks measure the total number of individual links. A strong link profile is not simply about accumulating the largest possible backlink count. Relevance, editorial context, source quality, link placement, and natural acquisition all matter.</p>\n<p>To increase referring domains, focus on earning links from genuinely relevant websites through useful original research, linkable resources, <a href=\"https://www.w3era.com/blog/seo/what-is-digital-pr/\"><strong>digital PR</strong></a>, expert contributions, broken-link opportunities, unlinked brand mentions, partnerships, and content that other publishers have a reason to cite. Avoid buying links for ranking purposes, automated link schemes, excessive exchanges, and other tactics that violate <a href=\"https://developers.google.com/search/docs/essentials/spam-policies\" rel=\"nofollow\">Google's link-spam policies</a>.</p>\n<div class=\"keyTakeWay\" style=\"margin-top: 30px;\">\n<p><span style=\"font-size:16px;\"><strong>Key Takeaways</strong></span></p>\n<ul>\n<li>A referring domain is a unique external website that links to your site. Repeat links from that site still count as one referring domain.</li>\n<li>Referring domains measure source diversity. Backlinks measure link volume.</li>\n<li>More referring domains is not automatically better. Relevance, editorial context and trust decide a link's value.</li>\n<li>Google Search Console's Links report shows a sample of links, not every link Google knows about.</li>\n<li>SEO tools report different totals because each one crawls its own link index.</li>\n<li>The safest way to grow referring domains is to create assets publishers want to cite, not to manufacture links.</li>\n</ul>\n<p>This guide covers how referring domains differ from backlinks, why they matter, how tools count them, how to check yours, and how to earn more without manipulative tactics.</p>\n</div>\n<h2><strong>What Is a Referring Domain?</strong></h2>\n<p>A referring domain is a unique external website that contains at least one link pointing to your website or a specific page on it.</p>\n<p>Suppose these websites link to your homepage: forbes.com links once, hubspot.com links once, example-news.com links once, and forbes.com links three more times.</p>\n<table>\n<thead>\n<tr>\n<td>\n<p>Metric</p>\n</td>\n<td>\n<p>Count</p>\n</td>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>\n<p>Backlinks</p>\n</td>\n<td>\n<p>6</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>Referring domains</p>\n</td>\n<td>\n<p>3</p>\n</td>\n</tr>\n</tbody>\n</table>\n<p>Backlinks count individual hyperlinks. Referring domains count the unique websites those hyperlinks come from. Semrush and other major SEO platforms use this same distinction in their reports.</p>\n<h4>Referring Domain Example</h4>\n<p>Imagine your technical SEO article receives 1 link from an SEO software company, 2 from an industry publication, 4 from a marketing blog and 1 from a university resource page. That is 8 backlinks from 4 referring domains.</p>\n<p>If the marketing blog later links to the article from six more posts, you have 14 backlinks but still only 4 referring domains. Your link count grew; your reach across different websites did not.</p>\n<h2><strong>Referring Domains vs. Backlinks</strong></h2>\n<h2>Backlinks vs Referring Domains: What Each Metric Actually Measures</h2>\n<p>Backlinks measure links. Referring domains measure unique linking websites.</p>\n<table>\n<thead>\n<tr>\n<th> </th>\n<th>Referring domains</th>\n<th>Backlinks</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>What it counts</td>\n<td>Unique external websites</td>\n<td>Individual external links</td>\n</tr>\n<tr>\n<td>What it shows</td>\n<td>Diversity of linking sources</td>\n<td>Total link volume</td>\n</tr>\n<tr>\n<td>One site linking 25 times</td>\n<td>Counts once</td>\n<td>Counts 25 times</td>\n</tr>\n<tr>\n<td>Typical relationship</td>\n<td>Lower than or equal to backlinks</td>\n<td>Higher than or equal to referring domains</td>\n</tr>\n</tbody>\n</table>\n<p>A large backlink count can come from sitewide navigation, templates or repeated mentions on one domain. The referring-domain count shows how many separate websites are behind those links.</p>\n<section>\n<h2>Referring Domains and Backlinks: A Practical Example</h2>\n<table>\n<thead>\n<tr>\n<th> </th>\n<th>Backlinks</th>\n<th>Referring domains</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Website A</td>\n<td>1,000</td>\n<td>20</td>\n</tr>\n<tr>\n<td>Website B</td>\n<td>600</td>\n<td>240</td>\n</tr>\n</tbody>\n</table>\n<p>Website A has more links. Website B has 12 times as many independent sources. These two numbers still cannot tell you which site is stronger. To judge that, check which domains link to each site and whether they are relevant. Look at which pages receive the links and whether those links are editorial or sitewide. Finally, confirm that the sites compete in the same search market.</p>\n<p>Link quantity is not link quality, and referring-domain quantity is not authority.</p>\n<h2><strong>Why Are Referring Domains Important for SEO?</strong></h2>\n<p>Referring domains matter because they show how many independent websites reference your content, which is a broader signal than total backlink count. They also bring discovery, referral traffic and brand exposure.</p>\n<p>External links and brand mentions sit within the wider <a href=\"https://www.w3era.com/seo/services/off-page-seo/\"><strong>off-page SEO</strong></a> ecosystem, so referring-domain analysis shows how a site builds authority beyond its own pages. More referring domains do not automatically mean higher rankings, though. Google weighs links by relevance, context and quality, and it prohibits link schemes built to manipulate rankings.</p>\n<h3><strong>1. They show the breadth of your link profile</strong></h3>\n<p>In the example above, Website B has fewer backlinks but far more independent websites vouching for it. That breadth is context a backlink total hides.</p>\n<h3><strong>2. They can expose link-building concentration</strong></h3>\n<p>A backlink report can show strong growth when nearly all of it came from one website. As an illustration, a site that moves from 100 backlinks on 20 referring domains to 600 backlinks on 21 has gained 500 links but only one new linking website. That matters when you judge whether a campaign is expanding the site's reach.</p>\n<h3><strong>3. They help with competitor analysis</strong></h3>\n<p>Don't stop at \"How many backlinks does this competitor have?\" Ask which types of websites link to them and not to you. Typical categories are industry publications, local organizations, universities, associations, review sites, resource pages, business directories, research publications, news sites and niche blogs. The aim is to find legitimate opportunities that fit your content, not to copy every competitor link.</p>\n<h2><strong>What Makes a Good Referring Domain?</strong></h2>\n<p>A good referring domain is relevant to your topic, links within useful editorial content, and has real quality and a real audience. These signals shape how much value a link passes, often called link equity.</p>\n<table>\n<thead>\n<tr>\n<th>Signal</th>\n<th>What to check</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Topical relevance</td>\n<td>Does the site publish about your industry, topic and audience? A cybersecurity publication linking to a cybersecurity company is a natural fit.</td>\n</tr>\n<tr>\n<td>Editorial context</td>\n<td>Does the link help the reader, and would the publisher have a reason to cite your page without SEO?</td>\n</tr>\n<tr>\n<td>Website quality</td>\n<td>Content standards, organic visibility, publishing history, outbound-link behaviour, spam signs</td>\n</tr>\n<tr>\n<td>Link placement</td>\n<td>An in-content citation serves a different purpose from a sitewide footer link</td>\n</tr>\n</tbody>\n</table>\n<p>Authority Score, Domain Rating and Domain Authority help with comparisons, but they are third-party metrics, not Google ranking scores. For a full quality review, including anchor text and spam indicators, see <a href=\"https://www.w3era.com/blog/seo/how-to-evaluate-a-backlink-profile/\">how to evaluate a backlink profile</a>.</p>\n<h2>How SEO Tools Count Referring Domains</h2>\n<p>Tools broadly agree on the definition but differ on counting rules, which is why the same site shows different totals.</p>\n<ul>\n<li><strong>Root domains and subdomains:</strong> Google's Links report groups top linking sites by root domain. Third-party tools set their own rules for subdomains, so check the tool's documentation before comparing numbers.</li>\n<li><strong>Nofollow, UGC and sponsored links:</strong> a site that links to you with a nofollow attribute is still a website linking to you. Major tools generally include these links in referring-domain totals and let you filter by link type.</li>\n<li><strong>Different link indexes:</strong> each platform crawls a different slice of the web and drops lost links on its own schedule. Pick one primary tool for trend reporting instead of mixing totals.</li>\n<li><strong>Referring IPs and subnets:</strong> many referring domains hosted on the same IP or subnet can point to a network of related sites. That pattern is worth a closer look.</li>\n</ul>\n<h2><strong>How SEO Tools Count Referring Domains</strong></h2>\n<p>Tools broadly agree on the definition but differ on counting rules, which is why the same site shows different totals.</p>\n<ul>\n<li><strong>Root domains and subdomains:</strong> Google's Links report groups top linking sites by root domain. Third-party tools set their own rules for subdomains, so check the tool's documentation before comparing numbers.</li>\n<li><strong>Nofollow, UGC and sponsored links:</strong> a site that links to you with a nofollow attribute is still a website linking to you. Major tools generally include these links in referring-domain totals and let you filter by link type.</li>\n<li><strong>Different link indexes:</strong> each platform crawls a different slice of the web and drops lost links on its own schedule. Pick one primary tool for trend reporting instead of mixing totals.</li>\n<li><strong>Referring IPs and subnets:</strong> many referring domains hosted on the same IP or subnet can point to a network of related sites. That pattern is worth a closer look.</li>\n</ul>\n<h2><strong>How Many Referring Domains Should a Website Have?</strong></h2>\n<p>There is no universal target. The right benchmark depends on your industry, competitors, market, site age, brand strength and target keywords. A local service business and a national SaaS company should not expect the same link profile.</p>\n<p>Instead of a target such as \"get 500 referring domains,\" benchmark against competitors that rank for your keywords. For each one, review:</p>\n<ul>\n<li>Total and relevant referring domains</li>\n<li>New and lost referring domains</li>\n<li>Links to commercial pages versus informational content</li>\n<li>Common referring-domain categories and acquisition patterns</li>\n<li>Low-quality or irrelevant sources</li>\n</ul>\n<p>The goal is a realistic gap to close, not an arbitrary number.</p>\n<h2><strong>How to Check Your Referring Domains</strong></h2>\n<p>Use Google Search Console for Google's own view and a third-party platform for a broader index.</p>\n<strong>Google Search Console</strong>\n<p>Go to Search Console → Links → External links → Top linking sites. Google's Links report documentation says the report shows a sample of internal and external links rather than a complete list. Top linking sites are grouped by root domain, and the \"More sample links\" export goes up to 100,000 rows. Treat it as Google's reported view, not a full backlink database.</p>\n<strong>Third-party SEO tools</strong>\n<p>Ahrefs, Semrush, Majestic, Moz and Ubersuggest report referring domains, backlinks, new and lost links, <a href=\"https://www.w3era.com/blog/seo/what-is-anchor-text/\">anchor text</a>, linking pages, target URLs, domain-level metrics and competitor gaps. Their totals differ because each keeps its own link index, so track trends in one primary platform.</p>\n<h2><strong>How to Get More Referring Domains</strong></h2>\n<p>The best strategy is not simply to \"build more links.\"</p>\n<p>The better objective is:</p>\n<p><strong>Create legitimate reasons for relevant websites to reference your content.</strong></p>\n<p>Here are practical approaches.</p>\n<p>The objective is not to \"build more links.\" It is to give relevant websites a legitimate reason to reference your content.</p>\n<h3><strong>1. Create original research</strong></h3>\n<p>Original data is linkable because other publishers can cite it. Formats include industry surveys, search-behaviour studies, original datasets, benchmark reports, annual statistics and experimental findings.<br/>\r\nFor an <strong><a href=\"https://www.w3era.com/seo/services/\">SEO agency</a></strong>, an illustrative title would be \"SEO Content Performance Benchmark: Analysis of 10,000 Ranking Pages.\" With a credible methodology, an asset like this becomes a reference for journalists, marketers and researchers.</p>\n<h3><strong>2. Publish genuinely useful linkable assets</strong></h3>\n<p>A linkable asset gives another publisher a reason to reference your page: calculators, templates, checklists, interactive tools, glossaries, data visualizations, original frameworks and comprehensive guides.<br/>\r\nFor an SEO agency such as W3Era, tools and data resources are natural linkable assets because they support the informational content publishers already write.</p>\n<h3><strong>3. Find unlinked brand mentions</strong></h3>\n<p>A publisher may mention your company, tool or study without linking to it.</p>\n<ol>\n<li>Find relevant mentions and confirm they are genuine.</li>\n<li>Check whether a link would improve the reader's experience.</li>\n<li>Contact the publisher, point to the resource and ask whether they would add the link.</li>\n</ol>\n<p>The strongest requests have a clear benefit for the reader. Not every mention needs a link.</p>\n<h3><strong>4. Use broken-link opportunities</strong></h3>\n<p><a href=\"https://www.w3era.com/blog/seo/broken-link-building-complete-playbook/\"><strong>Broken-link building</strong></a> involves finding Find relevant pages with dead external links. Then check what the original link was for and whether you already have a suitable replacement. Only then contact the publisher. Don't create a thin page just because another site has a broken link.</p>\n<h3><strong>5. Contribute genuine expertise</strong></h3>\n<p>Interviews, expert commentary, research contributions, podcasts, webinars and association publications all create editorial opportunities. The contribution should offer real expertise, not exist mainly to secure an optimized anchor.</p>\n<h3><strong>6. Build relationships with relevant publishers</strong></h3>\n<p>Link acquisition becomes more sustainable when it is based on relationships rather than one-off transactions.</p>\n<p>Links are more sustainable when they come from relationships rather than one-off requests. For an agency targeting the United States, that can mean digital marketing and business publications, SaaS companies, local business organizations, industry associations, technology media and marketing educators.</p>\n<p>For businesses competing in the US search market, earning these editorial references belongs inside a broader <strong><a href=\"https://www.w3era.com/seo/services/usa/\">SEO services in the USA</a></strong> strategy that combines authority development, content, technical optimization and sustainable link acquisition.</p>\n<div style=\"width:100%;box-sizing:border-box;margin:42px 0;padding:0;border-radius:18px;overflow:hidden;background:linear-gradient(135deg,#100E2E 0%,#16184A 58%,#1B94D1 100%);font-family:Arial,Helvetica,sans-serif;box-shadow:0 12px 35px rgba(16,14,46,0.20);position:relative;\">\n<div style=\"padding:34px 36px;position:relative;z-index:2;\">\n<div style=\"display:inline-block;margin-bottom:14px;padding:6px 12px;border:1px solid rgba(255,255,255,0.25);border-radius:30px;background:rgba(255,255,255,0.08);color:#C6E4F3;font-size:11px;font-weight:700;letter-spacing:0.6px;text-transform:uppercase;\">USA SEO Growth</div>\n<h2 style=\"margin:0 0 12px;color:#FFFFFF;font-size:28px;line-height:1.25;font-weight:750;letter-spacing:-0.4px;max-width:760px;\">Build Stronger Search Authority in the USA</h2>\n<p style=\"margin:0 0 24px;color:#E4F3FA;font-size:16px;line-height:1.65;max-width:720px;\">Turn relevant backlinks, referring domains, and content authority into a stronger organic growth strategy for your US market.</p>\n<div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:12px;\"><a href=\"https://www.w3era.com/seo/services/usa/\" style=\"display:inline-block;padding:13px 22px;background:#F7254B;color:#FFFFFF;text-decoration:none;border-radius:8px;font-size:14px;font-weight:700;line-height:1.2;box-shadow:0 5px 15px rgba(247,37,75,0.25);\">Explore USA SEO Services </a> <a href=\"https://www.w3era.com/get-a-free-quote/\" style=\"display:inline-block;padding:12px 21px;background:transparent;color:#FFFFFF;text-decoration:none;border:1px solid rgba(255,255,255,0.45);border-radius:8px;font-size:14px;font-weight:600;line-height:1.2;\"> Get a Free Quote </a></div>\n</div>\n<div style=\"position:absolute;right:-75px;top:-105px;width:260px;height:260px;border-radius:50%;background:rgba(27,148,209,0.16);\"> </div>\n<div style=\"position:absolute;right:100px;bottom:-175px;width:320px;height:320px;border-radius:50%;background:rgba(247,37,75,0.08);\"> </div>\n<div style=\"position:absolute;right:35px;top:48px;width:8px;height:8px;border-radius:50%;background:#F7254B;box-shadow:0 0 0 7px rgba(247,37,75,0.10);\"> </div>\n</div>\n<h2><strong>What Link-Building Tactics Should You Avoid?</strong></h2>\n<p>Google's spam policies define link spam as creating links to or from a site primarily to manipulate search rankings. Paid or sponsored links are not a violation when they are marked with rel=\"nofollow\" or rel=\"sponsored\".</p>\n<p>Avoid:</p>\n<ul>\n<li>Buying followed links for ranking purposes</li>\n<li>Automated backlink generation</li>\n<li>Large-scale or excessive link exchanges</li>\n<li>Private networks built to manipulate rankings</li>\n<li>Mass low-quality directory and bookmark submissions</li>\n<li>Forum-comment link spam</li>\n<li>Keyword-rich anchors placed unnaturally</li>\n<li>Sitewide links spread across unrelated websites</li>\n<li>Low-value content created only to get links</li>\n</ul>\n<p>A good test: would the link still make sense if it gave no ranking benefit at all?</p>\n<h2><strong>Should You Focus on Referring Domains or Backlinks?</strong></h2>\n<p>Track both. Referring domains show source diversity; backlinks show volume and distribution.</p>\n<table>\n<tbody>\n<tr>\n<td>Metric</td>\n<td>What it tells you</td>\n</tr>\n<tr>\n<td>Referring domains</td>\n<td>Number of unique linking websites</td>\n</tr>\n<tr>\n<td>Backlinks</td>\n<td>Total external link volume</td>\n</tr>\n<tr>\n<td>New referring domains</td>\n<td>Expansion of unique link sources</td>\n</tr>\n<tr>\n<td>Lost referring domains</td>\n<td>Loss of unique link sources</td>\n</tr>\n<tr>\n<td>Relevant referring domains</td>\n<td>Topical breadth of the profile</td>\n</tr>\n<tr>\n<td>Linking pages</td>\n<td>Where links originate</td>\n</tr>\n<tr>\n<td>Target pages</td>\n<td>Which pages attract links</td>\n</tr>\n<tr>\n<td>Anchor text</td>\n<td>How other sites describe your pages</td>\n</tr>\n</tbody>\n</table>\n<p>This makes the backlink profile much easier to interpret than reporting a single \"number of backlinks.\"</p>\n<p>Referring domains are only one part of a broader SEO strategy; <a href=\"https://www.w3era.com/seo/services/on-page-seo/\"><strong>on-page SEO</strong></a> helps ensure that the pages receiving external links are properly structured, relevant to their target topics, and useful to searchers.</p>\n<h2><strong>How to Perform a Referring-Domain Gap Analysis</strong></h2>\n<p>A competitor gap analysis can turn the metric into an actionable SEO workflow.</p>\n<p><strong>Step 1: Select relevant competitors. </strong>Choose sites that rank for your topics and serve a comparable audience, not just large domains. In a specific market, prioritise the publications and businesses that influence it; for companies targeting Britain, this belongs inside a broader <a href=\"https://www.w3era.com/seo/services/uk/\"><strong>SEO services in the UK</strong></a> strategy.</p>\n<p><strong>Step 2: Export competitor referring domains. </strong>Collect the domains linking to the competitors.</p>\n<p><strong>Step 3: Remove domains already linking to you. </strong>What remains are potential sources.</p>\n<p><strong>Step 4: Categorize the opportunities: </strong>industry publication, resource page, local organization, directory, news site, association, blog, educational institution, research source, partner, or tool company.</p>\n<p><strong>Step 5: Evaluate the actual opportunity. </strong>Is it relevant, with real editorial content and the right audience? Is there a logical page on your site to reference, and something useful to offer?</p>\n<p><strong>Step 6: Prioritize by relevance and feasibility, </strong>not by a third-party authority score. A small, highly relevant publication can be worth more than a large unrelated site.</p>\n<p>Referring-domain counts are only one part of <a href=\"https://www.w3era.com/blog/seo/backlink-profile-analysis-guide/\"><strong>backlink profile analysis</strong></a>, so evaluate them alongside anchor text, target URLs, link placement, relevance, and lost or newly acquired links.</p>\n<h2><strong>How to Measure Referring-Domain Growth</strong></h2>\n<p>Track this monthly: new referring domains − lost referring domains = net referring-domain growth.</p>\n<p>As an illustration, 12 new and 3 lost in January, 9 and 2 in February, and 15 and 4 in March give net growth of 9, 7 and 11. Pair the count with relevance. Ten relevant new domains usually mean more than 100 irrelevant ones.</p>\n<h2><strong>What Does a Healthy Referring-Domain Profile Look Like?</strong></h2>\n<p>There is no single universal pattern.</p>\n<p>A healthy profile generally has:</p>\n<ul>\n<li>Relevant linking websites</li>\n<li>Natural editorial context</li>\n<li>Diverse but legitimate sources</li>\n<li>Links earned over time</li>\n<li>Useful destination pages</li>\n<li>Reasonable anchor-text diversity</li>\n<li>Links from different types of publishers</li>\n<li>No dependence on obvious manipulative schemes</li>\n<li>A mixture of links to different useful pages</li>\n</ul>\n<p>It is also normal for a website to have some low-quality or irrelevant links it did not intentionally build. Google states that its systems can identify and ignore many spammy links, while Search Console provides tools for investigating external links.</p>\n<p>The presence of an unwanted link does not automatically mean that a website has a problematic backlink profile.</p>\n<h2><strong>Advanced Consideration: Referring Domains to Specific Pages</strong></h2>\n<p>Domain-level referring-domain counts are useful, but page-level analysis can reveal much more.</p>\n<p>Consider a website with 300 referring domains.</p>\n<p>That sounds substantial.</p>\n<p>But if 280 domains link only to the homepage and the site's important commercial pages receive almost no external links, there may be a distribution problem.</p>\n<p>External authority is also more useful when important destination pages are accessible to search engines, making <a href=\"https://www.w3era.com/seo/services/technical-seo/\"><strong>technical SEO</strong></a> an important part of ensuring that valuable pages can be crawled, indexed, and properly understood.</p>\n<p>Analyze:</p>\n<p><strong>Referring domains → Target URL → Page type → Search intent</strong></p>\n<p>For example:</p>\n<table>\n<tbody>\n<tr>\n<td>Page Type</td>\n<td>Link Acquisition Question</td>\n</tr>\n<tr>\n<td>Homepage</td>\n<td>Is the brand being cited?</td>\n</tr>\n<tr>\n<td>Service page</td>\n<td>Is there a legitimate reason for industry sites to reference the service?</td>\n</tr>\n<tr>\n<td>Blog</td>\n<td>Does the content attract citations?</td>\n</tr>\n<tr>\n<td>Research page</td>\n<td>Are publishers referencing the data?</td>\n</tr>\n<tr>\n<td>Tool page</td>\n<td>Are users and publications discovering the resource?</td>\n</tr>\n<tr>\n<td>Location page</td>\n<td>Is there genuine local relevance?</td>\n</tr>\n</tbody>\n</table>\n<p>This page-level perspective is especially important for larger websites.</p>\n<h2><strong>Referring Domains and Topical Authority</strong></h2>\n<p>Referring domains can also contribute to a broader topical authority strategy when links reinforce the same subject area.</p>\n<p>A typical chain:</p>\n<ol>\n<li>You publish original SEO research.</li>\n<li>A marketing publication references it.</li>\n<li>SEO practitioners discover the resource.</li>\n<li>More relevant sites cite it.</li>\n<li>Your site becomes a recognized reference on the topic.</li>\n</ol>\n<p>For a site building authority around SEO, relevant links reinforce relationships between entities such as SEO, technical SEO, content, link building, backlinks and referring domains. Relevant external references can also support broader <a href=\"https://www.w3era.com/blog/seo/entity-seo-topical-authority-guide/\"><strong>entity SEO and topical authority</strong></a> by reinforcing relationships between a website, its subject matter, and other trusted sources.</p>\n<h2><strong>A Practical Referring-Domain Acquisition SOP</strong></h2>\n<p>Use this workflow as a repeatable monthly process.</p>\n<h3><strong>Phase 1: Research</strong></h3>\n<ul>\n<li>Identify competitors.</li>\n<li>Export their referring domains.</li>\n<li>Identify domains linking to multiple competitors.</li>\n<li>Find relevant publications and resource pages.</li>\n<li>Identify unlinked <a href=\"https://www.w3era.com/blog/seo/brand-mentions-guide/\"><strong>brand mentions</strong></a>.</li>\n<li>Identify broken-link opportunities.</li>\n</ul>\n<h3><strong>Phase 2: Qualification</strong></h3>\n<p>For every prospect, evaluate:</p>\n<ul>\n<li>Topical relevance</li>\n<li>Audience relevance</li>\n<li>Editorial quality</li>\n<li>Organic visibility</li>\n<li>Existing outbound-link patterns</li>\n<li>Potential target page</li>\n<li>Link rationale</li>\n<li>Relationship potential</li>\n</ul>\n<h3><strong>Phase 3: Asset matching</strong></h3>\n<p>Map each prospect to the strongest existing resource.</p>\n<p>For example:</p>\n<p><strong>SEO publication → SEO research article</strong></p>\n<p><strong>Marketing resource page → SEO guide</strong></p>\n<p><strong>Tool roundup → Relevant SEO tool</strong></p>\n<p><strong>Local business publication → Relevant USA SEO resource</strong></p>\n<h3><strong>Phase 4: Outreach</strong></h3>\n<p>Use personalized outreach that explains:</p>\n<ul>\n<li>Why you are contacting the publisher</li>\n<li>Which resource is relevant</li>\n<li>Why it helps their readers</li>\n<li>Where the resource fits</li>\n</ul>\n<p>Avoid generic mass outreach.</p>\n<h3><strong>Phase 5: Measurement</strong></h3>\n<p>Track:</p>\n<ul>\n<li>Prospects identified</li>\n<li>Qualified prospects</li>\n<li>Outreach sent</li>\n<li>Responses</li>\n<li>Links acquired</li>\n<li>New referring domains</li>\n<li>Lost referring domains</li>\n<li>Referral traffic</li>\n<li>Target URLs</li>\n<li>Domain relevance</li>\n</ul>\n<p>The final KPI should not simply be \"number of backlinks.\"</p>\n<p>Measure whether the acquired referring domains improve the overall strength and usefulness of the website's external ecosystem. For businesses that need a structured acquisition process, <a href=\"https://www.w3era.com/seo/services/link-building/\"><strong>professional link building services</strong></a> can help with prospect research, outreach, editorial placements, and backlink monitoring.</p>\n<h2>CONCLUSION</h2>\n<p>Referring domains are the unique external websites that link to your site; backlinks are the individual links they create. Knowing the difference gives you a truer reading of your link profile.</p>\n<p>Don't chase a bigger number. Grow a profile of relevant, editorially justified references through original research, useful tools, strong resources, expert contributions, unlinked mentions, broken-link opportunities and relationship-led outreach. Judge every new referring domain by its relevance, its target page and the referral traffic it brings, not just by the count.</p>\n</section>\n<style type=\"text/css\">.cta-box {\r\n  background: #0b9de5; /* blue background */\r\n  border-radius: 12px;\r\n  padding: 30px;\r\n  color: #fff;\r\n  margin: 40px 0;\r\n  box-shadow: 0 4px 12px rgba(0,0,0,0.1);\r\n}\r\n\r\n.cta-content {\r\n  display: flex;\r\n  align-items: center;\r\n  justify-content: space-between;\r\n  gap: 30px;\r\n  flex-wrap: wrap;\r\n}\r\n\r\n.cta-image img {\r\n  width: 120px;\r\n  height: 120px;\r\n  border-radius: 50%;\r\n  border: 5px solid #fff;\r\n  object-fit: cover;\r\n}\r\n\r\n.cta-text {\r\n  flex: 1;\r\n  min-width: 280px;\r\n}\r\n\r\n.cta-text h2 {\r\n  font-size: 1.6rem;\r\n  font-weight: 700;\r\n  margin-bottom: 10px;\r\n  color: #fff;\r\n}\r\n\r\n.cta-text p {\r\n  font-size: 1rem;\r\n  margin-bottom: 15px;\r\n  color: #f0f8ff;\r\n}\r\n\r\n.cta-form {\r\n  display: flex;\r\n  gap: 10px;\r\n  flex-wrap: wrap;\r\n}\r\n\r\n.cta-form input {\r\n  padding: 12px;\r\n  border-radius: 6px;\r\n  border: none;\r\n  flex: 1;\r\n  min-width: 220px;\r\n}\r\n\r\n.cta-form button {\r\n  padding: 12px 20px;\r\n  border: none;\r\n  border-radius: 6px;\r\n  background: #ff1744;\r\n  color: #fff;\r\n  font-weight: bold;\r\n  cursor: pointer;\r\n  transition: background 0.3s;\r\n}\r\n\r\n.cta-form button:hover {\r\n  background: #e30c3b;\r\n}\r\n</style>\n<!-- CTA Section -->\n<div class=\"cta-box\">\n<div class=\"cta-content\">\n<div class=\"cta-text\">\n<p style=\"text-align: center;\"><span style=\"font-size:26px;\">Build Search Authority That Earns Links</span></p>\n<p style=\"text-align: center;\">Your competitors' referring domains are a map of the publications, associations and resource pages that already trust your niche. W3Era's team turns that map into a realistic outreach plan, with no bought links or mass outreach, for businesses competing in the US and UK.</p>\n<form class=\"cta-form\" style=\"justify-content:center;\"><button href=\"https://www.w3era.com/seo/services/usa/\" id=\"contactModalOpen\">Explore USA SEO Service</button><button cta-form=\"\" href=\"tel:+91-7073197281\">Talk to an SEO Expert</button></form>\n</div>\n</div>\n</div>",
+  "summary": "A site can show 1,000 backlinks in an SEO tool and still have only 20 websites linking to it. That gap between link volume and link sources is what referring domains measure, and it changes how you should read any backli",
+  "is_favourite": false,
+  "canonical_url": "https://www.w3era.com/blog/seo/referring-domains/",
+  "seo_meta": {
+    "slug": "blog/seo/referring-domains",
+    "title": "What Are Referring Domains? How They Affect SEO & How to Get More",
+    "description": "Learn what referring domains are, how they differ from backlinks, why they matter for SEO, how to check them, and practical ways to earn more relevant referring domains.",
+    "hreflang": "x-default",
+    "openGraph": {
+      "type": "article",
+      "title": "What Are Referring Domains? How They Affect SEO & How to Get More",
+      "description": "Learn what referring domains are, how they differ from backlinks, why they matter for SEO, how to check them, and practical ways to earn more relevant referring domains.",
+      "authors": [
+        "Vikash Bharia"
+      ],
+      "publishedTime": "2026-08-26T12:14:05"
+    },
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "blog": {
+      "id": 1572,
+      "page": "blog",
+      "image": "https://www.w3era.com/media/images/What-Is-a-Referring-Domain-A-Complete-Guide.webp",
+      "created_at": "2026-08-26T11:55:38.299833"
+    },
+    "scripts": [
+      {
+        "type": "application/ld+json",
+        "content": {
+          "@graph": [
+            {
+              "@type": "BlogPosting",
+              "image": "https://www.w3era.com/media/images/What-Is-a-Referring-Domain-A-Complete-Guide.webp",
+              "author": {
+                "name": "Vikash Bharia",
+                "@type": "Person",
+                "image": {
+                  "@id": "https://www.w3era.com/media/Author/vikash-bharia-department-head.webp",
+                  "@type": "ImageObject",
+                  "inLanguage": "en-US",
+                  "description": "As the W3era Head of Digital Marketing, Vikash Bharia oversees a multinational team of more than 150 marketing experts and has delivered more than 10,000 campaigns across industries with success. Vikash comes with a background in paid and organic channels, which enables him to develop and execute integrated campaigns that yield awareness, engagement, and return on investment. Vikash is defined by futuristically inclined leadership and is strongly results-driven."
+                }
+              },
+              "@context": "https://schema.org",
+              "headline": "What Are Referring Domains? How They Affect SEO & How to Get More",
+              "publisher": {
+                "logo": {
+                  "url": "https://www.w3era.com/_next/image/?url=%2Fimages%2Flogo.png&w=256&q=75",
+                  "@type": "ImageObject"
+                },
+                "name": "W3era",
+                "@type": "Organization"
+              },
+              "dateModified": "2026-08-26",
+              "datePublished": "2026-08-26",
+              "mainEntityOfPage": {
+                "@id": "https://www.w3era.com/blog/seo/referring-domains/",
+                "@type": "WebPage"
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "name": "What is a referring domain in SEO?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>A referring domain is a unique external website that contains at least one backlink pointing to your website or one of its pages. If the same website links to you multiple times, it is generally counted as one referring domain.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What is the difference between referring domains and backlinks?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>A backlink is an individual hyperlink pointing to your website. A referring domain is the unique website that provides that backlink. One domain can produce many backlinks but still count as only one referring domain.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Are more referring domains better for SEO?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Not necessarily. More relevant, trustworthy referring domains can strengthen the breadth of a website&#39;s external link profile, but the number alone does not determine SEO performance. Relevance, editorial context, quality, and natural acquisition matter.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How do I check my referring domains?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>You can use Google Search Console&#39;s Links report to see top linking sites. Third-party SEO platforms such as Ahrefs, Semrush, Majestic, Moz, and Ubersuggest can provide additional backlink and referring-domain analysis. Google notes that Search Console&#39;s Links report is a sample rather than a comprehensive list of every link.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Can one website give me multiple backlinks?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Yes. A single referring domain can link to your website from multiple pages or multiple locations. Those links can increase your backlink count without increasing your referring-domain count.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How can I get more referring domains?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Focus on earning links from relevant websites. Effective approaches include publishing original research, creating useful tools and resources, finding legitimate unlinked mentions, pursuing relevant broken-link opportunities, contributing genuine expertise, and building relationships with publishers in your industry.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Is buying backlinks a good way to increase referring domains?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Buying links for the purpose of manipulating search rankings violates Google&#39;s link-spam policies. Google specifically lists buying or selling links for ranking purposes among examples of link spam.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Why do Ahrefs, Semrush, and Google Search Console show different backlink numbers?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Each platform has its own crawler, index, processing methodology, and reporting limitations. Google also states that its Search Console Links report is not a comprehensive list of all links. Therefore, different tools can legitimately report different totals.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Should I track referring domains or backlinks?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Track both. Referring domains help you understand the breadth of unique linking sources, while backlinks help you understand total link volume and distribution. Together they provide a more useful picture of your link profile.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What is a good number of referring domains?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>There is no universal benchmark. A sensible target depends on your industry, competitors, website age, geographic market, content strategy, and existing link profile. Competitor-level benchmarking is more useful than choosing an arbitrary number.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Can spammy referring domains hurt my SEO?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Unwanted links do not automatically mean your website will be penalized. Google has systems designed to detect and neutralize spammy links, but deliberately participating in manipulative link schemes can violate Google&#39;s spam policies.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Do referring domains need to be from websites in the same industry?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>No. Exact industry matching is not required. However, topical and audience relevance can make a link more logically useful. A relevant relationship between the source, linked page, and reader is generally more meaningful than obtaining links from unrelated websites solely to increase a metric.</p>",
+                    "@type": "Answer"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

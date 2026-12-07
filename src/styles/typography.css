@@ -1,0 +1,21 @@
+body,
+h3,
+h4,
+h5,
+h6,
+button,
+input,
+select,
+textarea,
+nav {
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+}
+
+h1,
+h2 {
+  font-family: var(--font-geist-serif), Georgia, serif;
+}
+
+.w3-v2-tabular {
+  font-variant-numeric: tabular-nums;
+}

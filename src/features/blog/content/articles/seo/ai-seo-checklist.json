@@ -1,0 +1,376 @@
+{
+  "id": 1369,
+  "page": "blog",
+  "slug_link": "ai-seo-checklist",
+  "tag": {},
+  "image": "https://www.w3era.com/media/images/AI-SEO-Checklist-for-2026.webp",
+  "image_alt": "AI SEO Checklist for 2026",
+  "excel_upload": null,
+  "title": "AI SEO Checklist for 2026: Optimise for Google, AI Overviews, and LLM Search",
+  "blog_date": "2026-05-28",
+  "faq_title": "FAQs",
+  "category": "SEO",
+  "category_slug": "seo",
+  "reading_time": 5,
+  "tag_blogs": [
+    {
+      "id": 833,
+      "title": "Google Clarifies AEO & GEO for AI Search: You Need to Know Everything",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-clarifies-aeo-and-geo-ai-search-era",
+      "blog_date": "2026-12-04",
+      "image": "https://www.w3era.com/media/images/W3Era-AEO-GEO-AI-Search-Feature-Image.webp",
+      "image_alt": "Google Clarifies AEO & GEO for AI Search",
+      "summary": ""
+    },
+    {
+      "id": 378,
+      "title": "The Future of Search: How AI is Personalizing Search Intent",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "future-of-search-how-ai-personalizing-search-intent",
+      "blog_date": "2026-12-03",
+      "image": "https://www.w3era.com/media/images/ai_personalized_search_original_feature_1024x462.webp",
+      "image_alt": "The Future of Search: How AI is Personalizing Search Intent",
+      "summary": "The future of search is AI-driven, focusing on personalized, intuitive results that anticipate user needs while addressing ethical concerns like privacy and bias. Businesses must adapt by prioritizing user-centric content, transparency, and ethical AI practices to stay competitive in this evolving landscape."
+    },
+    {
+      "id": 1636,
+      "title": "How to Choose Your Next Service Area Using Search Demand and Booked Jobs",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "how-to-choose-your-next-service-area",
+      "blog_date": "2026-11-25",
+      "image": "https://www.w3era.com/media/images/how-to-choose-your-next-service-area.webp",
+      "image_alt": "How to Choose a Service Area for Your Business",
+      "summary": ""
+    },
+    {
+      "id": 1277,
+      "title": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "forum-posting-sites-list",
+      "blog_date": "2026-11-28",
+      "image": "https://www.w3era.com/media/images/Forum_Posting_Sites_List_for_SEO_2027_High-Authority_Forum_Submission_Sites_1.webp",
+      "image_alt": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "summary": ""
+    }
+  ],
+  "blog_author": {
+    "name": "Vikash Bharia",
+    "slug": "vikash-bharia",
+    "designation": "Digital Marketing Head",
+    "profile_image": "https://www.w3era.com/media/Author/vikash-bharia-department-head.webp",
+    "description": "<div>As the W3era Head of Digital Marketing, Vikash Bharia oversees a multinational team of more than 150 marketing experts and has delivered more than 10,000 campaigns across industries with success. Vikash comes with a background in paid and organic channels, which enables him to develop and execute integrated campaigns that yield awareness, engagement, and return on investment. Vikash is defined by futuristically inclined leadership and is strongly results-driven.</div>"
+  },
+  "recent_news": [
+    {
+      "id": 1604,
+      "title": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "category": {
+        "id": 21,
+        "name": "Digital Marketing",
+        "category_slug": "digital-marketing",
+        "description": null,
+        "news_description": null
+      },
+      "slug_link": "dpdp-act-2026",
+      "blog_date": "2026-09-26",
+      "image": "https://www.w3era.com/media/images/How-Indias-New-Data-Privacy-Rules-Are-Changing-Digital-Marketing.jpg?format=webp&quality=40",
+      "image_alt": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "summary": ""
+    },
+    {
+      "id": 1511,
+      "title": "Google Adds New FAQ Section to AI Max Help Document, And Quietly Removes API Warning",
+      "category": {
+        "id": 23,
+        "name": "Google Updates",
+        "category_slug": "google-updates",
+        "description": "<h1>Stay Ahead with the Latest Google Algorithm Updates</h1>\r\n\r\n<p>Google constantly refines its search algorithm to deliver more relevant and trustworthy results&mdash;impacting everything from rankings to visibility. In this blog category, we break down every major Google update, from core algorithm changes to spam filters and helpful content rollouts. Whether you&rsquo;re an SEO expert or a business owner, understanding these updates helps you adapt faster, avoid penalties, and maintain your competitive edge. Learn how each change affects site performance, what actions to take, and how to future-proof your SEO strategy in a rapidly evolving search landscape.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-ai-max-faq-update",
+      "blog_date": "2026-07-09",
+      "image": "https://www.w3era.com/media/images/google-ai-max-faq-update.webp",
+      "image_alt": "Google AI Max FAQ Update",
+      "summary": ""
+    },
+    {
+      "id": 1506,
+      "title": "Google Search Console Now Lets Creators Track Instagram, TikTok, X, and YouTube Performance",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-search-console-social-performance",
+      "blog_date": "2026-07-08",
+      "image": "https://www.w3era.com/media/images/google-search-console-social-performance.webp",
+      "image_alt": "Google Search Console Social Performance",
+      "summary": ""
+    },
+    {
+      "id": 1501,
+      "title": "Google Confirms It Does Not Use llms-author.txt or Content-Signal Headers",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-lcp-fixes",
+      "blog_date": "2026-07-07",
+      "image": "https://www.w3era.com/media/images/google-lcp-fixes.webp",
+      "image_alt": "Google LCP Fixes",
+      "summary": ""
+    },
+    {
+      "id": 1490,
+      "title": "Google Business Profile Review Penalties Are Now Additive  Repeat Violations, Double the Restriction",
+      "category": {
+        "id": 26,
+        "name": "Local Seo",
+        "category_slug": "local-seo",
+        "description": "<h1>Local SEO Blog: Dominate Your Local Market</h1>\r\n\r\n<p>Targeting customers in a specific region? Our Local SEO blog shares everything from Google Business Profile optimization to citation building and local link strategies. Learn how to rank for &ldquo;near me&rdquo; searches, improve map pack visibility, and turn local traffic into loyal customers.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-business-profile-review-penalties",
+      "blog_date": "2026-07-04",
+      "image": "https://www.w3era.com/media/images/google-business-profile-review-penalties.webp",
+      "image_alt": "google-business-profile-review-penalties",
+      "summary": ""
+    }
+  ],
+  "blog_faq": [
+    {
+      "faq_title": "What is an AI SEO checklist?",
+      "faq_description": "<p>An AI SEO checklist is a step-by-step optimisation plan for improving how search engines and AI answer systems understand your website. It includes technical SEO,&nbsp;<strong><a href=\"https://www.w3era.com/seo/services/content-seo/\">answer-first writing</a></strong>, semantic entities, structured data, credible citations, E-E-A-T signals, internal linking, and visibility tracking across Google AI Overviews, AI Mode, ChatGPT, Perplexity, and Gemini.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Is AI SEO different from traditional SEO?",
+      "faq_description": "<p>Yes, but AI SEO builds on traditional SEO rather than replacing it. Traditional SEO focuses on crawlability, content quality, links, and rankings. AI SEO adds answer extraction, entity clarity, citation-worthiness, conversational search intent, and LLM visibility. For Google Search, foundational SEO remains essential for generative AI features.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Does schema help with AI SEO?",
+      "faq_description": "<p>Schema can help search engines understand page context, but it is not a magic AI SEO shortcut. Use Article, BlogPosting, BreadcrumbList, Organization, Person, and FAQPage only where content is visible and appropriate. Google says structured data is not required for generative AI search, but it remains useful for broader SEO clarity.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What is the role of GEO in an AI SEO checklist?",
+      "faq_description": "<p>GEO, or Generative Engine Optimisation, helps content become easier for AI systems to summarise, reference, and cite. In an AI SEO checklist, GEO focuses on direct answers, factual claims, original insights, clear authorship, updated sources, and entity consistency. It should support user value, not manipulate AI-generated responses.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What is the role of AEO in AI SEO?",
+      "faq_description": "<p>AEO, or Answer Engine Optimisation, helps content appear as direct answers in snippets, voice-style responses, and AI-generated summaries. In practice, AEO means using question-based headings, concise answers, FAQs, comparison tables, step-by-step instructions, and clear definitions that help users get the answer quickly.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Should I create an llms.txt file for AI SEO?",
+      "faq_description": "<p>For Google Search, Google says special AI text files or new machine-readable files are not required to appear in generative AI search. Other platforms may use different discovery methods, so an llms.txt file can be considered as an experimental documentation aid, but it should not replace technical SEO, crawlability, and strong content.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How often should an AI SEO checklist page be updated?",
+      "faq_description": "<p>Review an AI SEO checklist at least quarterly because AI search features, crawler policies, structured data rules, and user behaviour change quickly. Update sooner when Google changes AI Overview or AI Mode guidance, when crawler documentation changes, when new AI platforms drive traffic, or when your service offering changes.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Can AI SEO guarantee visibility in ChatGPT, Perplexity, Gemini, or AI Overviews?",
+      "faq_description": "<p>No. AI SEO cannot guarantee AI citations, rankings, or inclusion. It improves eligibility, clarity, trust, crawlability, and usefulness. Search and AI systems decide what to show based on many factors outside a website owner&rsquo;s control, so the right goal is better readiness and measurable visibility improvement, not guaranteed placement.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What should businesses do first?",
+      "faq_description": "<p>Start with an&nbsp;<strong><a href=\"https://www.w3era.com/seo/services/ai-seo-audit/\">AI SEO audit</a></strong>. Check whether your most important pages are crawlable, indexable, technically clean, structured clearly, source-backed, internally linked, and supported by E-E-A-T signals. Then prioritize pages that already rank, attract leads, or explain high-value services because those pages can produce the fastest business impact.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How do I optimise content for Google AI Overviews?",
+      "faq_description": "<p>To optimise for Google AI Overviews, create helpful, original, well-structured content that is crawlable, indexable, and source-backed. Add concise answers near the top, use descriptive headings, cite credible sources, build topical authority, and improve E-E-A-T. Avoid manipulative AI visibility tactics because Google&rsquo;s spam policies apply to generative AI responses.</p>",
+      "faq_publish": true
+    }
+  ],
+  "body": "<blockquote>\n<p>An AI SEO checklist is a structured set of actions used to make a website easier for search engines, AI search systems, and <strong><a href=\"https://www.w3era.com/seo/services/llm-optimization/\">LLM-powered answer engines</a></strong> to crawl, understand, summarise, cite, and trust. It combines technical SEO, semantic SEO, answer-first content, E-E-A-T, structured data, internal linking, and AI visibility measurement.</p>\n</blockquote>\n<p>Search is no longer only about ranking in ten blue links. In 2026, your audience may find answers through Google AI Overviews, Google AI Mode, ChatGPT, Perplexity, Gemini, voice-style queries, featured snippets, and zero-click search results. That changes how businesses need to structure content.</p>\n<p>The challenge is not “tricking AI.” Google’s current guidance says its generative AI search features are rooted in core Search ranking and quality systems, using methods such as retrieval-augmented generation and query fan-out to find and synthesize useful information. <a href=\"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide\">(Google for Developers)</a></p>\n<p>That means a strong AI SEO checklist should build on real SEO fundamentals: crawlable pages, helpful content, semantic clarity, <strong><a href=\"https://www.w3era.com/seo/services/schema-markup/\">structured data</a></strong>, expert sourcing, internal links, and measurable visibility. This guide gives you a practical checklist W3era uses to prepare content for Google organic search, AI Overviews, AI Mode, generative engines, answer engines, and LLM-powered discovery.</p>\n<h2><strong>Key Takeaways</strong></h2>\n<ul>\n<li>AI SEO does not replace traditional SEO; it extends it for AI-generated answers, query fan-out, and LLM discovery.</li>\n<li>Google says SEO best practices remain relevant for AI Overviews and AI Mode; there are no special “AI-only” requirements for Google Search.<a href=\"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide\">(Google for Developers)</a></li>\n<li>Content must be clear, answer-first, entity-rich, source-backed, and easy to extract.</li>\n<li>Technical SEO still matters because AI systems need crawlable, indexable, accessible content.</li>\n<li><strong><a href=\"https://www.w3era.com/seo/services/generative-engine-optimization/\">GEO</a></strong>, AEO, semantic SEO, and AI SEO work best when they support user value rather than manipulative visibility tactics.</li>\n<li>Strong E-E-A-T signals help users and quality systems understand why your page deserves trust.</li>\n<li>AI visibility must be measured separately from rankings, using AI citations, brand mentions, AI referral traffic, and answer accuracy checks.</li>\n</ul>\n<h2>Why AI SEO Matters in 2026</h2>\n<p>Google has stated that AI Overviews are used by more than 1.5 billion users monthly, and in major markets such as the U.S. and India, AI Overviews drove more than a 10% usage increase for query types where they appear. Google also said early AI Mode testers asked queries 2–3x longer than traditional searches. <a href=\"https://blog.google/products-and-platforms/products/search/google-search-ai-mode-update/\">(blog.google)</a></p>\n<p>That shift matters because longer AI queries usually include more context, constraints, comparisons, and follow-up intent. For example, a traditional query might be:</p>\n<p>“SEO checklist”</p>\n<p>An AI-style query might be:</p>\n<p>“What should a SaaS company include in an AI SEO checklist to improve visibility in Google AI Overviews, ChatGPT, and Perplexity without violating Google spam policies?”</p>\n<p>A 2026 arXiv preprint studying Google AI Overviews reported that AI Overview activation was 13.7% overall and 64.7% for question-form queries in its tested sample, showing why question-led, answer-ready content matters. The paper is under review, so use it as directional research rather than a final industry benchmark. <a href=\"https://arxiv.org/abs/2605.14021\">(arXiv)</a></p>\n<h2>The 2026 AI SEO Checklist</h2>\n<h3>1. Start With Indexing, Crawlability, and Technical SEO</h3>\n<p>Before optimising for AI answers, confirm that your page can be discovered and indexed.</p>\n<p>Check:</p>\n<p>· Page is indexable.</p>\n<p>· Canonical tag points to the correct URL.</p>\n<p>· Sitemap includes the page.</p>\n<p>· Internal links point to the page.</p>\n<p>· Important content is not hidden behind blocked JavaScript.</p>\n<p>· noindex is not applied accidentally.</p>\n<p>· nosnippet is not used on pages where snippet or AI answer inclusion is desired.</p>\n<p>· Google says pages must be indexed and eligible to be shown in Search with a snippet to be eligible for generative AI features in Google Search. <a href=\"https://developers.google.com/search/docs/appearance/ai-features\">(Google for Developers)</a></p>\n<h3>2. Map Search Intent and AI Fan-Out Queries</h3>\n<p>AI Mode can break complex prompts into subtopics and issue multiple related searches through query fan-out. <a href=\"https://search.google/intl/en-IN/ways-to-search/ai-mode/\">(blog.google)</a></p>\n<p>For each target keyword, map:</p>\n<table>\n<tbody>\n<tr>\n<td><strong>Search layer</strong></td>\n<td><strong>Example for “AI SEO checklist”</strong></td>\n</tr>\n<tr>\n<td>Primary intent</td>\n<td>User wants a step-by-step checklist.</td>\n</tr>\n<tr>\n<td>AI fan-out queries</td>\n<td>How to optimise for AI Overviews, AI Mode, ChatGPT, Perplexity, schema, E-E-A-T, and answer engines.</td>\n</tr>\n<tr>\n<td>Business intent</td>\n<td>User may need an AI SEO audit, <strong><a href=\"https://www.w3era.com/seo/services/ai-seo/\">AI SEO services</a></strong>, or content optimisation support.</td>\n</tr>\n<tr>\n<td>Content format</td>\n<td>Checklist, table, workflow, FAQ, framework.</td>\n</tr>\n</tbody>\n</table>\n<h3>3. Add a Direct Answer Near the Top</h3>\n<p>AI systems and users both benefit when the page answers the main question early. Add a 40–60 word answer block after the introduction.</p>\n<p>Use this format:</p>\n<p>Question: What is an AI SEO checklist?</p>\n<p>Answer: An AI SEO checklist is a step-by-step framework for optimising pages so search engines and AI answer systems can crawl, understand, summarise, and trust them. It includes technical SEO, semantic entities, direct answers, structured data, citations, E-E-A-T signals, internal links, and AI visibility tracking.</p>\n<h3>4. Build Topic Clusters Around the Checklist</h3>\n<p>One checklist page is not enough to prove <strong><a href=\"https://www.w3era.com/seo/services/topical-authority-seo/\">topical authority</a></strong>. Build a cluster around the parent pillar page.</p>\n<p>Recommended AI SEO cluster:</p>\n<p>· <strong><a href=\"https://www.w3era.com/blog/seo/ai-seo-complete-guide/\">AI SEO: The Complete Guide</a></strong></p>\n<p>· AI SEO Checklist</p>\n<p>· AI SEO Audit</p>\n<p>· AI SEO Services</p>\n<p>· Google AI Overviews Optimisation</p>\n<p>· AI Mode SEO</p>\n<p>· GEO Services</p>\n<p>· <strong><a href=\"https://www.w3era.com/seo/services/answer-engine-optimization/\">AEO</a></strong> Services</p>\n<p>· LLM Optimisation</p>\n<p>· Semantic SEO Services</p>\n<p>· <strong><a href=\"https://www.w3era.com/seo/services/entity-seo/\">Entity SEO</a></strong></p>\n<p>· Schema Markup for AI Search</p>\n<p>Each supporting page should link back to the AI SEO pillar and to related service pages.</p>\n<h3>5. Use Semantic SEO to Strengthen Entity Clarity</h3>\n<p>Semantic SEO helps search systems understand meaning, relationships, and context beyond exact keywords.</p>\n<p>Include entities such as:</p>\n<p>· AI SEO</p>\n<p>· Google AI Overviews</p>\n<p>· Google AI Mode</p>\n<p>· ChatGPT</p>\n<p>· Gemini</p>\n<p>· Perplexity</p>\n<p>· LLMs</p>\n<p>· Generative Engine Optimisation</p>\n<p>· Answer Engine Optimisation</p>\n<p>· Semantic SEO</p>\n<p>· Structured data</p>\n<p>· Entity salience</p>\n<p>· Topical relevance</p>\n<p>· Query intent</p>\n<p>· Answer blocks</p>\n<p>· Internal linking</p>\n<p>· E-E-A-T</p>\n<p>· Use these naturally in definitions, examples, FAQs, tables, and internal links.</p>\n<h3>6. Create Citation-Worthy Content</h3>\n<p>AI search systems are more likely to reference content that is clear, current, specific, and verifiable.</p>\n<p>Add:</p>\n<p>· Original expert insights.</p>\n<p>· Named author and reviewer.</p>\n<p>· Updated date.</p>\n<p>· Source links for statistics.</p>\n<p>· Screenshots or examples.</p>\n<p>· Tables and workflows.</p>\n<p>· Definitions with concise language.</p>\n<p>· Business-specific use cases.</p>\n<p>· Google’s helpful content guidance asks whether content provides original information, substantial value, clear sourcing, and expertise.<a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content\">(Google for Developers)</a></p>\n<h3>7. Add E-E-A-T Signals on the Page</h3>\n<p>For an SEO topic that affects business decisions, trust matters.</p>\n<p>Add:</p>\n<p>· Author name and SEO credentials.</p>\n<p>· Expert reviewer name.</p>\n<p>· Author bio.</p>\n<p>· Reviewer bio.</p>\n<p>· Updated date.</p>\n<p>· Editorial policy link.</p>\n<p>· Sources section.</p>\n<p>· W3era case studies, only where verified.</p>\n<p>· Client proof points, only where accurate.</p>\n<p>· Contact and consultation CTA.</p>\n<p>· Google explains E-E-A-T as experience, expertise, authoritativeness, and trustworthiness, with trust being the most important element.<a href=\"https://developers.google.com/search/docs/fundamentals/creating-helpful-content\">(Google for Developers)</a></p>\n<h3>8. Use Structured Data, But Do Not Overpromise It</h3>\n<p>Use structured data to help search engines understand page context. Google says structured data provides explicit clues about page meaning and can make pages eligible for rich results.<a href=\"https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data\">(Google for Developers)</a></p>\n<p>For this blog, use:</p>\n<p>BlogPosting or Article</p>\n<p>WebPage</p>\n<p>BreadcrumbList</p>\n<p>Organization</p>\n<p>Person</p>\n<p>FAQPage only if FAQs are visible</p>\n<p>HowTo only if true step-by-step instructions are marked up</p>\n<p>Important: Google says FAQ rich results are no longer appearing in Google Search as of May 7, 2026, so FAQ schema should not be treated as a guaranteed Google rich-result tactic.<a href=\"https://developers.google.com/search/docs/appearance/structured-data/faqpage\">(Google for Developers)</a></p>\n<h3>9. Make Content Easy to Extract</h3>\n<p>Use:</p>\n<p>· Descriptive H2s and H3s.</p>\n<p>· One main idea per section.</p>\n<p>· Short paragraphs.</p>\n<p>· Tables for comparisons.</p>\n<p>· Bullets for checklists.</p>\n<p>· Definitions before deeper explanation.</p>\n<p>· Examples after each major concept.</p>\n<p>· Clear transitions between SEO, GEO, AEO, semantic SEO, and AI SEO.</p>\n<h3>10. Manage AI Crawlers Intentionally</h3>\n<p>For Google Search, do not block important SEO pages from Googlebot. For broader AI visibility, review crawler access for AI systems carefully.</p>\n<p>OpenAI’s crawler documentation separates OAI-SearchBot for ChatGPT search features and GPTBot for training-related crawling controls. <a href=\"https://developers.openai.com/api/docs/bots\">(OpenAI Developers)</a> Perplexity says PerplexityBot is designed to surface and link websites in Perplexity search results.<a href=\"https://docs.perplexity.ai/docs/resources/perplexity-crawlers\">(Perplexity)</a> Google says Google-Extended is a standalone control token for Gemini/Vertex AI model training and grounding, and it does not affect inclusion or ranking in Google Search. <a href=\"https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers\">(Google for Developers)</a></p>\n<p>Also remember: robots.txt is mainly for managing crawler access, not for hiding sensitive pages. Google says pages blocked by robots.txt can still appear in Search if linked elsewhere. <a href=\"https://developers.google.com/search/docs/crawling-indexing/robots/intro\">(Google for Developers)</a></p>\n<h3>11. Avoid AI SEO Spam Tactics</h3>\n<p>Do not create doorway pages, fake mentions, AI-generated mass pages, hidden text, keyword-stuffed content, or manipulative “recommendation poisoning” tactics.</p>\n<p>Google’s spam policies now explicitly include attempts to manipulate generative AI responses in Google Search. Sites violating spam policies may rank lower or not appear in results.<a href=\"https://developers.google.com/search/docs/essentials/spam-policies\">(Google for Developers)</a></p>\n<h3>12. Measure AI Visibility Separately</h3>\n<p>Track:</p>\n<p>· Google Search Console impressions and clicks.</p>\n<p>· AI referral traffic where visible.</p>\n<p>· ChatGPT, Perplexity, Gemini, and Copilot brand mentions.</p>\n<p>· AI citation frequency.</p>\n<p>· Accuracy of AI answers about your brand.</p>\n<p>· Rankings for the main keyword and fan-out queries.</p>\n<p>· Assisted conversions from informational pages.</p>\n<p>· Internal link clicks to pages focused on <a href=\"https://www.w3era.com/seo/services/ai-seo/\">AI search discoverability</a> and audit-driven optimization strategies.</p>\n<h2>Traditional SEO vs AI SEO</h2>\n<table>\n<tbody>\n<tr>\n<td><strong>Area</strong></td>\n<td><strong>Traditional SEO</strong></td>\n<td><strong>AI SEO</strong></td>\n</tr>\n<tr>\n<td>Main goal</td>\n<td>Rank pages in organic results</td>\n<td>Be discoverable, understandable, citable, and useful in AI-assisted search</td>\n</tr>\n<tr>\n<td>Query style</td>\n<td>Short keywords</td>\n<td>Long, conversational, multi-part questions</td>\n</tr>\n<tr>\n<td>Content format</td>\n<td>Blogs, service pages, landing pages</td>\n<td>Answer blocks, FAQs, tables, frameworks, source-backed sections</td>\n</tr>\n<tr>\n<td>Optimisation focus</td>\n<td>Keywords, links, technical SEO</td>\n<td>Entities, intent, source clarity, E-E-A-T, structured answers</td>\n</tr>\n<tr>\n<td>Measurement</td>\n<td>Rankings, clicks, traffic</td>\n<td>Rankings, clicks, AI citations, mentions, referral traffic, answer accuracy</td>\n</tr>\n<tr>\n<td>Risk</td>\n<td>Keyword stuffing and thin content</td>\n<td>Manipulative AI visibility tactics, fake mentions, mass-generated pages</td>\n</tr>\n</tbody>\n</table>\n<h2>GEO Optimisation: How This Checklist Helps Generative Engines</h2>\n<p>Generative Engine Optimisation focuses on making content understandable and useful for AI-generated responses. For W3era, GEO should not mean “gaming” AI systems. It should mean making your content more extractable, factual, and source-worthy.</p>\n<p><strong>To improve GEO readiness</strong>:</p>\n<p>· Add clear answer blocks.</p>\n<p>· Use verifiable claims.</p>\n<p>· Link to credible sources.</p>\n<p>· Include original frameworks.</p>\n<p>· Add expert commentary.</p>\n<p>· Use consistent brand and entity information.</p>\n<p>· Keep definitions concise.</p>\n<p>· Update content when AI search behaviour changes.</p>\n<p>· Add supporting cluster pages that reinforce topical depth.</p>\n<p>· For Google specifically, be careful with “AI hacks.” Google says you do not need special AI text files or special markup to appear in generative AI search, and overfocusing on structured data is not required for generative AI features.<a href=\"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide\">(Google for Developers)</a></p>\n<h2>AEO Optimisation: How This Checklist Helps Answer Engines</h2>\n<p>Answer Engine Optimisation focuses on direct, concise, question-led answers.</p>\n<p>Use these AEO formats:</p>\n<table>\n<tbody>\n<tr>\n<td><strong>AEO element</strong></td>\n<td><strong>How to use it</strong></td>\n</tr>\n<tr>\n<td>Direct answer block</td>\n<td>Put a 40–60 word answer after the introduction.</td>\n</tr>\n<tr>\n<td>Question H2s</td>\n<td>Use headings like “What is an AI SEO checklist?”</td>\n</tr>\n<tr>\n<td>PAA-style FAQs</td>\n<td>Add questions users actually search.</td>\n</tr>\n<tr>\n<td>Tables</td>\n<td>Compare SEO vs GEO vs AEO vs AI SEO.</td>\n</tr>\n<tr>\n<td>Numbered steps</td>\n<td>Use checklist steps for implementation.</td>\n</tr>\n<tr>\n<td>Voice-style answers</td>\n<td>Keep answers conversational and direct.</td>\n</tr>\n<tr>\n<td>Source-backed claims</td>\n<td>Link statistics and platform claims to credible sources.</td>\n</tr>\n</tbody>\n</table>\n<h2>Semantic SEO Optimisation</h2>\n<p>Semantic SEO makes this page easier to understand as part of W3era’s AI SEO cluster.</p>\n<p>Use the primary entity AI SEO checklist consistently, then connect it to related entities:</p>\n<ul>\n<li>AI SEO → parent topic</li>\n<li>Google AI Overviews → Google AI search feature</li>\n<li>AI Mode → conversational Google Search experience</li>\n<li>GEO → generative answer visibility</li>\n<li>AEO → direct answer optimisation</li>\n<li>Semantic SEO → meaning, entities, topical relevance</li>\n<li>Structured data → machine-readable page context</li>\n<li>E-E-A-T → trust and credibility</li>\n<li>Internal linking → cluster authority</li>\n</ul>\n<p>Recommended semantic structure:</p>\n<ul>\n<li>Define the topic.</li>\n<li>Explain why it matters in 2026.</li>\n<li>Provide the checklist.</li>\n<li>Add examples and tables.</li>\n<li>Add GEO, AEO, semantic SEO, and AI SEO sections.</li>\n<li>Link to the<a href=\"https://www.w3era.com/blog/artificial-intelligence/ai-seo-guide-for-agencies/\">AI SEO guide</a> and AI SEO services.</li>\n</ul>\n<p>· Add FAQs and schema.</p>\n<h2>AI SEO Optimisation for Google AI Overviews, AI Mode, and LLM Search</h2>\n<p>AI SEO should prepare content for both search engines and AI answer experiences.</p>\n<p><strong>Focus on:</strong></p>\n<p>· AI Overviews: concise answers, strong sourcing, topical authority, crawlable pages.</p>\n<p>· AI Mode: deeper context, multi-step explanations, comparison tables, follow-up questions.</p>\n<p>· ChatGPT Search: allow relevant crawlers where business policy supports it and keep brand facts clear.</p>\n<p>· Perplexity: source-backed content with current data and strong page accessibility.</p>\n<p>· Gemini: strong Google Search fundamentals and clear entity signals.</p>\n<p>· LLM visibility: consistency across your website, profiles, reviews, third-party mentions, and social channels.</p>\n<p>· Google’s <a href=\"https://search.google/intl/en-IN/ways-to-search/ai-mode/\">AI Mode page</a> describes AI Mode as an AI-powered response experience with follow-up questions and helpful web links, powered by advanced reasoning and multimodal understanding.</p>\n<h2>W3era AI-READY Framework</h2>\n<p>Use this original framework for every AI SEO page.</p>\n<table>\n<tbody>\n<tr>\n<td><strong>Step</strong></td>\n<td><strong>Meaning</strong></td>\n<td><strong>Action</strong></td>\n</tr>\n<tr>\n<td>A — Access</td>\n<td>Can search and AI systems access the content?</td>\n<td>Check indexing, robots.txt, rendering, canonical tags, sitemap, internal links.</td>\n</tr>\n<tr>\n<td>I — Intent</td>\n<td>Does the page match real search and AI prompts?</td>\n<td>Map primary intent, fan-out questions, PAA queries, business intent.</td>\n</tr>\n<tr>\n<td>R — Retrieval-ready answers</td>\n<td>Can AI extract a clean answer?</td>\n<td>Add answer blocks, definitions, tables, and concise summaries.</td>\n</tr>\n<tr>\n<td>E — Entities</td>\n<td>Are key topics and relationships clear?</td>\n<td>Add related entities, schema, internal links, and semantic headings.</td>\n</tr>\n<tr>\n<td>A — Authority</td>\n<td>Can users trust the source?</td>\n<td>Add author, reviewer, sources, examples, case studies, proof points.</td>\n</tr>\n<tr>\n<td>D — Data</td>\n<td>Are claims supported?</td>\n<td>Cite official docs, studies, platform documentation, and verified data.</td>\n</tr>\n<tr>\n<td>Y — Yield</td>\n<td>Does visibility create business value?</td>\n<td>Add CTAs, track AI referrals, measure conversions, update quarterly.</td>\n</tr>\n</tbody>\n</table>\n<h2>Common Mistakes to Avoid</h2>\n<table>\n<tbody>\n<tr>\n<td><strong>Mistake</strong></td>\n<td><strong>Why it hurts</strong></td>\n<td><strong>Fix</strong></td>\n</tr>\n<tr>\n<td>Treating AI SEO as separate from SEO</td>\n<td>Google says SEO fundamentals still matter for AI features.</td>\n<td>Start with technical SEO, helpful content, and crawlability.</td>\n</tr>\n<tr>\n<td>Creating thin FAQ-only pages</td>\n<td>They lack depth and originality.</td>\n<td>Add examples, frameworks, data, and expert insights.</td>\n</tr>\n<tr>\n<td>Blocking important crawlers accidentally</td>\n<td>Pages may not be discoverable for some AI search systems.</td>\n<td>Review robots.txt, WAF, CDN, and server logs.</td>\n</tr>\n<tr>\n<td>Using fake AI citations or fake mentions</td>\n<td>This risks spam and trust issues.</td>\n<td>Build real authority with useful content and credible sources.</td>\n</tr>\n<tr>\n<td>Overusing schema without visible content</td>\n<td>Structured data must match visible page content.</td>\n<td>Add schema only for real on-page elements.</td>\n</tr>\n<tr>\n<td>Ignoring entity consistency</td>\n<td>AI systems may misread brand or topic relationships.</td>\n<td>Keep names, service descriptions, and social profiles consistent.</td>\n</tr>\n<tr>\n<td>Publishing without an update plan</td>\n<td>AI search changes quickly.</td>\n<td>Review AI SEO pages quarterly.</td>\n</tr>\n<tr>\n<td>Optimizing only for Google</td>\n<td>Users also search in ChatGPT, Perplexity, Gemini, and Copilot.</td>\n<td>Track visibility across multiple answer engines.</td>\n</tr>\n</tbody>\n</table>\n<h2>W3era Expert Tips</h2>\n<p>Put the most important answer in the first 150 words.</p>\n<p>Add one original framework so the page has information gain competitors cannot copy.</p>\n<p>Build internal links from the AI SEO pillar, semantic SEO services, technical SEO services, and schema markup pages.</p>\n<p>Use examples for multiple business types: SaaS, ecommerce, local services, healthcare, finance, and agencies.</p>\n<p>Add a “last updated” date and update when Google AI Mode or AI Overview documentation changes.</p>\n<p>Use source-backed claims only; mark experience-based points as expert insights.</p>\n<p>Add a CTA after the checklist and again in the conclusion.</p>\n<h2>Conclusion</h2>\n<p>AI SEO in 2026 is not about chasing shortcuts. It is about making your content easier to access, understand, trust, summarise, and act on across Google Search, AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini, and other AI-powered discovery systems.</p>\n<p>The best AI SEO checklist starts with strong SEO fundamentals, then adds answer-first writing, semantic entity coverage, structured data, credible sources, E-E-A-T, internal links, and continuous measurement. That combination helps your pages serve people first while giving search and AI systems clearer signals about what your content means and why it deserves trust.</p>\n<p>W3era helps businesses build AI-ready SEO strategies that connect technical SEO, semantic SEO, GEO, AEO, and conversion-focused content. To improve your AI search visibility, talk to W3era’s <strong><a href=\"https://www.w3era.com/seo/services/seo-consulting/\">SEO experts</a></strong> or request a free AI SEO audit.</p>",
+  "summary": "An AI SEO checklist is a structured set of actions used to make a website easier for search engines, AI search systems, and LLM-powered answer engines to crawl, understand, summarise, cite, and trust. It combines technic",
+  "is_favourite": false,
+  "canonical_url": "https://www.w3era.com/blog/seo/ai-seo-checklist/",
+  "seo_meta": {
+    "slug": "blog/seo/ai-seo-checklist",
+    "title": "AI SEO Checklist for 2026: 18 Steps to Rank in AI Search",
+    "description": "Complete AI SEO checklist for 2026. Optimize for Google AI Overviews, ChatGPT, Gemini, entity SEO, schema, and LLM search visibility.",
+    "authors": "Vikash Bharia",
+    "hreflang": "x-default",
+    "openGraph": {
+      "type": "article",
+      "title": "AI SEO Checklist for 2026: 18 Steps to Rank in AI Search",
+      "description": "Complete AI SEO checklist for 2026. Optimize for Google AI Overviews, ChatGPT, Gemini, entity SEO, schema, and LLM search visibility.",
+      "authors": [
+        "Vikash Bharia"
+      ],
+      "publishedTime": "2026-05-28T13:02:01"
+    },
+    "robots": {
+      "index": false,
+      "follow": false
+    },
+    "blog": {
+      "id": 1369,
+      "page": "blog",
+      "image": "https://www.w3era.com/media/images/AI-SEO-Checklist-for-2026.webp",
+      "created_at": "2026-05-28T12:45:54.675158"
+    },
+    "scripts": [
+      {
+        "type": "application/ld+json",
+        "content": {
+          "@graph": [
+            {
+              "@type": "BlogPosting",
+              "image": "https://www.w3era.com/media/images/AI-SEO-Checklist-for-2026.webp",
+              "author": {
+                "name": "Vikash Bharia",
+                "@type": "Person",
+                "image": {
+                  "@id": "https://www.w3era.com/media/Author/vikash-bharia-department-head.webp",
+                  "@type": "ImageObject",
+                  "inLanguage": "en-US",
+                  "description": "As the W3era Head of Digital Marketing, Vikash Bharia oversees a multinational team of more than 150 marketing experts and has delivered more than 10,000 campaigns across industries with success. Vikash comes with a background in paid and organic channels, which enables him to develop and execute integrated campaigns that yield awareness, engagement, and return on investment. Vikash is defined by futuristically inclined leadership and is strongly results-driven."
+                }
+              },
+              "@context": "https://schema.org",
+              "headline": "AI SEO Checklist for 2026: 18 Steps to Rank in AI Search",
+              "publisher": {
+                "logo": {
+                  "url": "https://www.w3era.com/_next/image/?url=%2Fimages%2Flogo.png&w=256&q=75",
+                  "@type": "ImageObject"
+                },
+                "name": "W3era",
+                "@type": "Organization"
+              },
+              "dateModified": "2026-05-28",
+              "datePublished": "2026-05-28",
+              "mainEntityOfPage": {
+                "@id": "https://www.w3era.com/blog/seo/ai-seo-checklist/",
+                "@type": "WebPage"
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "name": "What is an AI SEO checklist?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>An AI SEO checklist is a step-by-step optimisation plan for improving how search engines and AI answer systems understand your website. It includes technical SEO,&nbsp;<strong><a href=\"https://www.w3era.com/seo/services/content-seo/\">answer-first writing</a></strong>, semantic entities, structured data, credible citations, E-E-A-T signals, internal linking, and visibility tracking across Google AI Overviews, AI Mode, ChatGPT, Perplexity, and Gemini.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Is AI SEO different from traditional SEO?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Yes, but AI SEO builds on traditional SEO rather than replacing it. Traditional SEO focuses on crawlability, content quality, links, and rankings. AI SEO adds answer extraction, entity clarity, citation-worthiness, conversational search intent, and LLM visibility. For Google Search, foundational SEO remains essential for generative AI features.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Does schema help with AI SEO?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Schema can help search engines understand page context, but it is not a magic AI SEO shortcut. Use Article, BlogPosting, BreadcrumbList, Organization, Person, and FAQPage only where content is visible and appropriate. Google says structured data is not required for generative AI search, but it remains useful for broader SEO clarity.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What is the role of GEO in an AI SEO checklist?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>GEO, or Generative Engine Optimisation, helps content become easier for AI systems to summarise, reference, and cite. In an AI SEO checklist, GEO focuses on direct answers, factual claims, original insights, clear authorship, updated sources, and entity consistency. It should support user value, not manipulate AI-generated responses.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What is the role of AEO in AI SEO?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>AEO, or Answer Engine Optimisation, helps content appear as direct answers in snippets, voice-style responses, and AI-generated summaries. In practice, AEO means using question-based headings, concise answers, FAQs, comparison tables, step-by-step instructions, and clear definitions that help users get the answer quickly.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Should I create an llms.txt file for AI SEO?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>For Google Search, Google says special AI text files or new machine-readable files are not required to appear in generative AI search. Other platforms may use different discovery methods, so an llms.txt file can be considered as an experimental documentation aid, but it should not replace technical SEO, crawlability, and strong content.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How often should an AI SEO checklist page be updated?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Review an AI SEO checklist at least quarterly because AI search features, crawler policies, structured data rules, and user behaviour change quickly. Update sooner when Google changes AI Overview or AI Mode guidance, when crawler documentation changes, when new AI platforms drive traffic, or when your service offering changes.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Can AI SEO guarantee visibility in ChatGPT, Perplexity, Gemini, or AI Overviews?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>No. AI SEO cannot guarantee AI citations, rankings, or inclusion. It improves eligibility, clarity, trust, crawlability, and usefulness. Search and AI systems decide what to show based on many factors outside a website owner&rsquo;s control, so the right goal is better readiness and measurable visibility improvement, not guaranteed placement.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What should businesses do first?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Start with an&nbsp;<strong><a href=\"https://www.w3era.com/seo/services/ai-seo-audit/\">AI SEO audit</a></strong>. Check whether your most important pages are crawlable, indexable, technically clean, structured clearly, source-backed, internally linked, and supported by E-E-A-T signals. Then prioritize pages that already rank, attract leads, or explain high-value services because those pages can produce the fastest business impact.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How do I optimise content for Google AI Overviews?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>To optimise for Google AI Overviews, create helpful, original, well-structured content that is crawlable, indexable, and source-backed. Add concise answers near the top, use descriptive headings, cite credible sources, build topical authority, and improve E-E-A-T. Avoid manipulative AI visibility tactics because Google&rsquo;s spam policies apply to generative AI responses.</p>",
+                    "@type": "Answer"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

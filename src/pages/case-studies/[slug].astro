@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SiteHeader from '../../components/layout/SiteHeader.astro';
+import SiteFooter from '../../components/layout/SiteFooter.astro';
+import HomeClosingCtaSection from '../../features/home/components/HomeClosingCtaSection.astro';
+import { getCaseStudyBySlug } from '../../features/content/data-access/content-readers';
+import { readRouteManifest } from '../../lib/static-data';
+
+export function getStaticPaths() {
+  const manifest = readRouteManifest();
+  return (manifest.caseStudySlugs || []).map((slug) => ({
+    params: { slug },
+  }));
+}
+
+const { slug } = Astro.params as { slug: string };
+const res = getCaseStudyBySlug(slug);
+const item = res?.data || {};
+const title = item.title || item.name || slug.replace(/-/g, ' ');
+---
+<BaseLayout
+  title={res?.meta?.title || `${title} | Case Study | W3era`}
+  description={res?.meta?.description || item.summary || title}
+  meta={res?.meta}
+  bodyClass="w3-v2-root"
+>
+  <SiteHeader />
+  <main id="main-content" class="bg-white">
+    <section class="w3-v2-hero-bg border-b border-slate-100 py-12 sm:py-16">
+      <div class="w3-v2-container max-w-4xl">
+        <nav aria-label="Breadcrumb" class="mb-4 flex items-center gap-2 text-xs sm:text-sm text-[#535353]">
+          <a href="/" class="text-[#1090D0] hover:underline font-medium">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/case-studies/" class="text-[#1090D0] hover:underline font-medium">Case Studies</a>
+          <span aria-hidden="true">/</span>
+          <span class="font-medium text-[#333333]">{title}</span>
+        </nav>
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-[#100E2E] leading-tight">{title}</h1>
+      </div>
+    </section>
+
+    <section class="py-12 sm:py-16">
+      <div class="w3-v2-container max-w-4xl">
+        {item.image && (
+          <div class="mb-8 rounded-2xl overflow-hidden border border-slate-200">
+            <img src={item.image} alt={item.image_alt || title} loading="eager" class="w-full h-auto object-cover" />
+          </div>
+        )}
+        {(item.content || item.description || item.body) && (
+          <div class="w3-svc-prose w3-svc-prose-wide" set:html={item.content || item.body || item.description} />
+        )}
+      </div>
+    </section>
+    <HomeClosingCtaSection />
+  </main>
+  <SiteFooter />
+</BaseLayout>

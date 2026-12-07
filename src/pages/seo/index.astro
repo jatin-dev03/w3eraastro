@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SiteHeader from '../../components/layout/SiteHeader.astro';
+import SiteFooter from '../../components/layout/SiteFooter.astro';
+import StandardServicePage from '../../features/services/components/families/StandardServicePage.astro';
+import DisciplineServicePage from '../../features/services/components/families/DisciplineServicePage.astro';
+import { getServiceBySlug } from '../../features/services/data-access/service-readers';
+
+const service = getServiceBySlug('seo');
+---
+<BaseLayout
+  title={service?.meta?.title || 'SEO Hub: Services, Tools & Resources | W3era'}
+  description={service?.meta?.description}
+  meta={service?.meta}
+  bodyClass="w3-v2-root"
+>
+  <SiteHeader />
+  <main id="main-content">
+    {service && (
+      service.profile?.family === 'discipline' ? (
+        <DisciplineServicePage service={service} />
+      ) : (
+        <StandardServicePage service={service} />
+      )
+    )}
+  </main>
+  <SiteFooter />
+</BaseLayout>

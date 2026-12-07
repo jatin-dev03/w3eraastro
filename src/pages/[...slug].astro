@@ -1,0 +1,251 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/layout/SiteHeader.astro';
+import SiteFooter from '../components/layout/SiteFooter.astro';
+import StandardServicePage from '../features/services/components/families/StandardServicePage.astro';
+import PackageServicePage from '../features/services/components/families/PackageServicePage.astro';
+import DisciplineServicePage from '../features/services/components/families/DisciplineServicePage.astro';
+import LocationServicePage from '../features/services/components/families/LocationServicePage.astro';
+import { getServiceBySlug } from '../features/services/data-access/service-readers';
+import {
+  getCaseStudyBySlug,
+  getCaseStudyListing,
+  getNewsBySlug,
+  getNewsListing,
+  getPortfolioItems,
+  getSeoToolById,
+  getSeoTools,
+} from '../features/content/data-access/content-readers';
+import { readEndpoint, readMeta, readRouteManifest, stripHtml } from '../lib/static-data';
+
+export function getStaticPaths() {
+  const DEDICATED_ROUTES = new Set([
+    '/',
+    '/blog/',
+    '/authors/',
+    '/seo/',
+    '/seo/services/',
+    '/local-seo/services/',
+    '/web-development-services/',
+    '/write-for-us/',
+    '/seo-by-industry/',
+  ]);
+  const manifest = readRouteManifest();
+  const routes: string[] = manifest?.allRoutes ?? [];
+  return routes
+    .filter((route) => {
+      const normalized = route === '/' ? '/' : `/${route.replace(/^\/+|\/+$/g, '')}/`;
+      if (DEDICATED_ROUTES.has(normalized)) return false;
+      if (normalized.startsWith('/blog/') || normalized.startsWith('/authors/') || normalized.startsWith('/seo-by-industry/')) {
+        return false;
+      }
+      if (normalized.startsWith('/news/') || normalized.startsWith('/case-studies/')) return false;
+      return true;
+    })
+    .map((route) => ({
+      params: { slug: route.replace(/^\/+|\/+$/g, '') },
+    }));
+}
+
+const { slug } = Astro.params as { slug: string };
+const segments = slug.replace(/^\/+|\/+$/g, '').split('/').filter(Boolean);
+const cleanSlug = segments.join('/');
+const route = `/${cleanSlug}/`;
+const meta = readMeta(cleanSlug);
+const humanTitle = segments.at(-1)?.replace(/-/g, ' ').replace(/\b\w/g, (l) => l.toUpperCase()) ?? 'W3era';
+
+// 1. Check Service / Package family first
+const service = getServiceBySlug(cleanSlug);
+
+// 2. Otherwise resolve Content / News / Case Study / Portfolio / Tool / Company / Static page
+let title = service?.meta?.title || meta?.title || humanTitle;
+let description = service?.meta?.description || meta?.description || `Learn more about ${humanTitle} from W3era.`;
+let h1 = service?.data?.title || humanTitle;
+let body = '';
+let image = '';
+let imageAlt = '';
+let items: any[] = [];
+let unavailable = false;
+
+if (!service) {
+  if (segments[0] === 'news' && segments.length === 1) {
+    const { newsData, newsPage1 } = getNewsListing();
+    h1 = 'Digital Marketing & SEO News';
+    title = meta?.title || newsData?.news_meta_title || h1;
+    description = meta?.description || newsData?.news_meta_description || description;
+    items = newsPage1?.results?.news ?? newsData?.recent_news ?? [];
+  } else if (segments[0] === 'news' && segments.length === 3) {
+    const news = getNewsBySlug(segments[1], segments[2]);
+    if (news?.data) {
+      h1 = news.data.title || h1;
+      title = meta?.title || news.data.title || title;
+      description = meta?.description || stripHtml(news.data.description || news.data.body).slice(0, 160) || description;
+      body = news.data.body || news.data.description || '';
+      image = news.data.image || '';
+      imageAlt = news.data.image_alt || h1;
+    }
+  } else if (segments[0] === 'case-studies' && segments.length === 1) {
+    const { data } = getCaseStudyListing();
+    h1 = 'Client Case Studies';
+    items = data?.case_study?.[0]?.card ?? data?.results ?? [];
+  } else if (segments[0] === 'case-studies' && segments.length === 2) {
+    const cs = getCaseStudyBySlug(segments[1]);
+    if (cs?.data) {
+      h1 = cs.data.title || h1;
+      body = cs.data.description || cs.data.content || '';
+      image = cs.data.image || '';
+    }
+  } else if (segments[0] === 'portfolio') {
+    const { data } = getPortfolioItems();
+    h1 = segments.length === 1 ? 'Our Portfolio' : h1;
+    items = data?.portfolio?.[0]?.card ?? data?.results ?? [];
+  } else if (segments[0] === 'seo-tools' && segments.length === 1) {
+    const { data } = getSeoTools();
+    h1 = 'Free SEO Tools';
+    items = Array.isArray(data) ? data : data?.tools ?? data?.results ?? [];
+  } else if (segments[0] === 'seo-tools' && segments.length === 2) {
+    const { tool } = getSeoToolById(segments[1]);
+    h1 = tool?.title || tool?.name || h1;
+    body = tool?.description || '';
+    unavailable = true;
+  } else if (segments[0] === 'website-seo-analyzer' || segments[0] === 'newsletter') {
+    unavailable = true;
+    h1 = segments[0] === 'website-seo-analyzer' ? 'Website SEO Analyzer' : 'Newsletter Unsubscribe';
+    body = segments[0] === 'website-seo-analyzer'
+      ? '<p>Website SEO analysis requires an external backend service. Please contact our team for a manual technical audit.</p>'
+      : '<p>Token-based newsletter unsubscribe requires backend verification. Please contact sales@w3era.com to update your preferences.</p>';
+  } else {
+    const pageEp =
+      readEndpoint<any>(cleanSlug) ??
+      readEndpoint<any>(`other/${cleanSlug}`) ??
+      readEndpoint<any>(`location/${cleanSlug}`);
+    const payload = pageEp?.data ?? pageEp;
+    if (payload) {
+      h1 = payload.title || payload.banner_title || h1;
+      body = payload.description || payload.body || payload.content || '';
+      image = payload.image || '';
+    }
+  }
+}
+
+const isStaticFormRoute = [
+  '/contact-us/',
+  '/get-a-free-quote/',
+  '/get-a-free-strategy-review/',
+  '/get-a-free-seo-audit/',
+  '/request-a-free-seo-analysis/',
+].includes(route);
+---
+<BaseLayout
+  title={title}
+  description={stripHtml(description).slice(0, 160)}
+  canonical={`https://www.w3era.com${route}`}
+  meta={service?.meta ?? meta}
+  noindex={unavailable || route === '/v2/' || route === '/thank-you/'}
+  bodyClass="w3-v2-root"
+>
+  <SiteHeader />
+  <main id="main-content">
+    {service ? (
+      service.profile?.family === 'package' ? (
+        <PackageServicePage service={service} />
+      ) : service.profile?.family === 'discipline' ? (
+        <DisciplineServicePage service={service} />
+      ) : service.profile?.family === 'location' ? (
+        <LocationServicePage service={service} />
+      ) : (
+        <StandardServicePage service={service} />
+      )
+    ) : (
+      <>
+        <section class="w3-v2-hero-bg border-b border-slate-100 py-12 sm:py-16">
+          <div class="w3-v2-container">
+            <nav aria-label="Breadcrumb" class="mb-4 flex flex-wrap items-center gap-2 text-xs sm:text-sm text-[#535353]">
+              <a href="/" class="text-[#1090D0] hover:underline font-medium">Home</a>
+              {segments.map((seg, idx) => (
+                <>
+                  <span aria-hidden="true">/</span>
+                  {idx < segments.length - 1 ? (
+                    <a href={`/${segments.slice(0, idx + 1).join('/')}/`} class="capitalize text-[#1090D0] hover:underline">
+                      {seg.replace(/-/g, ' ')}
+                    </a>
+                  ) : (
+                    <span class="capitalize font-medium text-[#333333]">{seg.replace(/-/g, ' ')}</span>
+                  )}
+                </>
+              ))}
+            </nav>
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-[#100E2E] tracking-tight">{h1}</h1>
+            {description && <p class="mt-3 text-base text-[#535353] max-w-3xl">{stripHtml(description).slice(0, 240)}</p>}
+          </div>
+        </section>
+
+        <section class="bg-white py-12 sm:py-16">
+          <div class="w3-v2-container">
+            {isStaticFormRoute && (
+              <div class="mb-8 rounded-2xl border-l-4 border-[#EF1649] bg-[#FEF1F4] p-6">
+                <h2 class="text-lg font-bold text-[#100E2E]">Direct Contact &amp; Consultation</h2>
+                <p class="mt-2 text-sm text-[#535353]">
+                  Online form submission is unavailable in this static export. Reach W3Era’s team directly:
+                </p>
+                <div class="mt-4 flex flex-wrap gap-3 text-sm font-semibold">
+                  <a href="tel:+917073197281" class="rounded-lg bg-[#DA103F] px-4 py-2 text-white">Call +91-7073197281</a>
+                  <a href="mailto:sales@w3era.com" class="rounded-lg border border-slate-300 bg-white px-4 py-2 text-[#100E2E]">Email sales@w3era.com</a>
+                </div>
+              </div>
+            )}
+
+            {unavailable && !isStaticFormRoute && (
+              <div class="mb-8 rounded-2xl border-l-4 border-[#1090D0] bg-[#F1F8FC] p-6">
+                <h2 class="text-lg font-bold text-[#100E2E]">Static Presentation Notice</h2>
+                <p class="mt-1 text-sm text-[#535353]">
+                  This interactive tool or token action requires a backend service and is preserved in static mode without fabricated results.
+                </p>
+              </div>
+            )}
+
+            {image && (
+              <div class="mb-8 max-w-3xl overflow-hidden rounded-2xl border border-slate-200">
+                <img src={image} alt={imageAlt || h1} loading="lazy" class="w-full h-auto" />
+              </div>
+            )}
+
+            {body && <article class="w3-svc-prose w3-svc-prose-wide" set:html={body} />}
+
+            {items.length > 0 && (
+              <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+                {items.map((item: any) => {
+                  const itemSlug = String(item.slug_link || item.slug || '').replace(/^\/+|\/+$/g, '');
+                  const itemHref =
+                    segments[0] === 'news' && itemSlug
+                      ? `/news/${item.category?.category_slug || 'seo'}/${itemSlug}/`
+                      : segments[0] === 'case-studies' && itemSlug
+                      ? `/case-studies/${itemSlug}/`
+                      : segments[0] === 'seo-tools' && itemSlug
+                      ? `/seo-tools/${itemSlug}/`
+                      : '#';
+                  return (
+                    <article class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm flex flex-col justify-between">
+                      <div>
+                        <h2 class="text-lg font-bold text-[#100E2E]">
+                          <a href={itemHref} class="hover:text-[#1090D0]">{item.title || item.name}</a>
+                        </h2>
+                        {item.summary && <p class="mt-2 text-sm text-[#535353] line-clamp-3">{item.summary}</p>}
+                      </div>
+                      {itemHref !== '#' && (
+                        <a href={itemHref} class="mt-4 text-sm font-semibold text-[#1090D0] hover:underline">
+                          View Details →
+                        </a>
+                      )}
+                    </article>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+        </section>
+      </>
+    )}
+  </main>
+  <SiteFooter />
+</BaseLayout>

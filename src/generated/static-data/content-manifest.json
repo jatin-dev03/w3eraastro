@@ -1,0 +1,12 @@
+{
+  "endpointCount": 399,
+  "metaCount": 485,
+  "coreFailures": [
+    "latest-news/ (status=404)",
+    "testimonials/ (status=404)",
+    "awards/ (status=404)",
+    "web-development/ (status=404)",
+    "employee/ (status=404)",
+    "service-package/local-seo/services/ (status=404)"
+  ]
+}

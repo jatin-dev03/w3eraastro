@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/layout/SiteHeader.astro';
+import SiteFooter from '../components/layout/SiteFooter.astro';
+import ServiceHero from '../features/services/components/sections/ServiceHero.astro';
+import HomeClosingCtaSection from '../features/home/components/HomeClosingCtaSection.astro';
+import { getServiceBySlug } from '../features/services/data-access/service-readers';
+
+const service = getServiceBySlug('write-for-us');
+const pageData = service?.data;
+---
+<BaseLayout
+  title={service?.meta?.title || 'Write for Us - Become a Top SEO Marketing Author | W3era'}
+  description={service?.meta?.description}
+  meta={service?.meta}
+  bodyClass="w3-v2-root"
+>
+  <SiteHeader />
+  <main id="main-content" class="w3-svc-root">
+    <ServiceHero
+      title={pageData?.title || 'Write for Us – Contribute to W3Era'}
+      description={pageData?.description}
+      badgeText="Editorial Contributors & Guest Authors"
+      primaryLabel="Email Editorial Team"
+      primaryHref="mailto:contributor@w3era.com"
+      secondaryLabel="Explore Blog"
+      secondaryHref="/blog/"
+      trustPoints={['100K+ Monthly Readers', 'Original SEO & Marketing Insights', 'Fast Editorial Review']}
+      breadcrumbs={[{ label: 'Write for Us' }]}
+    />
+    {pageData?.contentsection1?.description && (
+      <section class="bg-white py-14 sm:py-16 border-b border-slate-100">
+        <div class="w3-svc-container">
+          <div class="w3-svc-prose w3-svc-prose-wide" set:html={pageData.contentsection1.description} />
+        </div>
+      </section>
+    )}
+    <HomeClosingCtaSection />
+  </main>
+  <SiteFooter />
+</BaseLayout>

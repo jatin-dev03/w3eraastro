@@ -1,0 +1,142 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SiteHeader from '../../../components/layout/SiteHeader.astro';
+import SiteFooter from '../../../components/layout/SiteFooter.astro';
+import { getBlogListing } from '../../../features/blog/data-access/blog-readers';
+import { readRouteManifest } from '../../../lib/static-data';
+
+export function getStaticPaths() {
+  const manifest = readRouteManifest();
+  return (manifest.blogPageNumbers || ['1']).map((pageNumber) => ({
+    params: { pageNumber },
+  }));
+}
+
+const { pageNumber } = Astro.params as { pageNumber: string };
+const currentPage = Math.max(1, Number.parseInt(pageNumber, 10) || 1);
+const listing = getBlogListing(currentPage);
+const baseTitle = listing.meta?.title || 'W3era Blog';
+const baseDesc = listing.meta?.description || 'Expert Search Marketing Insights';
+const pageTitle = `W3era Blog – Page ${currentPage} | ${baseTitle}`;
+const pageDesc = `${baseDesc} - Page ${currentPage}`;
+
+const startPage = Math.max(1, currentPage - 2);
+const endPage = Math.min(listing.totalPages, currentPage + 2);
+const visiblePages = Array.from({ length: endPage - startPage + 1 }, (_, i) => startPage + i);
+---
+<BaseLayout
+  title={pageTitle}
+  description={pageDesc}
+  canonical={`https://www.w3era.com/blog/page/${currentPage}/`}
+  meta={listing.meta}
+  bodyClass="w3-v2-root"
+>
+  <SiteHeader />
+  <main id="main-content" class="bg-white">
+    <section class="w3-v2-hero-bg border-b border-slate-100 py-10 sm:py-14">
+      <div class="w3-v2-container">
+        <nav aria-label="Breadcrumb" class="mb-4 flex items-center gap-2 text-xs sm:text-sm text-[#535353]">
+          <a href="/" class="text-[#1090D0] hover:underline font-medium">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="/blog/" class="text-[#1090D0] hover:underline font-medium">Blog</a>
+          <span aria-hidden="true">/</span>
+          <span class="font-medium text-[#333333]">Page {currentPage}</span>
+        </nav>
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-[#100E2E] tracking-tight">
+          Drive Growth with Expert Search Marketing Insights — Page {currentPage}
+        </h1>
+        <p class="mt-2 text-sm sm:text-base text-[#535353]">
+          Showing page {currentPage} of {listing.totalPages} ({listing.count} verified articles)
+        </p>
+      </div>
+    </section>
+
+    <section class="py-12 sm:py-16">
+      <div class="w3-v2-container">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {listing.blogs.map((post) => (
+            <article class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col justify-between">
+              <div>
+                {post.image && (
+                  <a href={`/blog/${post.category.category_slug}/${post.slug_link}/`} class="block aspect-[16/9] bg-slate-100 overflow-hidden">
+                    <img
+                      src={post.image}
+                      alt={post.image_alt || post.title}
+                      loading="lazy"
+                      class="h-full w-full object-cover hover:scale-105 transition-transform duration-300"
+                    />
+                  </a>
+                )}
+                <div class="p-6">
+                  <div class="flex items-center justify-between text-xs font-semibold">
+                    <a href={`/blog/${post.category.category_slug}/`} class="text-[#EF1649] hover:underline uppercase tracking-wide">
+                      {post.category.name}
+                    </a>
+                    <span class="text-[#7E8287]">{post.blog_date}</span>
+                  </div>
+                  <h2 class="mt-2.5 text-lg font-bold text-[#100E2E] leading-snug">
+                    <a href={`/blog/${post.category.category_slug}/${post.slug_link}/`} class="hover:text-[#1090D0]">
+                      {post.title}
+                    </a>
+                  </h2>
+                  {post.summary && (
+                    <p class="mt-2.5 text-sm text-[#535353] line-clamp-3">{post.summary}</p>
+                  )}
+                </div>
+              </div>
+              <div class="px-6 pb-5 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-[#7E8287]">
+                <span>{post.blog_author?.name || 'W3Era Editorial'}</span>
+                <a href={`/blog/${post.category.category_slug}/${post.slug_link}/`} class="font-semibold text-[#1090D0] hover:underline">
+                  Read Article →
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <nav aria-label="Blog pagination" class="mt-12 flex flex-wrap items-center justify-center gap-2">
+          {currentPage > 1 && (
+            <a
+              href={currentPage === 2 ? '/blog/' : `/blog/page/${currentPage - 1}/`}
+              class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-semibold text-[#1090D0] hover:border-[#1090D0]"
+            >
+              ← Prev
+            </a>
+          )}
+          {startPage > 1 && (
+            <a href="/blog/page/1/" class="rounded-lg border border-slate-200 px-3.5 py-2 text-sm font-semibold text-[#100E2E]">1</a>
+          )}
+          {visiblePages.map((p) => (
+            p === currentPage ? (
+              <span class="rounded-lg bg-[#1090D0] px-3.5 py-2 text-sm font-semibold text-white">{p}</span>
+            ) : (
+              <a
+                href={`/blog/page/${p}/`}
+                class="rounded-lg border border-slate-200 px-3.5 py-2 text-sm font-semibold text-[#100E2E] hover:border-[#1090D0] hover:text-[#1090D0]"
+              >
+                {p}
+              </a>
+            )
+          ))}
+          {endPage < listing.totalPages && (
+            <a
+              href={`/blog/page/${listing.totalPages}/`}
+              class="rounded-lg border border-slate-200 px-3.5 py-2 text-sm font-semibold text-[#100E2E]"
+            >
+              {listing.totalPages}
+            </a>
+          )}
+          {currentPage < listing.totalPages && (
+            <a
+              href={`/blog/page/${currentPage + 1}/`}
+              class="rounded-lg border border-slate-200 px-4 py-2 text-sm font-semibold text-[#1090D0] hover:border-[#1090D0]"
+            >
+              Next →
+            </a>
+          )}
+        </nav>
+      </div>
+    </section>
+  </main>
+  <SiteFooter />
+</BaseLayout>

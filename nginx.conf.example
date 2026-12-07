@@ -1,0 +1,16 @@
+server {
+    listen 80;
+    server_name www.w3era.com w3era.com;
+    root /var/www/w3era/dist;
+    index index.html;
+
+    location / {
+        try_files $uri $uri/ $uri/index.html =404;
+    }
+
+    location = /404 {
+        return 404;
+    }
+
+    error_page 404 /404/index.html;
+}

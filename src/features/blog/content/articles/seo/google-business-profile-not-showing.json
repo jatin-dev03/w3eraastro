@@ -1,0 +1,315 @@
+{
+  "id": 1590,
+  "page": "blog",
+  "slug_link": "google-business-profile-not-showing",
+  "tag": {},
+  "image": "https://www.w3era.com/media/images/Google-Algorithm-Update-Hit-My-Business-What-Do-I-Do_kIqgsez.webp",
+  "image_alt": "My Google Business Profile Is Not Showing Up — Here's Why",
+  "excel_upload": null,
+  "title": "My Google Business Profile Is Not Showing Up — Here's Why",
+  "blog_date": "2026-09-14",
+  "faq_title": "Frequently Asked Questions",
+  "category": "SEO",
+  "category_slug": "seo",
+  "reading_time": 5,
+  "tag_blogs": [
+    {
+      "id": 833,
+      "title": "Google Clarifies AEO & GEO for AI Search: You Need to Know Everything",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-clarifies-aeo-and-geo-ai-search-era",
+      "blog_date": "2026-12-04",
+      "image": "https://www.w3era.com/media/images/W3Era-AEO-GEO-AI-Search-Feature-Image.webp",
+      "image_alt": "Google Clarifies AEO & GEO for AI Search",
+      "summary": ""
+    },
+    {
+      "id": 378,
+      "title": "The Future of Search: How AI is Personalizing Search Intent",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "future-of-search-how-ai-personalizing-search-intent",
+      "blog_date": "2026-12-03",
+      "image": "https://www.w3era.com/media/images/ai_personalized_search_original_feature_1024x462.webp",
+      "image_alt": "The Future of Search: How AI is Personalizing Search Intent",
+      "summary": "The future of search is AI-driven, focusing on personalized, intuitive results that anticipate user needs while addressing ethical concerns like privacy and bias. Businesses must adapt by prioritizing user-centric content, transparency, and ethical AI practices to stay competitive in this evolving landscape."
+    },
+    {
+      "id": 1636,
+      "title": "How to Choose Your Next Service Area Using Search Demand and Booked Jobs",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "how-to-choose-your-next-service-area",
+      "blog_date": "2026-11-25",
+      "image": "https://www.w3era.com/media/images/how-to-choose-your-next-service-area.webp",
+      "image_alt": "How to Choose a Service Area for Your Business",
+      "summary": ""
+    },
+    {
+      "id": 1277,
+      "title": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "forum-posting-sites-list",
+      "blog_date": "2026-11-28",
+      "image": "https://www.w3era.com/media/images/Forum_Posting_Sites_List_for_SEO_2027_High-Authority_Forum_Submission_Sites_1.webp",
+      "image_alt": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "summary": ""
+    }
+  ],
+  "blog_author": {
+    "name": "Ashwini Rao",
+    "slug": "ashwini-rao",
+    "designation": "SEO Expert",
+    "profile_image": "https://www.w3era.com/media/Author/ashwini-rao-seo-head.webp",
+    "description": "<div>Ashwini Rao possesses extensive experience as an SEO Expert at W3era. She can provide sustainable organic growth through the accurate execution of technical SEO skills in association with content optimization techniques. Ashwini is highly educated and always stays abreast with the dominant algorithmic updates of search engines and trend forecasts, thereby being able to provide clients with intelligent, objective-oriented solutions based on the ever-changing world of digital marketing.</div>"
+  },
+  "recent_news": [
+    {
+      "id": 1604,
+      "title": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "category": {
+        "id": 21,
+        "name": "Digital Marketing",
+        "category_slug": "digital-marketing",
+        "description": null,
+        "news_description": null
+      },
+      "slug_link": "dpdp-act-2026",
+      "blog_date": "2026-09-26",
+      "image": "https://www.w3era.com/media/images/How-Indias-New-Data-Privacy-Rules-Are-Changing-Digital-Marketing.jpg?format=webp&quality=40",
+      "image_alt": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "summary": ""
+    },
+    {
+      "id": 1511,
+      "title": "Google Adds New FAQ Section to AI Max Help Document, And Quietly Removes API Warning",
+      "category": {
+        "id": 23,
+        "name": "Google Updates",
+        "category_slug": "google-updates",
+        "description": "<h1>Stay Ahead with the Latest Google Algorithm Updates</h1>\r\n\r\n<p>Google constantly refines its search algorithm to deliver more relevant and trustworthy results&mdash;impacting everything from rankings to visibility. In this blog category, we break down every major Google update, from core algorithm changes to spam filters and helpful content rollouts. Whether you&rsquo;re an SEO expert or a business owner, understanding these updates helps you adapt faster, avoid penalties, and maintain your competitive edge. Learn how each change affects site performance, what actions to take, and how to future-proof your SEO strategy in a rapidly evolving search landscape.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-ai-max-faq-update",
+      "blog_date": "2026-07-09",
+      "image": "https://www.w3era.com/media/images/google-ai-max-faq-update.webp",
+      "image_alt": "Google AI Max FAQ Update",
+      "summary": ""
+    },
+    {
+      "id": 1506,
+      "title": "Google Search Console Now Lets Creators Track Instagram, TikTok, X, and YouTube Performance",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-search-console-social-performance",
+      "blog_date": "2026-07-08",
+      "image": "https://www.w3era.com/media/images/google-search-console-social-performance.webp",
+      "image_alt": "Google Search Console Social Performance",
+      "summary": ""
+    },
+    {
+      "id": 1501,
+      "title": "Google Confirms It Does Not Use llms-author.txt or Content-Signal Headers",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-lcp-fixes",
+      "blog_date": "2026-07-07",
+      "image": "https://www.w3era.com/media/images/google-lcp-fixes.webp",
+      "image_alt": "Google LCP Fixes",
+      "summary": ""
+    },
+    {
+      "id": 1490,
+      "title": "Google Business Profile Review Penalties Are Now Additive  Repeat Violations, Double the Restriction",
+      "category": {
+        "id": 26,
+        "name": "Local Seo",
+        "category_slug": "local-seo",
+        "description": "<h1>Local SEO Blog: Dominate Your Local Market</h1>\r\n\r\n<p>Targeting customers in a specific region? Our Local SEO blog shares everything from Google Business Profile optimization to citation building and local link strategies. Learn how to rank for &ldquo;near me&rdquo; searches, improve map pack visibility, and turn local traffic into loyal customers.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-business-profile-review-penalties",
+      "blog_date": "2026-07-04",
+      "image": "https://www.w3era.com/media/images/google-business-profile-review-penalties.webp",
+      "image_alt": "google-business-profile-review-penalties",
+      "summary": ""
+    }
+  ],
+  "blog_faq": [
+    {
+      "faq_title": "How long does it take for my GBP to show up after verification?",
+      "faq_description": "<p>After completing verification, most profiles become visible in Google Search and Google Maps within one to three days. Video verification typically takes three to five business days to be reviewed. Postcard verification depends on mail delivery time to your address &mdash; typically five to fourteen business days in the US &mdash; plus one to three days for the listing to go live after entering the code.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "My GBP shows up when I search my business name but not when I search my service. Why?",
+      "faq_description": "<p>These are two different ranking systems. Your GBP appearing for your business name is a branded search &mdash; it shows because Google knows your business exists and associates the name with your profile. Your GBP not appearing for your service category is a Local Pack ranking issue &mdash; Google is choosing competitors&#39; profiles over yours because their profiles have stronger category signals, more reviews, or greater completeness. Fix the Local Pack factors described in Problem B above.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Why did my GBP disappear after it was working for months?",
+      "faq_description": "<p>The most common causes of a previously working GBP disappearing are: the profile was flagged and suspended due to a reported guideline violation, a competitor or user submitted an &quot;edit&quot; to your listing that changed key information, Google detected an address inconsistency between your profile and your website, or your profile became inactive enough to drop out of Local Pack results for category searches. Sign into business.google.com and check for any suspension notices or pending edits to your listing.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Can I have a GBP if I work from home?",
+      "faq_description": "<p>Yes. Home-based service businesses can have a GBP. You should hide your home address from the public listing (in GBP settings) and configure a service area listing instead. Do not enter your home address as a public storefront &mdash; this violates Google&#39;s guidelines and can result in suspension.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How many reviews do I need to show up in the Local Pack?",
+      "faq_description": "<p>Review count is one of several factors. In low-competition markets, profiles with 20 to 30 reviews can appear in the Local Pack for service category searches. In competitive markets &mdash; major metro areas with many established providers &mdash; 50 to 100+ reviews may be necessary to rank consistently in the top three. Review velocity (new reviews arriving consistently) matters alongside total count.</p>\r\n\r\n<p><strong>PEOPLE ALSO READ</strong></p>\r\n\r\n<ul>\r\n\t<li><a href=\"https://www.w3era.com/blog/seo/google-business-profile-optimisation-checklist/\">Google Business Profile Optimisation Checklist 2026</a></li>\r\n\t<li><a href=\"https://www.w3era.com/blog/seo/business-not-showing-in-google-ai-overview/\">My Business Isn&#39;t Showing Up in Google AI Answers</a></li>\r\n\t<li><a href=\"https://www.w3era.com/blog/local-seo/seo-for-plumbers/\">Local SEO for Plumbers: How to Show Up When Customers Need You</a></li>\r\n\t<li><a href=\"https://www.w3era.com/blog/local-seo/seo-for-dentists/\">SEO for Dentists: How to Get More Patients From Google</a></li>\r\n\t<li><a href=\"https://www.w3era.com/seo/services/gmb-management/\">Google Business Profile Management Services &mdash; W3Era</a></li>\r\n</ul>",
+      "faq_publish": true
+    }
+  ],
+  "body": "<blockquote>\n<p>A Google Business Profile that is not showing up is almost always one of seven specific problems: the profile has not been verified, it has been suspended by Google, the business address does not meet Google's guidelines, the profile is incomplete, the category is wrong, the service area is not configured for non-storefront businesses, or the profile exists but is not competitive enough to appear in the Local Pack. Each has a specific fix. The most common cause for businesses that set up their GBP and never see it appear is incomplete verification.</p>\n</blockquote>\n<p>You set up your Google Business Profile weeks ago. Or it has been there for months. But when you search for your business or your service category in your city, you do not appear — not in the map results, not in the three-pack, sometimes not even when you search your own business name.</p>\n<p>This guide separates the two distinct problems that people describe as \"my GBP isn't showing up\" — because they have completely different causes and fixes.</p>\n<p><strong>Problem A:</strong> Your GBP does not appear at all, even when someone searches your exact business name.</p>\n<p><strong>Problem B:</strong> Your GBP exists and is visible when someone searches your business name, but it does not appear in the Local Pack results for your service category — \"plumber near me,\" \"dentist Tampa,\" \"HVAC company Dallas.\"</p>\n<p>Both problems are fixable. They require different fixes.</p>\n<p><strong>Problem A — Your GBP Does Not Appear At All</strong></p>\n<p>If searching your exact business name on Google Maps or in Google Search produces no result for your business, one of the following four issues is the cause.</p>\n<p><strong>Cause</strong><strong> 1 — The Profile Has Not Been Verified</strong></p>\n<p>This is the single most common reason a GBP is invisible. Google requires every business to verify ownership of a listing before it appears in search results. A profile that has been created but not verified will not show up for any search — including searches for the exact business name.</p>\n<p><strong>How to check:</strong> Go to business.google.com and sign in with the Google account you used to create the profile. If your listing status shows \"Verification needed\" or \"Pending verification,\" this is your issue.</p>\n<p><strong>How to fix it:</strong> Google offers several verification methods depending on your business type and location:</p>\n<ul>\n<li><strong>Postcard by mail:</strong> A card with a verification code arrives at your business address within five to fourteen business days. Enter the code in your GBP dashboard.</li>\n<li><strong>Phone or text verification:</strong> Available for some business types. Google calls or texts the number on your listing with a code.</li>\n<li><strong>Video verification:</strong> Increasingly the default for new profiles. You record a short video showing the exterior of the business, your signage, and your service equipment. Typically reviewed within three to five business days.</li>\n<li><strong>Email verification:</strong> Available for some business categories.</li>\n</ul>\n<p>Once verification is complete, your profile typically becomes visible in Google search results within one to three days.</p>\n<p><strong>If your postcard never arrived:</strong> Log into business.google.com and request a new postcard. If the address is correct on the profile and a second postcard does not arrive within fourteen business days, contact Google Business Profile support through the help centre.</p>\n<p><strong>Cause</strong><strong> 2 — The Profile Has Been Suspended</strong></p>\n<p>A suspended GBP is completely invisible in search results. Google suspends profiles for specific guideline violations — and suspension is different from not being verified.</p>\n<p><strong>Common reasons for suspension:</strong></p>\n<ul>\n<li>The business address does not comply with Google's guidelines (see Cause 3 below)</li>\n<li>The business name contains keywords that are not part of the legal business name (adding \"best\" or \"24hr\" to your business name)</li>\n<li>The profile was flagged for a previous guideline violation under the same account</li>\n<li>The business category does not match the actual business type</li>\n<li>The address is a virtual office, P.O. box, or shared coworking space without a staffed, physical presence</li>\n</ul>\n<p><strong>How to check:</strong> Sign into business.google.com. A suspended profile typically shows a banner reading \"This business has been suspended\" or \"Your profile has been disabled.\"</p>\n<p><strong>How to fix it:</strong> Identify and correct the specific guideline violation, then submit a reinstatement request through Google's Business Redressal Complaint Form. Include documentation confirming the business's physical existence — photos of the exterior with visible signage, a business license, or a utility bill showing the business address.</p>\n<p>Reinstatement typically takes one to four weeks after submitting a correct request with adequate documentation.</p>\n<p><strong>Cause 3 — </strong><strong>The</strong><strong> Business Address Does Not Meet Google's Guidelines</strong></p>\n<p>Google's Maps platform has specific requirements for business addresses. Profiles using addresses that do not comply will either not appear or be suspended.</p>\n<p><strong>Address types that cause problems:</strong></p>\n<ul>\n<li><strong>P.O. boxes:</strong> Google does not accept P.O. box addresses for business listings. The address must be a physical location where the business operates.</li>\n<li><strong>Virtual offices:</strong> An address at a shared office building where the business does not have a staffed presence does not meet Google's guidelines. The business must be reachable at the address during stated business hours.</li>\n<li><strong>Home-based businesses:</strong> Home-based businesses can have a GBP but should hide the address from the public listing and configure a service area instead (see the service area section below).</li>\n<li><strong>Coworking</strong><strong> spaces:</strong> If other businesses share the address, Google may require additional verification or may question whether the business has a genuine physical presence there.</li>\n</ul>\n<p><strong>How to fix it:</strong> If your current address does not comply, update the address to a legitimate physical address in your GBP dashboard. For home-based businesses and mobile service businesses without a customer-facing address, hide the address and configure a service area — do not enter a home address as a public business location.</p>\n<p><strong>Cause 4 — </strong><strong>The</strong><strong> Profile Is a Duplicate</strong></p>\n<p>If someone previously created a GBP for your business — a former employee, a previous owner, or even Google itself from publicly available data — there may be an unclaimed duplicate that is confusing Google's display.</p>\n<p><strong>How to check:</strong> Search your exact business name and city on Google Maps. If a listing appears but you have no management access to it, this is an unclaimed or duplicate listing.</p>\n<p><strong>How to fix it:</strong> Click the listing on Google Maps and select \"Claim this business.\" Google will send you through a verification process to confirm ownership. Once verified, you have management access to update, merge, or correct the listing.</p>\n<p><strong>Problem B — Your GBP Exists but Is Not in the Local Pack</strong></p>\n<p>If your GBP appears when someone searches your exact business name but does not appear in the three-pack results for your service category, the issue is not visibility — it is competitive ranking. Google has indexed your profile but is choosing to show competitors' profiles instead of yours for category-based searches.</p>\n<p>This is where most businesses actually are. The profile exists. The problem is that it is not competitive enough to earn a Local Pack position.</p>\n<p>The Local Pack ranking factors, in order of confirmed weighting:</p>\n<ul>\n<li>GBP relevance signals — category selection, description, services listed</li>\n<li>Proximity — how close the business is to the searcher</li>\n<li>Review signals — count, rating, recency, and response rate</li>\n<li>GBP activity — posting frequency, photo uploads, Q&amp;A management</li>\n<li>Website quality and NAP consistency — the linked website's relevance and the consistency of the business name, address, and phone number across the web</li>\n</ul>\n<p>You cannot change proximity. Every other factor is improvable.</p>\n<p><strong>Fix 1 — Check and Correct Your Primary Category</strong></p>\n<p>The most commonly wrong setting in underperforming GBP profiles is the primary category. Google uses the primary category as the primary relevance signal for category-based searches.</p>\n<p>A dental practice set to \"Dental Clinic\" instead of \"Dentist\" will miss searches for \"dentist near me.\" A plumbing company set to \"Plumbing Contractor\" instead of \"Plumber\" will miss emergency service searches. A restaurant set to \"Restaurant\" instead of its specific cuisine type will miss cuisine-specific searches.</p>\n<p><strong>Check:</strong> Go to your GBP → Edit profile → Business category. Confirm your primary category is the most specific, most searched category for your business type.</p>\n<p><strong>Add secondary categories:</strong> Every relevant secondary service deserves its own secondary category. A dental practice can add Cosmetic Dentist, Pediatric Dentist, Emergency Dental Service, and Teeth Whitening Service as secondary categories. Each one makes the profile eligible to appear for that category's specific searches.</p>\n<p><strong>Fix 2 — Build Your Review Count and Velocity</strong></p>\n<p>A business with 12 reviews will rarely appear in the Local Pack for competitive searches where competitors have 60 to 120 reviews. Reviews are the second-most-important Local Pack ranking factor and the factor most directly within your control to improve quickly.</p>\n<p>The target: four to eight new reviews per month, consistently.</p>\n<p>The system: ask verbally at the end of every completed transaction, followed immediately by a text message with a direct link to your Google review form. Not a link to your GBP listing — a direct link to the review form itself. Each additional step between the text and the review reduces completion by approximately 30 to 40%.</p>\n<p><strong>Fix 3 — Complete Every Field in Your GBP</strong></p>\n<p>Incomplete profiles rank lower than complete ones. Google interprets a fully completed profile as a signal that the business is actively managed and providing accurate information to users.</p>\n<p>Fields that are commonly left incomplete:</p>\n<ul>\n<li>Business description (750 characters — most profiles use fewer than 200)</li>\n<li>Hours including special hours for holidays</li>\n<li>Services list — individual services with descriptions</li>\n<li>Products (for product-based businesses)</li>\n<li>Attributes — accessibility, payment methods, language support, amenities</li>\n<li>Q&amp;A section — seed three to five common questions and answer them yourself before customers add their own</li>\n</ul>\n<p><strong>Photos:</strong> Profiles with 25 or more photos receive significantly more views and engagement than profiles with fewer. Upload photos across all required categories: exterior, interior, team members, products or work completed.</p>\n<p><strong>Fix 4 — Configure Service Area Correctly (for Service Area Businesses)</strong></p>\n<p>If you are a plumber, HVAC contractor, cleaner, mobile pet groomer, or any business that travels to customers rather than having customers visit a physical location — your GBP needs to be configured as a service area business.</p>\n<p>This means:</p>\n<ul>\n<li>Your physical address should be hidden from the public listing (hide it in GBP settings)</li>\n<li>Your service area should include every city, suburb, and postcode where you actively serve customers</li>\n<li>The service area radius should reflect where you realistically send technicians or staff</li>\n</ul>\n<p>A service area business without a configured service area will only appear in searches near its physical address — missing every customer search from surrounding areas it actually serves.</p>\n<!-- CTA Section -->\n<div class=\"cta-box\">\n<div class=\"cta-content\">\n<div class=\"cta-image\"><img alt=\"CTA Banner\" src=\"https://www.w3era.com/_next/image/?url=%2Fimages%2Fpriya%2Fgirlbanner.png&amp;w=384&amp;q=75\"/></div>\n<div class=\"cta-text\"><span style=\"font-size:26px;\">GBP set up but not showing up in Local Pack searches for your service category?</span>\n<p>W3Era audits Google Business Profiles for local businesses across the US — checking category selection, review velocity, completeness, service area configuration, and NAP consistency — and tells you specifically what is suppressing your Local Pack rankings.</p>\n<p>Free audit. Delivered in 24 hours.</p>\n<form class=\"cta-form\"><input placeholder=\"Domain.com\" required=\"\" type=\"text\"/><input placeholder=\"email\" required=\"\" type=\"text\"/><button id=\"contactModalOpen\" type=\"submit\">Get My Free GBP Audit</button></form>\n</div>\n</div>\n</div>\n<p><strong>The GBP Not Showing Up Checklist</strong></p>\n<p>Work through this in order. Stop when you find your issue.</p>\n<p><strong>If </strong><strong>your</strong><strong> GBP does not appear at all:</strong></p>\n<ul>\n<li>☐ Check business.google.com — is the profile verified?</li>\n<li>☐ Is there a suspension notice on the profile?</li>\n<li>☐ Does the address comply with Google's address guidelines?</li>\n<li>☐ Search your business name on Maps — is there a duplicate listing?</li>\n</ul>\n<p><strong>If </strong><strong>your</strong><strong> GBP exists but is not in the Local Pack:</strong></p>\n<ul>\n<li>☐ Is your primary category the most specific and correct option?</li>\n<li>☐ Have you added all relevant secondary categories?</li>\n<li>☐ Do you have a minimum of 25 photos uploaded?</li>\n<li>☐ Is your business description using all 750 characters with service and city keywords?</li>\n<li>☐ Are all hours correct and updated, including holiday hours?</li>\n<li>☐ Is your review count at least 40 for competitive markets?</li>\n<li>☐ Have you published a GBP post in the last 7 days?</li>\n<li>☐ Is your service area configured if you are a mobile or service area business?</li>\n<li>☐ Is your NAP consistent between your GBP and your website footer?</li>\n</ul>\n<style type=\"text/css\">.cta-box {\r\n  background: #0b9de5; /* blue background */\r\n  border-radius: 12px;\r\n  padding: 30px;\r\n  color: #fff;\r\n  margin: 40px 0;\r\n  box-shadow: 0 4px 12px rgba(0,0,0,0.1);\r\n}\r\n\r\n.cta-content {\r\n  display: flex;\r\n  align-items: center;\r\n  justify-content: space-between;\r\n  gap: 30px;\r\n  flex-wrap: wrap;\r\n}\r\n\r\n.cta-image img {\r\n  width: 120px;\r\n  height: 120px;\r\n  border-radius: 50%;\r\n  border: 5px solid #fff;\r\n  object-fit: cover;\r\n}\r\n\r\n.cta-text {\r\n  flex: 1;\r\n  min-width: 280px;\r\n}\r\n\r\n.cta-text h2 {\r\n  font-size: 1.6rem;\r\n  font-weight: 700;\r\n  margin-bottom: 10px;\r\n  color: #fff;\r\n}\r\n\r\n.cta-text p {\r\n  font-size: 1rem;\r\n  margin-bottom: 15px;\r\n  color: #f0f8ff;\r\n}\r\n\r\n.cta-form {\r\n  display: flex;\r\n  gap: 10px;\r\n  flex-wrap: wrap;\r\n}\r\n\r\n.cta-form input {\r\n  padding: 12px;\r\n  border-radius: 6px;\r\n  border: none;\r\n  flex: 1;\r\n  min-width: 220px;\r\n}\r\n\r\n.cta-form button {\r\n  padding: 12px 20px;\r\n  border: none;\r\n  border-radius: 6px;\r\n  background: #ff1744;\r\n  color: #fff;\r\n  font-weight: bold;\r\n  cursor: pointer;\r\n  transition: background 0.3s;\r\n}\r\n\r\n.cta-form button:hover {\r\n  background: #e30c3b;\r\n}\r\n</style>",
+  "summary": "A Google Business Profile that is not showing up is almost always one of seven specific problems: the profile has not been verified, it has been suspended by Google, the business address does not meet Google's guidelines",
+  "is_favourite": false,
+  "canonical_url": "https://www.w3era.com/blog/seo/google-business-profile-not-showing/",
+  "seo_meta": {
+    "slug": "blog/seo/google-business-profile-not-showing",
+    "title": "Google Business Profile Not Showing Up? Here Is the Fix",
+    "description": "Google Business Profile not appearing in search or Maps? Here are the 7 specific reasons — and the exact fix for each one — in plain English.",
+    "authors": "Ashwini Rao",
+    "hreflang": "x-default",
+    "openGraph": {
+      "type": "article",
+      "title": "Google Business Profile Not Showing Up? Here Is the Fix",
+      "description": "Google Business Profile not appearing in search or Maps? Here are the 7 specific reasons — and the exact fix for each one — in plain English.",
+      "authors": [
+        "Ashwini rao"
+      ],
+      "publishedTime": "2026-09-14T15:00:44"
+    },
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "twitter": {
+      "title": "Google Business Profile Not Showing Up? Here Is the Fix",
+      "description": "Google Business Profile not appearing in search or Maps? Here are the 7 specific reasons — and the exact fix for each one — in plain English."
+    },
+    "blog": {
+      "id": 1590,
+      "page": "blog",
+      "image": "https://www.w3era.com/media/images/Google-Algorithm-Update-Hit-My-Business-What-Do-I-Do_kIqgsez.webp",
+      "created_at": "2026-09-14T14:57:24.227611"
+    },
+    "scripts": [
+      {
+        "type": "application/ld+json",
+        "content": {
+          "@graph": [
+            {
+              "@type": "BlogPosting",
+              "image": "https://www.w3era.com/media/images/Google-Algorithm-Update-Hit-My-Business-What-Do-I-Do_kIqgsez.webp",
+              "author": {
+                "name": "Ashwini Rao",
+                "@type": "Person",
+                "image": {
+                  "@id": "https://www.w3era.com/media/Author/ashwini-rao-seo-head.webp",
+                  "@type": "ImageObject",
+                  "inLanguage": "en-US",
+                  "description": "Ashwini Rao possesses extensive experience as an SEO Expert at W3era. She can provide sustainable organic growth through the accurate execution of technical SEO skills in association with content optimization techniques. Ashwini is highly educated and always stays abreast with the dominant algorithmic updates of search engines and trend forecasts, thereby being able to provide clients with intelligent, objective-oriented solutions based on the ever-changing world of digital marketing."
+                }
+              },
+              "@context": "https://schema.org",
+              "headline": "Google Business Profile Not Showing Up? Here Is the Fix",
+              "publisher": {
+                "logo": {
+                  "url": "https://www.w3era.com/_next/image/?url=%2Fimages%2Flogo.png&w=256&q=75",
+                  "@type": "ImageObject"
+                },
+                "name": "W3era",
+                "@type": "Organization"
+              },
+              "dateModified": "2026-09-14",
+              "datePublished": "2026-09-14",
+              "mainEntityOfPage": {
+                "@id": "https://www.w3era.com/blog/seo/google-business-profile-not-showing/",
+                "@type": "WebPage"
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "name": "How long does it take for my GBP to show up after verification?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>After completing verification, most profiles become visible in Google Search and Google Maps within one to three days. Video verification typically takes three to five business days to be reviewed. Postcard verification depends on mail delivery time to your address &mdash; typically five to fourteen business days in the US &mdash; plus one to three days for the listing to go live after entering the code.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "My GBP shows up when I search my business name but not when I search my service. Why?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>These are two different ranking systems. Your GBP appearing for your business name is a branded search &mdash; it shows because Google knows your business exists and associates the name with your profile. Your GBP not appearing for your service category is a Local Pack ranking issue &mdash; Google is choosing competitors&#39; profiles over yours because their profiles have stronger category signals, more reviews, or greater completeness. Fix the Local Pack factors described in Problem B above.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Why did my GBP disappear after it was working for months?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>The most common causes of a previously working GBP disappearing are: the profile was flagged and suspended due to a reported guideline violation, a competitor or user submitted an &quot;edit&quot; to your listing that changed key information, Google detected an address inconsistency between your profile and your website, or your profile became inactive enough to drop out of Local Pack results for category searches. Sign into business.google.com and check for any suspension notices or pending edits to your listing.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Can I have a GBP if I work from home?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Yes. Home-based service businesses can have a GBP. You should hide your home address from the public listing (in GBP settings) and configure a service area listing instead. Do not enter your home address as a public storefront &mdash; this violates Google&#39;s guidelines and can result in suspension.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How many reviews do I need to show up in the Local Pack?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Review count is one of several factors. In low-competition markets, profiles with 20 to 30 reviews can appear in the Local Pack for service category searches. In competitive markets &mdash; major metro areas with many established providers &mdash; 50 to 100+ reviews may be necessary to rank consistently in the top three. Review velocity (new reviews arriving consistently) matters alongside total count.</p>\r\n\r\n<p><strong>PEOPLE ALSO READ</strong></p>\r\n\r\n<ul>\r\n\t<li><a href=\"https://www.w3era.com/blog/seo/google-business-profile-optimisation-checklist/\">Google Business Profile Optimisation Checklist 2026</a></li>\r\n\t<li><a href=\"https://www.w3era.com/blog/seo/business-not-showing-in-google-ai-overview/\">My Business Isn&#39;t Showing Up in Google AI Answers</a></li>\r\n\t<li><a href=\"https://www.w3era.com/blog/local-seo/seo-for-plumbers/\">Local SEO for Plumbers: How to Show Up When Customers Need You</a></li>\r\n\t<li><a href=\"https://www.w3era.com/blog/local-seo/seo-for-dentists/\">SEO for Dentists: How to Get More Patients From Google</a></li>\r\n\t<li><a href=\"https://www.w3era.com/seo/services/gmb-management/\">Google Business Profile Management Services &mdash; W3Era</a></li>\r\n</ul>",
+                    "@type": "Answer"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

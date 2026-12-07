@@ -1,0 +1,247 @@
+{
+  "id": 1635,
+  "page": "blog",
+  "slug_link": "multi-location-seo-for-us-businesses",
+  "tag": {},
+  "image": "https://www.w3era.com/media/images/multi-location-seo-for-us-businesses.webp",
+  "image_alt": "Multi-Location SEO for US Businesses",
+  "excel_upload": null,
+  "title": "Multi-Location SEO for US Businesses: How to Audit and Prioritise Each Location",
+  "blog_date": "2026-11-19",
+  "faq_title": null,
+  "category": "Local Seo",
+  "category_slug": "local-seo",
+  "reading_time": 5,
+  "tag_blogs": [
+    {
+      "id": 833,
+      "title": "Google Clarifies AEO & GEO for AI Search: You Need to Know Everything",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-clarifies-aeo-and-geo-ai-search-era",
+      "blog_date": "2026-12-04",
+      "image": "https://www.w3era.com/media/images/W3Era-AEO-GEO-AI-Search-Feature-Image.webp",
+      "image_alt": "Google Clarifies AEO & GEO for AI Search",
+      "summary": ""
+    },
+    {
+      "id": 378,
+      "title": "The Future of Search: How AI is Personalizing Search Intent",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "future-of-search-how-ai-personalizing-search-intent",
+      "blog_date": "2026-12-03",
+      "image": "https://www.w3era.com/media/images/ai_personalized_search_original_feature_1024x462.webp",
+      "image_alt": "The Future of Search: How AI is Personalizing Search Intent",
+      "summary": "The future of search is AI-driven, focusing on personalized, intuitive results that anticipate user needs while addressing ethical concerns like privacy and bias. Businesses must adapt by prioritizing user-centric content, transparency, and ethical AI practices to stay competitive in this evolving landscape."
+    },
+    {
+      "id": 1636,
+      "title": "How to Choose Your Next Service Area Using Search Demand and Booked Jobs",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "how-to-choose-your-next-service-area",
+      "blog_date": "2026-11-25",
+      "image": "https://www.w3era.com/media/images/how-to-choose-your-next-service-area.webp",
+      "image_alt": "How to Choose a Service Area for Your Business",
+      "summary": ""
+    },
+    {
+      "id": 1277,
+      "title": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "forum-posting-sites-list",
+      "blog_date": "2026-11-28",
+      "image": "https://www.w3era.com/media/images/Forum_Posting_Sites_List_for_SEO_2027_High-Authority_Forum_Submission_Sites_1.webp",
+      "image_alt": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "summary": ""
+    }
+  ],
+  "blog_author": {
+    "name": "Ashwini Rao",
+    "slug": "ashwini-rao",
+    "designation": "SEO Expert",
+    "profile_image": "https://www.w3era.com/media/Author/ashwini-rao-seo-head.webp",
+    "description": "<div>Ashwini Rao possesses extensive experience as an SEO Expert at W3era. She can provide sustainable organic growth through the accurate execution of technical SEO skills in association with content optimization techniques. Ashwini is highly educated and always stays abreast with the dominant algorithmic updates of search engines and trend forecasts, thereby being able to provide clients with intelligent, objective-oriented solutions based on the ever-changing world of digital marketing.</div>"
+  },
+  "recent_news": [
+    {
+      "id": 1604,
+      "title": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "category": {
+        "id": 21,
+        "name": "Digital Marketing",
+        "category_slug": "digital-marketing",
+        "description": null,
+        "news_description": null
+      },
+      "slug_link": "dpdp-act-2026",
+      "blog_date": "2026-09-26",
+      "image": "https://www.w3era.com/media/images/How-Indias-New-Data-Privacy-Rules-Are-Changing-Digital-Marketing.jpg?format=webp&quality=40",
+      "image_alt": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "summary": ""
+    },
+    {
+      "id": 1511,
+      "title": "Google Adds New FAQ Section to AI Max Help Document, And Quietly Removes API Warning",
+      "category": {
+        "id": 23,
+        "name": "Google Updates",
+        "category_slug": "google-updates",
+        "description": "<h1>Stay Ahead with the Latest Google Algorithm Updates</h1>\r\n\r\n<p>Google constantly refines its search algorithm to deliver more relevant and trustworthy results&mdash;impacting everything from rankings to visibility. In this blog category, we break down every major Google update, from core algorithm changes to spam filters and helpful content rollouts. Whether you&rsquo;re an SEO expert or a business owner, understanding these updates helps you adapt faster, avoid penalties, and maintain your competitive edge. Learn how each change affects site performance, what actions to take, and how to future-proof your SEO strategy in a rapidly evolving search landscape.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-ai-max-faq-update",
+      "blog_date": "2026-07-09",
+      "image": "https://www.w3era.com/media/images/google-ai-max-faq-update.webp",
+      "image_alt": "Google AI Max FAQ Update",
+      "summary": ""
+    },
+    {
+      "id": 1506,
+      "title": "Google Search Console Now Lets Creators Track Instagram, TikTok, X, and YouTube Performance",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-search-console-social-performance",
+      "blog_date": "2026-07-08",
+      "image": "https://www.w3era.com/media/images/google-search-console-social-performance.webp",
+      "image_alt": "Google Search Console Social Performance",
+      "summary": ""
+    },
+    {
+      "id": 1501,
+      "title": "Google Confirms It Does Not Use llms-author.txt or Content-Signal Headers",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-lcp-fixes",
+      "blog_date": "2026-07-07",
+      "image": "https://www.w3era.com/media/images/google-lcp-fixes.webp",
+      "image_alt": "Google LCP Fixes",
+      "summary": ""
+    },
+    {
+      "id": 1490,
+      "title": "Google Business Profile Review Penalties Are Now Additive  Repeat Violations, Double the Restriction",
+      "category": {
+        "id": 26,
+        "name": "Local Seo",
+        "category_slug": "local-seo",
+        "description": "<h1>Local SEO Blog: Dominate Your Local Market</h1>\r\n\r\n<p>Targeting customers in a specific region? Our Local SEO blog shares everything from Google Business Profile optimization to citation building and local link strategies. Learn how to rank for &ldquo;near me&rdquo; searches, improve map pack visibility, and turn local traffic into loyal customers.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-business-profile-review-penalties",
+      "blog_date": "2026-07-04",
+      "image": "https://www.w3era.com/media/images/google-business-profile-review-penalties.webp",
+      "image_alt": "google-business-profile-review-penalties",
+      "summary": ""
+    }
+  ],
+  "blog_faq": [],
+  "body": "<p>One branch gets regular calls from Google Maps. Another gets website clicks but few bookings. A third has room for more work, yet local customers rarely find it. A company-wide traffic report can hide all three problems.</p>\n<p>A multi-location SEO audit helps you see where each branch loses potential customers. Start with its Google Business Profile, location page and booking or enquiry process. Fix anything that stops customers reaching the right team, then use demand and branch capacity to decide where further SEO work will help most.</p>\n<h2>How do you audit SEO across multiple business locations?</h2>\n<p>Audit each branch’s Google Business Profile, location page and enquiry process. Test whether calls, forms and bookings reach the right branch. Fix contact or booking errors first, then rank the remaining fixes by customer demand, expected impact, branch capacity and ease of implementation.</p>\n<div class=\"keyTakeWay\" style=\"margin-top: 30px;\">\n<p><span style=\"font-size:16px;\"><strong>Key Takeaways</strong></span></p>\n<ul>\n<li><strong>Build a baseline for each branch.</strong> Compare the same reporting period and record profile call clicks, answered calls, qualified enquiries and bookings separately.</li>\n<li><strong>Test where enquiries go.</strong> Call the number and submit a test form or booking from each location page, especially when branches share a phone number or booking system.</li>\n<li><strong>Fix customer-facing errors first.</strong> Correct wrong phone numbers, inaccurate map pins and broken booking links before investing in more visibility.</li>\n<li><strong>Score each proposed fix.</strong> Use demand, expected impact, branch capacity and ease to decide what to tackle next.</li>\n<li><strong>Measure one outcome per fix.</strong> Track correctly routed bookings after a routing fix or qualified enquiries after a location-page update. Compare equivalent reporting periods.</li>\n</ul>\n</div>\n<h2>1. Build a baseline for every location</h2>\n<p>Create one row per branch in a shared spreadsheet. Start with the last 90 days and use the same reporting period across locations. For seasonal businesses, compare with the same period last year where data is available. Flag recently opened branches so their performance has the right context.</p>\n<table>\n<tbody>\n<tr>\n<td><strong>What to record</strong></td>\n<td><strong>Where to find it</strong></td>\n<td><strong>What it tells you</strong></td>\n</tr>\n<tr>\n<td>Branch name, services, hours and booking capacity</td>\n<td>Branch manager or operations team</td>\n<td>Which enquiries the branch can serve</td>\n</tr>\n<tr>\n<td>Google Business Profile status, website link and customer interactions</td>\n<td>Google Business Profile</td>\n<td>Whether customers can find and reach the branch through its profile</td>\n</tr>\n<tr>\n<td>Location page impressions, clicks and search queries</td>\n<td>Google Search Console</td>\n<td>Which searches bring visibility to that branch’s page</td>\n</tr>\n<tr>\n<td>Enquiry forms, answered calls and bookings linked to the branch</td>\n<td>GA4, call tracking and CRM</td>\n<td>Whether visibility turns into useful enquiries</td>\n</tr>\n<tr>\n<td>Qualified enquiries and booked jobs or appointments</td>\n<td>CRM or branch records</td>\n<td>Whether the branch attracts the right customers</td>\n</tr>\n</tbody>\n</table>\n<p>Record profile call clicks, answered calls, qualified enquiries and bookings in separate columns. Define a qualified enquiry before comparing branches. For example, it could be an enquiry from a customer in the service area who needs a service the branch provides.</p>\n<p>If branches share a phone number, form or booking system, make a test call and submit a test enquiry from each location page. Check which team receives each one and whether the record carries the branch name or ID. Mark any enquiry you cannot reliably assign to a branch as <strong>unassigned</strong>.</p>\n<h2>2. Check the Google Business Profile for each branch</h2>\n<p>Open each profile as a customer would. Check the business name, map pin, hours, phone number and website link. Call the number and follow the booking link on mobile. A listing can look complete while still sending customers to the wrong branch.</p>\n<ul>\n<li><strong>Verify eligibility and ownership.</strong> Check for duplicate listings and confirm who manages each profile. Use one profile per eligible business location, subject to Google’s rules for departments, practitioners and service-area businesses. Review those rules before creating a profile for another city. <a href=\"https://support.google.com/business/answer/3038177\"><strong>Google’s Business Profile eligibility guidelines</strong></a></li>\n<li><strong>Check categories and services.</strong> Make sure they reflect what the branch actually offers. Two branches under the same brand may provide different services.</li>\n<li><strong>Review recent customer feedback.</strong> Look for recurring problems with directions, opening hours or unanswered calls. These can point to fixes the branch team can make quickly.</li>\n<li><strong>Compare visibility in the areas the branch serves.</strong> Check a few priority searches from relevant points around each branch. Google considers distance alongside relevance and prominence, so a single city-wide ranking can give a misleading picture. <a href=\"https://support.google.com/business/answer/7091\"><strong>Google’s local ranking factors</strong></a></li>\n</ul>\n<h2>3. Audit the location page from search result to enquiry</h2>\n<p>Start with the page linked from the branch’s Google Business Profile. Check that it loads on mobile, can be indexed and is easy to find from the website’s location directory. Then follow the full path from the page to a call, form submission or booking.</p>\n<p>A useful location page answers questions customers ask before contacting a branch:</p>\n<ul>\n<li>Which services does this location provide?</li>\n<li>Which neighbourhoods or ZIP codes does it serve?</li>\n<li>Where is the branch, and what should visitors know about parking or access?</li>\n<li>Who will help me, and is there work from this branch I can review?</li>\n<li>How do I call, book or request a quote from this location?</li>\n</ul>\n<p>Use details the branch team can verify. If several pages differ mainly by city name, start with the locations where you can add genuine local information, such as team details, branch-specific services, directions or a recent project.</p>\n<p>In Search Console, filter by the location page and review the queries behind its impressions. If searches regularly mention a service the branch offers, check whether the page explains that service and gives customers a clear next step. If people reach the page but rarely enquire, test the booking form and call routing before investing in more content.</p>\n<h2>4. Prioritise locations using demand, impact and capacity</h2>\n<p>Fix urgent issues first. A wrong phone number, broken booking form or incorrect map pin can affect customers who are already trying to reach you. Check and resolve those issues before scoring wider SEO improvements.</p>\n<p>For the remaining work, score each proposed fix at the branch it affects. Give each factor 1 to 3 points and add them for a total out of 12. If evidence is missing, mark the score as provisional and record what you need to check. Discuss close scores with branch managers.</p>\n<table>\n<tbody>\n<tr>\n<td><strong>Factor</strong></td>\n<td><strong>1 point</strong></td>\n<td><strong>2 points</strong></td>\n<td><strong>3 points</strong></td>\n</tr>\n<tr>\n<td><strong>Evidence of demand</strong></td>\n<td>Little evidence of relevant demand</td>\n<td>Some relevant searches or enquiries</td>\n<td>Consistent demand for priority services</td>\n</tr>\n<tr>\n<td><strong>Impact of the issue</strong></td>\n<td>Minor improvement</td>\n<td>Useful improvement to visibility or enquiry flow</td>\n<td>A clear problem affects a key service or customer journey</td>\n</tr>\n<tr>\n<td><strong>Capacity to take on work</strong></td>\n<td>Branch is close to capacity</td>\n<td>Some capacity</td>\n<td>Branch can take on more priority work</td>\n</tr>\n<tr>\n<td><strong>Ease of fixing it</strong></td>\n<td>Major rebuild or multiple dependencies</td>\n<td>Several tasks or teams involved</td>\n<td>One team can make the fix quickly</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Illustrative example.</strong> A test booking from Austin’s location page reaches a shared inbox without a branch label. The team has no clear way to assign it, so Austin’s booking route comes first. Submit another test booking after the fix and confirm it reaches the Austin team.</p>\n<p>Round Rock’s maintenance-page update scores <strong>10 out of 12</strong>. It gets 3 for consistent demand, 2 for expected impact, 3 for available capacity and 2 because the page and booking updates involve different teams. Schedule Cedar Park’s routine updates around its availability.</p>\n<h2>5. Measure whether the fixes helped each branch</h2>\n<p>Record what changed, when it went live and who owns the next check. Confirm that the updated page, call route or booking form works as intended. Then look for movement in <strong>qualified calls, enquiries and bookings</strong> alongside visibility.</p>\n<p>Choose one main measure before making each change. Track correctly routed bookings after a routing fix, or qualified enquiries after a location-page update. Verify that the change works when it goes live, then compare equivalent reporting periods. Record changes in hours, staffing, promotions or seasonal demand that could also explain the result.</p>\n<table>\n<tbody>\n<tr>\n<td><strong>What you see</strong></td>\n<td><strong>What to check next</strong></td>\n</tr>\n<tr>\n<td>Impressions rise and clicks stay flat</td>\n<td>Check the search terms, average position and whether the title clearly describes the branch and its services</td>\n</tr>\n<tr>\n<td>Clicks rise and enquiries stay flat</td>\n<td>Test the mobile page, booking flow and fit between the search query and the service offered</td>\n</tr>\n<tr>\n<td>Calls rise and bookings stay flat</td>\n<td>Review missed calls, enquiry quality and appointment availability with the branch manager</td>\n</tr>\n<tr>\n<td>The wrong branch page appears for a city’s searches</td>\n<td>Compare the queries for both pages, their local details and how the location directory links to them</td>\n</tr>\n</tbody>\n</table>\n<p>Start with a few locations where you can verify the problem and measure the result. If the same fix helps several branches, build it into your standard location-page or profile checklist.</p>\n<p><strong>Which location should you fix first</strong>? Share the branches you want to review. Our team can assess their Google Business Profiles, location pages and enquiry routes, then help you build a prioritised plan for each branch. <a href=\"https://www.w3era.com/local-seo/services/usa/\"><strong>Explore W3era’s US local SEO services</strong></a><strong>.</strong></p>",
+  "summary": "One branch gets regular calls from Google Maps. Another gets website clicks but few bookings. A third has room for more work, yet local customers rarely find it. A company-wide traffic report can hide all three problems.",
+  "is_favourite": false,
+  "canonical_url": "https://www.w3era.com/blog/local-seo/multi-location-seo-for-us-businesses/",
+  "seo_meta": {
+    "slug": "blog/local-seo/multi-location-seo-for-us-businesses",
+    "title": "Multi-Location SEO Audit for US Businesses | W3era",
+    "description": "Audit each business location across Google Maps and organic search. Prioritise fixes based on customer demand, enquiry problems and branch capacity.",
+    "authors": "Ashwini Rao",
+    "hreflang": "x-default",
+    "openGraph": {
+      "type": "article",
+      "title": "Multi-Location SEO Audit for US Businesses | W3era",
+      "description": "Audit each business location across Google Maps and organic search. Prioritise fixes based on customer demand, enquiry problems and branch capacity.",
+      "authors": [
+        "Ashwini Rao"
+      ],
+      "publishedTime": "2026-11-19T19:26:59"
+    },
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "twitter": {
+      "title": "Multi-Location SEO Audit for US Businesses | W3era",
+      "description": "Audit each business location across Google Maps and organic search. Prioritise fixes based on customer demand, enquiry problems and branch capacity."
+    },
+    "blog": {
+      "id": 1635,
+      "page": "blog",
+      "image": "https://www.w3era.com/media/images/multi-location-seo-for-us-businesses.webp",
+      "created_at": "2026-11-19T19:24:02.336458"
+    },
+    "scripts": [
+      {
+        "type": "application/ld+json",
+        "content": {
+          "@graph": [
+            {
+              "@type": "BlogPosting",
+              "image": "https://www.w3era.com/media/images/multi-location-seo-for-us-businesses.webp",
+              "author": {
+                "name": "Ashwini Rao",
+                "@type": "Person",
+                "image": {
+                  "@id": "https://www.w3era.com/media/Author/ashwini-rao-seo-head.webp",
+                  "@type": "ImageObject",
+                  "inLanguage": "en-US",
+                  "description": "Ashwini Rao possesses extensive experience as an SEO Expert at W3era. She can provide sustainable organic growth through the accurate execution of technical SEO skills in association with content optimization techniques. Ashwini is highly educated and always stays abreast with the dominant algorithmic updates of search engines and trend forecasts, thereby being able to provide clients with intelligent, objective-oriented solutions based on the ever-changing world of digital marketing."
+                }
+              },
+              "@context": "https://schema.org",
+              "headline": "Multi-Location SEO Audit for US Businesses | W3era",
+              "publisher": {
+                "logo": {
+                  "url": "https://www.w3era.com/_next/image/?url=%2Fimages%2Flogo.png&w=256&q=75",
+                  "@type": "ImageObject"
+                },
+                "name": "W3era",
+                "@type": "Organization"
+              },
+              "dateModified": "2026-11-19",
+              "datePublished": "2026-11-19",
+              "mainEntityOfPage": {
+                "@id": "https://www.w3era.com/blog/local-seo/multi-location-seo-for-us-businesses/",
+                "@type": "WebPage"
+              }
+            },
+            {
+              "@type": "FAQPage"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

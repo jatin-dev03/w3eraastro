@@ -1,0 +1,313 @@
+{
+  "id": 1109,
+  "page": "blog",
+  "slug_link": "implement-international-seo-website",
+  "tag": {},
+  "image": "https://www.w3era.com/media/images/how-to-implement-international-seo-for-your-website_6rCeqpP.webp",
+  "image_alt": "How to Implement International SEO for Your Website",
+  "excel_upload": null,
+  "title": "How to Implement International SEO for Your Website",
+  "blog_date": "2026-02-06",
+  "faq_title": "FAQs",
+  "category": "SEO",
+  "category_slug": "seo",
+  "reading_time": 5,
+  "tag_blogs": [
+    {
+      "id": 833,
+      "title": "Google Clarifies AEO & GEO for AI Search: You Need to Know Everything",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-clarifies-aeo-and-geo-ai-search-era",
+      "blog_date": "2026-12-04",
+      "image": "https://www.w3era.com/media/images/W3Era-AEO-GEO-AI-Search-Feature-Image.webp",
+      "image_alt": "Google Clarifies AEO & GEO for AI Search",
+      "summary": ""
+    },
+    {
+      "id": 378,
+      "title": "The Future of Search: How AI is Personalizing Search Intent",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "future-of-search-how-ai-personalizing-search-intent",
+      "blog_date": "2026-12-03",
+      "image": "https://www.w3era.com/media/images/ai_personalized_search_original_feature_1024x462.webp",
+      "image_alt": "The Future of Search: How AI is Personalizing Search Intent",
+      "summary": "The future of search is AI-driven, focusing on personalized, intuitive results that anticipate user needs while addressing ethical concerns like privacy and bias. Businesses must adapt by prioritizing user-centric content, transparency, and ethical AI practices to stay competitive in this evolving landscape."
+    },
+    {
+      "id": 1636,
+      "title": "How to Choose Your Next Service Area Using Search Demand and Booked Jobs",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "how-to-choose-your-next-service-area",
+      "blog_date": "2026-11-25",
+      "image": "https://www.w3era.com/media/images/how-to-choose-your-next-service-area.webp",
+      "image_alt": "How to Choose a Service Area for Your Business",
+      "summary": ""
+    },
+    {
+      "id": 1277,
+      "title": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "forum-posting-sites-list",
+      "blog_date": "2026-11-28",
+      "image": "https://www.w3era.com/media/images/Forum_Posting_Sites_List_for_SEO_2027_High-Authority_Forum_Submission_Sites_1.webp",
+      "image_alt": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "summary": ""
+    }
+  ],
+  "blog_author": {
+    "name": "Ashwini Rao",
+    "slug": "ashwini-rao",
+    "designation": "SEO Expert",
+    "profile_image": "https://www.w3era.com/media/Author/ashwini-rao-seo-head.webp",
+    "description": "<div>Ashwini Rao possesses extensive experience as an SEO Expert at W3era. She can provide sustainable organic growth through the accurate execution of technical SEO skills in association with content optimization techniques. Ashwini is highly educated and always stays abreast with the dominant algorithmic updates of search engines and trend forecasts, thereby being able to provide clients with intelligent, objective-oriented solutions based on the ever-changing world of digital marketing.</div>"
+  },
+  "recent_news": [
+    {
+      "id": 1604,
+      "title": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "category": {
+        "id": 21,
+        "name": "Digital Marketing",
+        "category_slug": "digital-marketing",
+        "description": null,
+        "news_description": null
+      },
+      "slug_link": "dpdp-act-2026",
+      "blog_date": "2026-09-26",
+      "image": "https://www.w3era.com/media/images/How-Indias-New-Data-Privacy-Rules-Are-Changing-Digital-Marketing.jpg?format=webp&quality=40",
+      "image_alt": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "summary": ""
+    },
+    {
+      "id": 1511,
+      "title": "Google Adds New FAQ Section to AI Max Help Document, And Quietly Removes API Warning",
+      "category": {
+        "id": 23,
+        "name": "Google Updates",
+        "category_slug": "google-updates",
+        "description": "<h1>Stay Ahead with the Latest Google Algorithm Updates</h1>\r\n\r\n<p>Google constantly refines its search algorithm to deliver more relevant and trustworthy results&mdash;impacting everything from rankings to visibility. In this blog category, we break down every major Google update, from core algorithm changes to spam filters and helpful content rollouts. Whether you&rsquo;re an SEO expert or a business owner, understanding these updates helps you adapt faster, avoid penalties, and maintain your competitive edge. Learn how each change affects site performance, what actions to take, and how to future-proof your SEO strategy in a rapidly evolving search landscape.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-ai-max-faq-update",
+      "blog_date": "2026-07-09",
+      "image": "https://www.w3era.com/media/images/google-ai-max-faq-update.webp",
+      "image_alt": "Google AI Max FAQ Update",
+      "summary": ""
+    },
+    {
+      "id": 1506,
+      "title": "Google Search Console Now Lets Creators Track Instagram, TikTok, X, and YouTube Performance",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-search-console-social-performance",
+      "blog_date": "2026-07-08",
+      "image": "https://www.w3era.com/media/images/google-search-console-social-performance.webp",
+      "image_alt": "Google Search Console Social Performance",
+      "summary": ""
+    },
+    {
+      "id": 1501,
+      "title": "Google Confirms It Does Not Use llms-author.txt or Content-Signal Headers",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-lcp-fixes",
+      "blog_date": "2026-07-07",
+      "image": "https://www.w3era.com/media/images/google-lcp-fixes.webp",
+      "image_alt": "Google LCP Fixes",
+      "summary": ""
+    },
+    {
+      "id": 1490,
+      "title": "Google Business Profile Review Penalties Are Now Additive  Repeat Violations, Double the Restriction",
+      "category": {
+        "id": 26,
+        "name": "Local Seo",
+        "category_slug": "local-seo",
+        "description": "<h1>Local SEO Blog: Dominate Your Local Market</h1>\r\n\r\n<p>Targeting customers in a specific region? Our Local SEO blog shares everything from Google Business Profile optimization to citation building and local link strategies. Learn how to rank for &ldquo;near me&rdquo; searches, improve map pack visibility, and turn local traffic into loyal customers.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-business-profile-review-penalties",
+      "blog_date": "2026-07-04",
+      "image": "https://www.w3era.com/media/images/google-business-profile-review-penalties.webp",
+      "image_alt": "google-business-profile-review-penalties",
+      "summary": ""
+    }
+  ],
+  "blog_faq": [
+    {
+      "faq_title": "What’s the first step in international SEO implementation?",
+      "faq_description": "<p>Define target markets by language + region, then pick a URL structure that can scale.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Do I need hreflang for multiple countries?",
+      "faq_description": "<p>If you serve different regional/language versions, hreflang is strongly recommended to avoid wrong-page rankings.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Should I use ccTLDs or subfolders?",
+      "faq_description": "<p>Use ccTLDs for strong country branding; use subfolders if you want centralized authority and simpler operations.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Is the Search Console International Targeting report still available?",
+      "faq_description": "<p>No&mdash;Google deprecated it, but hreflang is still supported.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How does mobile affect international SEO?",
+      "faq_description": "<p>Google indexes primarily using the mobile version, so localized content must be complete on mobile.</p>",
+      "faq_publish": true
+    }
+  ],
+  "body": "<p>If your website is targeting multiple countries or languages, “doing SEO” the usual way isn’t enough in 2026. International SEO is about helping search engines (and users) land on the right version of your site—by language, region, and intent—without duplicate-content confusion or wasted crawl budget. In this international SEO implementation guide, you’ll get a practical, step-by-step setup that covers URL structure, hreflang, localization, indexing, and measurement. You’ll also get an international SEO implementation checklist you can hand to your dev team—so your global SEO rollout is clean, scalable, and built to perform in Google and beyond.</p>\n<div class=\"keyTakeWay\">\n<p><strong><span style=\"font-size:16px;\">Key takeaways</span></strong></p>\n<ul>\n<li>Pick one scalable international site structure (ccTLD, subfolder, or subdomain).</li>\n<li>Map markets by language + region (not “country only”).</li>\n<li>Implement hreflang correctly (including x-default for selectors/global pages).</li>\n<li>Localize content and on-page entities, not just translate text.</li>\n<li>Ensure mobile parity: Google indexes using the mobile version.</li>\n<li>Monitor indexing and performance by market with consistent reporting.</li>\n</ul>\n</div>\n<h2>International SEO implementation step by step</h2>\n<h3>Step 1: Decide what you’re targeting (countries, languages, or both)</h3>\n<p>Before any technical setup, define your international SEO scope:</p>\n<ul>\n<li><strong>Multi-lingual:</strong> same country, multiple languages (e.g., Canada: English + French)</li>\n<li><strong>Multi-regional:</strong> same language, multiple regions (e.g., English: US vs UK vs AU)</li>\n<li><strong>Both</strong>: different content by country and language (common for global brands)</li>\n</ul>\n<p><strong>Deliverable</strong>: a market map like en-US, en-GB, fr-CA, es-MX with priority tiers.</p>\n<h3>Step 2: Choose the best URL structure for global websites</h3>\n<p>Google supports multiple approaches for international site architecture.</p>\n<p>Pick one that matches your resources and long-term scalability:</p>\n<table border=\"1\" cellpadding=\"1\" cellspacing=\"1\" style=\"width:500px;\">\n<tbody>\n<tr>\n<td>\n<p><strong>Option</strong></p>\n</td>\n<td><strong>Example</strong></td>\n<td>\n<p><strong>Best for</strong></p>\n</td>\n<td>\n<p><strong>Watch-outs</strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong>ccTLD</strong></p>\n</td>\n<td>\n<p>example.de</p>\n</td>\n<td>\n<p>Strong country targeting, local trust</p>\n</td>\n<td>\n<p>Higher cost + SEO split across domains</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong>Subfolder</strong></p>\n</td>\n<td>\n<p>example.com/de/</p>\n</td>\n<td>\n<p>Centralized authority, easier ops</p>\n</td>\n<td>\n<p>Requires excellent hreflang + localization</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong>Subdomain</strong></p>\n</td>\n<td>\n<p>de.example.com</p>\n</td>\n<td>\n<p>Separate teams/tech stacks</p>\n</td>\n<td>\n<p>Often treated more “separate” in practice</p>\n</td>\n</tr>\n<tr>\n<td>\n<p><strong>Parameters</strong></p>\n</td>\n<td>\n<p>?lang=de</p>\n</td>\n<td>\n<p>Rare edge cases</p>\n</td>\n<td>\n<p>Harder to manage, higher risk of SEO issues</p>\n</td>\n</tr>\n</tbody>\n</table>\n<p><strong>Senior strategist tip:</strong> Most teams win with <strong>subfolders</strong> unless legal/brand reasons demand ccTLDs.</p>\n<p><strong>Also Read</strong>: <strong><a href=\"https://www.w3era.com/blog/seo/cctld-subdomain-subfolder-international-seo-decision/\">ccTLD vs Subdomain vs Subfolder for International SEO (With Decision Tree)</a></strong></p>\n<h3>Step 3: Build a clean localization plan (translation ≠ localization)</h3>\n<p>If you want rankings in-market, localization must reflect local entities and intent:</p>\n<ul>\n<li>Currency, units, shipping/returns, legal terms</li>\n<li>Local terminology (“trainers” vs “sneakers”), spelling, cultural norms</li>\n<li>Local proof: testimonials, addresses, policies, pricing</li>\n<li>Local SERP intent: informational vs commercial vs transactional</li>\n</ul>\n<p><strong>Entity optimization (for Google AI Overviews):</strong> reinforce market entities consistently—country, city, product category, brand terms, and locally used synonyms—across headings, body copy, internal links, and structured data.</p>\n<h3>Step 4: Implement hreflang the right way (the make-or-break step)</h3>\n<p>Hreflang tells Google which localized version to show for a user’s language/region.<br/>\r\n Use x-default for language selectors or global fallback pages.</p>\n<p><strong>Hreflang rules that prevent disasters</strong></p>\n<ul>\n<li>Return links must be reciprocal (each version references the others).</li>\n<li>Use valid language/region codes (e.g., en-GB, fr-CA).</li>\n<li>Don’t hreflang pages that are not true equivalents.</li>\n<li>Avoid auto-redirecting users based only on IP (offer a chooser).</li>\n</ul>\n<p><strong>Where to place hreflang</strong></p>\n<ul>\n<li>HTML &lt;link rel=\"alternate\" hreflang=\"…\"&gt;</li>\n<li>HTTP headers (for PDFs/non-HTML)</li>\n<li>XML sitemaps (often best at scale)</li>\n</ul>\n<p><strong>Also Read</strong>: <strong><a href=\"https://www.w3era.com/blog/seo/complete-hreflang-seo-guide/\">The Complete Hreflang Implementation Guide</a></strong></p>\n<h3>Step 5: Make sure Google can crawl and index every market version</h3>\n<p>International SEO fails when Google can’t reliably crawl localized pages.</p>\n<p><strong>Technical checks</strong></p>\n<ul>\n<li>Each locale has indexable URLs (no accidental noindex, canonical conflicts, or blocked resources)</li>\n<li>Canonicals are correct (self-canonical per locale unless there’s a deliberate reason)</li>\n<li>Internal links point to the right locale version (avoid always linking to US pages)</li>\n<li>Locale sitemaps are accurate and updated</li>\n</ul>\n<p>Google’s international SEO guidance emphasizes clearly telling Google about localized versions and how locale-adaptive pages are crawled.</p>\n<h3>Step 6: Ensure mobile parity (Google indexes via mobile)</h3>\n<p>Google uses the mobile version of your content for indexing and ranking (mobile-first indexing).</p>\n<p>That means your localized pages must have:</p>\n<ul>\n<li>Same primary content on mobile and desktop</li>\n<li>Same internal links and structured data</li>\n<li>Fast performance in target regions (CDN + caching matters)</li>\n</ul>\n<h3>Step 7: Add structured data that matches each market</h3>\n<p>For AI Overviews and richer understanding, structured data should be locale-consistent:</p>\n<ul>\n<li>Organization (same brand identity, consistent global info)</li>\n<li>LocalBusiness (if you have physical locations)</li>\n<li>Product, Offer (currency, availability), FAQPage (if used)</li>\n<li>Local address formats where applicable</li>\n</ul>\n<p><strong>Avoid</strong>: mixing currencies, availability, or contact details across regions on the same page.</p>\n<h3>Step 8: Measure performance by country + language (and don’t rely on old reports)</h3>\n<p>Google deprecated the <strong>International Targeting</strong> report in Search Console.</p>\n<p>So measurement should be built around:</p>\n<ul>\n<li>Search Console performance by country/page folder</li>\n<li>Indexing reports + sitemap coverage</li>\n<li>Rank tracking by market (local SERPs)</li>\n<li>Analytics segmentation by locale folder/subdomain/domain</li>\n</ul>\n<p><strong>Related Services</strong>: <strong><a href=\"https://www.w3era.com/seo/services/international-seo/\">360 International SEO Services</a></strong></p>\n<h2>International SEO implementation checklist</h2>\n<p>Use this as your <strong>international SEO implementation checklist</strong> for launch readiness:</p>\n<ul>\n<li>Market map created (language + region + priority tier)</li>\n<li>URL structure finalized (ccTLD/subfolder/subdomain) and consistent</li>\n<li>Local keyword research completed per market intent</li>\n<li>Localization completed (not just translation)</li>\n<li>Hreflang implemented + validated + includes x-default where needed</li>\n<li>Canonicals correct per locale (no cross-canonical mistakes)</li>\n<li>Locale sitemaps created and submitted</li>\n<li>Mobile content parity verified (mobile-first indexing readiness)</li>\n<li>Structured data localized and consistent</li>\n<li>Reporting dashboards segmented by locale + goals</li>\n</ul>\n<h2>Common implementation pitfalls to avoid</h2>\n<ul>\n<li>Using one English page for all English-speaking countries (intent differs)</li>\n<li>Auto-redirecting by IP with no user choice</li>\n<li>Copy-pasting keywords across regions (local terminology changes)</li>\n<li>Hreflang to non-equivalent pages (Google ignores or misinterprets signals)</li>\n<li>Wrong canonical strategy (accidentally de-indexing local pages)</li>\n</ul>\n<h2>How W3era can help with international SEO setup</h2>\n<p>International SEO isn’t just a checklist—it’s a system where URL structure, hreflang, localization, internal linking, and <strong><a href=\"https://www.w3era.com/seo/services/technical-seo/\">technical SEO</a></strong> must align. W3era helps you plan the right global architecture, implement hreflang at scale, localize content with entity consistency, and build market-level reporting so every region can grow without harming another.</p>\n<p>Whether you’re launching new countries or fixing a messy global setup, we focus on clean implementation that search engines can understand—and users actually trust.</p>\n<h2>Conclusion</h2>\n<p>A strong international SEO setup comes down to clarity: clear market targets, a scalable URL structure, correct hreflang, localized content, and technical foundations that Google can crawl and index reliably. When those pieces work together, your global pages stop competing with each other—and start ranking in the markets you actually care about.</p>\n<p>Want a faster, safer rollout? Contact W3era for a <strong><a href=\"https://www.w3era.com/get-a-free-seo-audit/\">free international SEO site audit</a></strong>—we’ll pinpoint structural, hreflang, and localization gaps and give you a prioritized fix plan.</p>\n<p><strong>People Also Read</strong>: <strong><a href=\"https://www.w3era.com/blog/seo/what-is-international-seo-and-how-to-do-it/\">What Is International SEO and How to Do It: A Complete Guide for Global Businesses</a></strong></p>",
+  "summary": "If your website is targeting multiple countries or languages, “doing SEO” the usual way isn’t enough in 2026. International SEO is about helping search engines (and users) land on the right version of your site—by langua",
+  "is_favourite": false,
+  "canonical_url": "https://www.w3era.com/blog/seo/implement-international-seo-website/",
+  "seo_meta": {
+    "slug": "blog/seo/implement-international-seo-website",
+    "title": "International SEO Implementation | SEO Guide",
+    "description": "Learn how to implement international SEO step by step: URL structure, hreflang, localization, mobile readiness, and a checklist for global rankings.",
+    "authors": "Ashwini Rao",
+    "hreflang": "x-default",
+    "openGraph": {
+      "type": "article",
+      "title": "International SEO Implementation | SEO Guide",
+      "description": "Learn how to implement international SEO step by step: URL structure, hreflang, localization, mobile readiness, and a checklist for global rankings.",
+      "authors": [
+        "Ashwini rao"
+      ],
+      "publishedTime": "2026-02-06T11:46:36"
+    },
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "twitter": {
+      "title": "International SEO Implementation | SEO Guide",
+      "description": "Learn how to implement international SEO step by step: URL structure, hreflang, localization, mobile readiness, and a checklist for global rankings."
+    },
+    "blog": {
+      "id": 1109,
+      "page": "blog",
+      "image": "https://www.w3era.com/media/images/how-to-implement-international-seo-for-your-website_6rCeqpP.webp",
+      "created_at": "2026-02-05T16:12:33.310611"
+    },
+    "scripts": [
+      {
+        "type": "application/ld+json",
+        "content": {
+          "@graph": {
+            "@type": "BlogPosting",
+            "author": {
+              "name": "Ashwini Rao",
+              "@type": "Person",
+              "image": {
+                "@id": "https://www.w3era.com/media/Author/ashwini-rao-seo-head.webp",
+                "@type": "ImageObject",
+                "inLanguage": "en-US"
+              },
+              "description": "Ashwini Rao possesses extensive experience as an SEO Expert at W3era. She can provide sustainable organic growth through the accurate execution of technical SEO skills in association with content optimization techniques."
+            },
+            "@context": "https://schema.org",
+            "headline": "International SEO Implementation | SEO Guide",
+            "publisher": {
+              "logo": {
+                "url": "https://www.w3era.com/_next/image/?url=%2Fimages%2Flogo.png&w=256&q=75",
+                "@type": "ImageObject"
+              },
+              "name": "W3era",
+              "@type": "Organization"
+            },
+            "mainEntity": {
+              "name": "International SEO Implementation FAQs",
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "name": "What’s the first step in international SEO implementation?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "The first step in international SEO implementation is defining your target markets by language and region, followed by choosing a scalable URL structure that supports future growth.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Do I need hreflang for multiple countries?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Yes. If your website serves different regional or language versions, hreflang is strongly recommended to help search engines show the correct page and prevent wrong-country rankings.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Should I use ccTLDs or subfolders?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Use ccTLDs if strong country branding and separation are required. Subfolders are ideal when you want shared domain authority, easier management, and faster international scaling.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Is the Search Console International Targeting report still available?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "No. Google has deprecated the International Targeting report, but hreflang annotations are still fully supported and should be implemented correctly.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How does mobile affect international SEO?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Google uses mobile-first indexing, so all localized pages must include complete content, structured data, and internal links on the mobile version to rank properly.",
+                    "@type": "Answer"
+                  }
+                }
+              ]
+            },
+            "dateModified": "2026-02-05",
+            "datePublished": "2026-02-05",
+            "mainEntityOfPage": {
+              "@id": "https://www.w3era.com/blog/seo/implement-international-seo-website/",
+              "@type": "WebPage"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

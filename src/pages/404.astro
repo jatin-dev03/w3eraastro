@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/layout/SiteHeader.astro';
+import SiteFooter from '../components/layout/SiteFooter.astro';
+---
+<BaseLayout title="404 - Page Not Found | W3era" noindex={true} bodyClass="w3-v2-root">
+  <SiteHeader />
+  <main id="main-content" class="min-h-[65vh] flex flex-col items-center justify-center px-6 py-24 text-center bg-white">
+    <p class="text-xs font-bold uppercase tracking-[0.14em] text-[#1090D0]">404 Error</p>
+    <h1 class="mt-3 text-4xl sm:text-5xl font-bold text-[#100E2E]">Page Not Found</h1>
+    <p class="mt-4 max-w-md text-base text-[#535353]">
+      The page you are looking for may have been moved or does not exist.
+    </p>
+    <div class="mt-8 flex flex-wrap justify-center gap-4">
+      <a
+        href="/"
+        class="px-6 py-3 rounded-full bg-[#EF1649] hover:bg-[#DA103F] text-white text-sm font-semibold transition-colors"
+      >
+        Back to Homepage
+      </a>
+      <a
+        href="/contact-us/"
+        class="px-6 py-3 rounded-full border border-slate-200 text-[#100E2E] hover:bg-[#F1F8FC] text-sm font-semibold transition-colors"
+      >
+        Contact Us
+      </a>
+    </div>
+  </main>
+  <SiteFooter />
+</BaseLayout>

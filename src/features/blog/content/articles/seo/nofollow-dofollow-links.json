@@ -1,0 +1,376 @@
+{
+  "id": 1596,
+  "page": "blog",
+  "slug_link": "nofollow-dofollow-links",
+  "tag": {},
+  "image": "https://www.w3era.com/media/images/Nofollow_vs._Dofollow_Links_Whats_the_Difference_and_How_Do_They_Affect_SEO.webp",
+  "image_alt": "Nofollow vs. Dofollow Links What’s the Difference and How Do They Affect SEO",
+  "excel_upload": null,
+  "title": "Nofollow vs. Dofollow Links: What’s the Difference and How Do They Affect SEO?",
+  "blog_date": "2026-09-17",
+  "faq_title": "FAQs",
+  "category": "SEO",
+  "category_slug": "seo",
+  "reading_time": 5,
+  "tag_blogs": [
+    {
+      "id": 833,
+      "title": "Google Clarifies AEO & GEO for AI Search: You Need to Know Everything",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-clarifies-aeo-and-geo-ai-search-era",
+      "blog_date": "2026-12-04",
+      "image": "https://www.w3era.com/media/images/W3Era-AEO-GEO-AI-Search-Feature-Image.webp",
+      "image_alt": "Google Clarifies AEO & GEO for AI Search",
+      "summary": ""
+    },
+    {
+      "id": 378,
+      "title": "The Future of Search: How AI is Personalizing Search Intent",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "future-of-search-how-ai-personalizing-search-intent",
+      "blog_date": "2026-12-03",
+      "image": "https://www.w3era.com/media/images/ai_personalized_search_original_feature_1024x462.webp",
+      "image_alt": "The Future of Search: How AI is Personalizing Search Intent",
+      "summary": "The future of search is AI-driven, focusing on personalized, intuitive results that anticipate user needs while addressing ethical concerns like privacy and bias. Businesses must adapt by prioritizing user-centric content, transparency, and ethical AI practices to stay competitive in this evolving landscape."
+    },
+    {
+      "id": 1636,
+      "title": "How to Choose Your Next Service Area Using Search Demand and Booked Jobs",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "how-to-choose-your-next-service-area",
+      "blog_date": "2026-11-25",
+      "image": "https://www.w3era.com/media/images/how-to-choose-your-next-service-area.webp",
+      "image_alt": "How to Choose a Service Area for Your Business",
+      "summary": ""
+    },
+    {
+      "id": 1277,
+      "title": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "forum-posting-sites-list",
+      "blog_date": "2026-11-28",
+      "image": "https://www.w3era.com/media/images/Forum_Posting_Sites_List_for_SEO_2027_High-Authority_Forum_Submission_Sites_1.webp",
+      "image_alt": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "summary": ""
+    }
+  ],
+  "blog_author": {
+    "name": "Vikash Bharia",
+    "slug": "vikash-bharia",
+    "designation": "Digital Marketing Head",
+    "profile_image": "https://www.w3era.com/media/Author/vikash-bharia-department-head.webp",
+    "description": "<div>As the W3era Head of Digital Marketing, Vikash Bharia oversees a multinational team of more than 150 marketing experts and has delivered more than 10,000 campaigns across industries with success. Vikash comes with a background in paid and organic channels, which enables him to develop and execute integrated campaigns that yield awareness, engagement, and return on investment. Vikash is defined by futuristically inclined leadership and is strongly results-driven.</div>"
+  },
+  "recent_news": [
+    {
+      "id": 1604,
+      "title": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "category": {
+        "id": 21,
+        "name": "Digital Marketing",
+        "category_slug": "digital-marketing",
+        "description": null,
+        "news_description": null
+      },
+      "slug_link": "dpdp-act-2026",
+      "blog_date": "2026-09-26",
+      "image": "https://www.w3era.com/media/images/How-Indias-New-Data-Privacy-Rules-Are-Changing-Digital-Marketing.jpg?format=webp&quality=40",
+      "image_alt": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "summary": ""
+    },
+    {
+      "id": 1511,
+      "title": "Google Adds New FAQ Section to AI Max Help Document, And Quietly Removes API Warning",
+      "category": {
+        "id": 23,
+        "name": "Google Updates",
+        "category_slug": "google-updates",
+        "description": "<h1>Stay Ahead with the Latest Google Algorithm Updates</h1>\r\n\r\n<p>Google constantly refines its search algorithm to deliver more relevant and trustworthy results&mdash;impacting everything from rankings to visibility. In this blog category, we break down every major Google update, from core algorithm changes to spam filters and helpful content rollouts. Whether you&rsquo;re an SEO expert or a business owner, understanding these updates helps you adapt faster, avoid penalties, and maintain your competitive edge. Learn how each change affects site performance, what actions to take, and how to future-proof your SEO strategy in a rapidly evolving search landscape.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-ai-max-faq-update",
+      "blog_date": "2026-07-09",
+      "image": "https://www.w3era.com/media/images/google-ai-max-faq-update.webp",
+      "image_alt": "Google AI Max FAQ Update",
+      "summary": ""
+    },
+    {
+      "id": 1506,
+      "title": "Google Search Console Now Lets Creators Track Instagram, TikTok, X, and YouTube Performance",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-search-console-social-performance",
+      "blog_date": "2026-07-08",
+      "image": "https://www.w3era.com/media/images/google-search-console-social-performance.webp",
+      "image_alt": "Google Search Console Social Performance",
+      "summary": ""
+    },
+    {
+      "id": 1501,
+      "title": "Google Confirms It Does Not Use llms-author.txt or Content-Signal Headers",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-lcp-fixes",
+      "blog_date": "2026-07-07",
+      "image": "https://www.w3era.com/media/images/google-lcp-fixes.webp",
+      "image_alt": "Google LCP Fixes",
+      "summary": ""
+    },
+    {
+      "id": 1490,
+      "title": "Google Business Profile Review Penalties Are Now Additive  Repeat Violations, Double the Restriction",
+      "category": {
+        "id": 26,
+        "name": "Local Seo",
+        "category_slug": "local-seo",
+        "description": "<h1>Local SEO Blog: Dominate Your Local Market</h1>\r\n\r\n<p>Targeting customers in a specific region? Our Local SEO blog shares everything from Google Business Profile optimization to citation building and local link strategies. Learn how to rank for &ldquo;near me&rdquo; searches, improve map pack visibility, and turn local traffic into loyal customers.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-business-profile-review-penalties",
+      "blog_date": "2026-07-04",
+      "image": "https://www.w3era.com/media/images/google-business-profile-review-penalties.webp",
+      "image_alt": "google-business-profile-review-penalties",
+      "summary": ""
+    }
+  ],
+  "blog_faq": [
+    {
+      "faq_title": "Do nofollow links have SEO value?",
+      "faq_description": "<p>They should not be treated as equivalent to normal followed links, but they can still provide <a href=\"https://www.w3era.com/blog/seo/referring-domains/\"><strong>referring traffic domains</strong></a>, exposure and other indirect benefits.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Can Google crawl a nofollow link?",
+      "faq_description": "<p>A nofollow link can be qualified so that Google generally does not follow it in the normal way, but the destination may still be discovered through other sources such as sitemaps or links from other websites.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Should internal links be nofollow?",
+      "faq_description": "<p>Generally, normal internal links should remain crawlable. Nofollow should not be used as a general replacement for proper internal architecture or indexing controls.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What is rel=\"sponsored\"?",
+      "faq_description": "<p>It is the link qualification Google recommends for advertisements and paid or sponsored placements.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What is rel=\"ugc\"?",
+      "faq_description": "<p>It is a link qualification recommended for user-generated content such as forum posts and comments.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Do I need a specific ratio of dofollow and nofollow backlinks?",
+      "faq_description": "<p>No universal ratio applies to every website. Focus on earning relevant and natural links rather than trying to hit a fixed percentage.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Are paid links allowed?",
+      "faq_description": "<p>Paid links used for advertising or sponsorship can exist, but links intended to manipulate rankings need to be appropriately qualified. Google&#39;s spam policies specifically address paid links and other manipulative link practices.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How can I check whether a link is nofollow?",
+      "faq_description": "<p>Inspect the link&#39;s HTML and look for the rel attribute. You can also use an SEO crawler to audit link attributes across a larger website.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Is dofollow an HTML attribute?",
+      "faq_description": "<p>No. &ldquo;Dofollow&rdquo; is an SEO term for a normal link that does not have a qualifying rel attribute.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What is a nofollow link?",
+      "faq_description": "<p>A nofollow link contains rel=&quot;nofollow&quot; and tells Google that you do not want the normal association between your site and the linked page or would prefer Google not to crawl that destination from your site.</p>",
+      "faq_publish": true
+    }
+  ],
+  "body": "<p>Nofollow and dofollow are two terms commonly used in SEO to describe how search engines may treat links. A <strong>dofollow link</strong> is the informal SEO term for a normal link without a qualifying rel attribute, while a <strong>nofollow link</strong> uses rel=\"nofollow\" to tell search engines not to associate the linking site with the destination in the normal way.</p>\n<p>The important distinction is that <strong>“dofollow” is not an actual HTML attribute</strong>. A normal crawlable link does not need rel=\"dofollow\".</p>\n<p>Nofollow is also not the same as “a useless link.” Nofollow links can still send referral traffic, expose a brand to new audiences, and provide useful context around a website's online presence. Google also treats nofollow, ugc, and sponsored as link-qualification signals rather than a simple system where every qualified link is guaranteed to be ignored forever.</p>\n<p> </p>\n<h2><span style=\"font-size:16px;\"><strong>Key Takeaways</strong></span></h2>\n<div class=\"keyTakeWay\" style=\"margin-top: 30px;\">\n<ul>\n<li><strong>Dofollow</strong> is an SEO term for a normal link that does not contain a qualifying rel attribute.</li>\n<li>There is no standard HTML attribute called rel=\"dofollow\".</li>\n<li><strong>Nofollow</strong> is implemented with rel=\"nofollow\".</li>\n<li>Nofollow does not mean a link has zero value.</li>\n<li>Google recommends rel=\"sponsored\" for paid or advertising links.</li>\n<li>Google recommends rel=\"ugc\" for links placed in user-generated content such as comments and forums.</li>\n<li>Google says regular <a href=\"https://www.w3era.com/blog/seo/what-are-editorial-links/\"><strong>editorial links</strong></a> generally do not need a rel qualification.</li>\n<li>Nofollow should not be used automatically on every external link.</li>\n<li>Internal links generally should not be nofollowed simply to control SEO value.</li>\n<li>There is no universal “ideal” ratio of nofollow to dofollow backlinks.</li>\n<li>Link relevance, context, quality, and natural acquisition matter more than chasing a particular link attribute.</li>\n</ul>\n</div>\n<h2><strong>What Is a Dofollow Link?</strong></h2>\n<p>A <strong>dofollow link</strong> is the informal SEO name for a normal hyperlink that does not contain a nofollow, sponsored, or ugc qualification.</p>\n<p>For example:</p>\n<p>&lt;a href=\"https://example.com/seo-guide\"&gt;</p>\n<p>SEO guide</p>\n<p>&lt;/a&gt;</p>\n<p>There is no rel=\"dofollow\" here.</p>\n<p>This is simply a standard HTML link. SEO professionals commonly call it a <strong>dofollow</strong> or <strong>followed</strong> link because it is not explicitly qualified with one of the rel values used to signal a special relationship.</p>\n<p>Google's documentation explains that regular links that you expect Google to crawl and process without qualification do not need a rel attribute.</p>\n<h3><strong>Why Do Dofollow Links Matter?</strong></h3>\n<p>Links can help search engines:</p>\n<ul>\n<li>Discover pages</li>\n<li>Understand relationships between pages</li>\n<li>Understand the context of linked content</li>\n<li>Evaluate relevance</li>\n<li>Transfer certain link-related signals</li>\n<li>Navigate a website and its content structure</li>\n</ul>\n<p>Google states that it uses links as a signal when determining page relevance and for discovering new pages to crawl.</p>\n<p>However, a dofollow link should not be interpreted as a guaranteed ranking boost.</p>\n<p>The effect of a link depends on factors such as:</p>\n<ul>\n<li>Relevance of the linking page</li>\n<li>Relevance of the destination</li>\n<li>Context surrounding the link</li>\n<li>Quality of the source</li>\n<li>Naturalness of the link</li>\n<li>The broader backlink profile</li>\n<li>How Google's ranking systems evaluate the pages and links involved</li>\n</ul>\n<p>Therefore, <strong>one highly relevant editorial link can be more meaningful than dozens of unrelated links</strong>.</p>\n<h2><strong>What Is a Nofollow Link?</strong></h2>\n<div style=\"width:100%;margin:28px 0 32px;border:1px solid #e2e8f0;border-left:3px solid #e51d48;border-radius:7px;background:#f8fafc;overflow:hidden;box-sizing:border-box;box-shadow:0 3px 12px rgba(11,31,68,.05);\">\n<div style=\"display:flex;align-items:center;min-height:40px;padding:0 16px;background:#0b1f44;box-sizing:border-box;\"><span style=\"color:#fff;font-size:13px;line-height:1;font-weight:700;\">Example </span></div>\n<pre style=\"margin:0;padding:18px 20px;background:#f4f7fb;overflow-x:auto;box-sizing:border-box;\">\r\n<code style=\"color:#17233c;font-family:Consolas,'Liberation Mono',monospace;font-size:14px;line-height:1.8;white-space:pre;\">&lt;a href=\"https://example.com/\" rel=\"nofollow\"&gt;\r\n  Example website\r\n&lt;/a&gt;</code></pre>\n</div>\n<p> </p>\n<p>A <strong>nofollow link</strong> uses the rel=\"nofollow\" attribute.</p>\n<p>Example:</p>\n<p>&lt;a href=\"https://example.com/\" rel=\"nofollow\"&gt;</p>\n<p>Example website</p>\n<p>&lt;/a&gt;</p>\n<p>The nofollow value tells Google that you do not want the linked page to be associated with your site, or that you would prefer Google not to crawl the linked page from your site.</p>\n<p>Google currently recommends using nofollow when other link-qualification values do not apply and you would rather Google not associate your site with the linked page or crawl it from your site.</p>\n<h3><strong>Why Was Nofollow Created?</strong></h3>\n<p>Nofollow became important because websites needed a way to qualify links that they did not necessarily want to endorse or pass normal ranking credit to.</p>\n<p>Common historical use cases include:</p>\n<ul>\n<li>Blog comments</li>\n<li>Forum posts</li>\n<li>Untrusted external links</li>\n<li>User-generated links</li>\n<li>Paid links</li>\n<li>Advertising relationships</li>\n</ul>\n<p>Over time, Google introduced more specific link attributes, particularly sponsored and ugc, so website owners can communicate the relationship behind a link more precisely.</p>\n<h2>Dofollow vs Nofollow: What's the Difference?</h2>\n<table>\n<tbody>\n<tr>\n<td><strong>Factor</strong></td>\n<td><strong>Dofollow / Standard Link</strong></td>\n<td><strong>Nofollow Link</strong></td>\n</tr>\n<tr>\n<td>HTML attribute</td>\n<td>No special rel required</td>\n<td>rel=\"nofollow\"</td>\n</tr>\n<tr>\n<td>Is “dofollow” an HTML attribute?</td>\n<td>No</td>\n<td>No</td>\n</tr>\n<tr>\n<td>Normal editorial link</td>\n<td>Yes</td>\n<td>Usually unnecessary</td>\n</tr>\n<tr>\n<td>Can provide referral traffic?</td>\n<td>Yes</td>\n<td>Yes</td>\n</tr>\n<tr>\n<td>Can help discovery?</td>\n<td>Yes</td>\n<td>The destination may still be discovered through other sources</td>\n</tr>\n<tr>\n<td>Link qualification</td>\n<td>None</td>\n<td>Explicitly qualified</td>\n</tr>\n<tr>\n<td>Common use</td>\n<td>Editorial/internal links</td>\n<td>Untrusted or specially qualified links</td>\n</tr>\n<tr>\n<td>Paid relationship</td>\n<td>Use sponsored</td>\n<td>nofollow is still acceptable</td>\n</tr>\n<tr>\n<td>User-generated link</td>\n<td>Use ugc where appropriate</td>\n<td>nofollow can also be used</td>\n</tr>\n<tr>\n<td>SEO value</td>\n<td>Can contribute link-related signals</td>\n<td>Should not be treated as equivalent to a normal link</td>\n</tr>\n<tr>\n<td>Recommended as a blanket setting?</td>\n<td>No</td>\n<td>No</td>\n</tr>\n</tbody>\n</table>\n<p>The biggest misconception is that the difference is simply:</p>\n<p><strong>Dofollow = good</strong></p>\n<p><strong>Nofollow = bad</strong></p>\n<p>That is not an accurate SEO model.</p>\n<p>A better model is:</p>\n<p><strong>Link relationship + relevance + context + quality + purpose = how useful the link may be.</strong></p>\n<h2>Is “Dofollow” an Actual HTML Attribute?</h2>\n<p>No.</p>\n<p>This is one of the most common misconceptions in beginner SEO.</p>\n<p>There is no standard:</p>\n<p>rel=\"dofollow\"</p>\n<p>attribute that you need to add to a normal link.</p>\n<p>A normal link can simply be:</p>\n<p>&lt;a href=\"https://example.com\"&gt;</p>\n<p>Example</p>\n<p>&lt;/a&gt;</p>\n<p>The absence of a qualifying rel value is what makes it a regular link.</p>\n<p>Google's documentation specifically shows that regular links do not need a rel attribute when no special qualification is required.</p>\n<p>So if someone tells you:</p>\n<p>“Add rel=dofollow to make Google follow the backlink.”</p>\n<p>that's technically incorrect.</p>\n<h2>How Does Google Treat Nofollow Links?</h2>\n<p>This is where older SEO explanations can become misleading.</p>\n<p>Google has changed how it handles qualified links over time. Today, nofollow, ugc, and sponsored are treated as signals that help Google understand the relationship between the linking page and the destination.</p>\n<p>Google also explains that pages linked with these attributes can still potentially be discovered through other methods, such as sitemaps or links from other websites.</p>\n<p>That means:</p>\n<p><strong>Nofollow does not mean “the destination can never be discovered.”</strong></p>\n<p>For example, imagine:</p>\n<p>Website A</p>\n<p>|</p>\n<p>| rel=\"nofollow\"</p>\n<p>↓</p>\n<p>Website B</p>\n<p>Google may discover Website B through:</p>\n<ul>\n<li>Another website</li>\n<li>An XML sitemap</li>\n<li>Internal links</li>\n<li>Other crawl paths</li>\n<li>Other known URLs</li>\n</ul>\n<p>Therefore, you should not use nofollow as a replacement for indexing controls.</p>\n<p>If you want to prevent indexing, Google recommends using the appropriate noindex mechanism. If you want to control crawling access, different mechanisms such as robots.txt may be relevant depending on the situation.</p>\n<h2>What Is Link Equity?</h2>\n<p><a href=\"https://www.w3era.com/blog/seo/link-equity-guide/\"><strong>Link equity</strong></a> is an SEO term used to describe the value or signals that can be associated with a hyperlink from one page to another.</p>\n<p>You may also hear related terms such as:</p>\n<ul>\n<li>Link authority</li>\n<li>Link value</li>\n<li><a href=\"https://www.w3era.com/blog/seo/what-is-link-juice/\"><strong>Link juice</strong></a></li>\n<li>PageRank</li>\n<li>Ranking signals</li>\n</ul>\n<p>These terms are related but should not be treated as interchangeable metrics.</p>\n<p>For example, a highly relevant editorial backlink from a respected website can provide useful signals and referral traffic, while a random link from an unrelated low-quality page may provide little practical value.</p>\n<h3><strong>What Can Influence the Value of a Link?</strong></h3>\n<p>Consider:</p>\n<ul>\n<li><strong>Topical relevance</strong><br/>\r\n\tDoes the linking page actually discuss a related subject?</li>\n<li><strong>Context</strong><br/>\r\n\tWhy is the link present?</li>\n<li><strong>Source quality</strong><br/>\r\n\tIs the linking page useful and trustworthy?</li>\n<li><strong>Destination relevance</strong><br/>\r\n\tDoes the linked page genuinely satisfy the user's next information need?</li>\n<li><strong>Anchor text</strong><br/>\r\n\tDoes the link text accurately describe the destination?</li>\n<li><strong>Placement</strong><br/>\r\n\tIs the link naturally integrated into useful content?</li>\n<li><strong>Overall link profile</strong><br/>\r\n\tDoes the backlink pattern appear natural rather than manipulated?</li>\n</ul>\n<p>This is why SEO should not be reduced to a simple “collect as many dofollow links as possible” strategy.</p>\n<h2>What Are rel=\"sponsored\" and rel=\"ugc\"?</h2>\n<p>Nofollow is not the only link qualification available.</p>\n<p>Google currently recommends more specific attributes when the relationship is known.</p>\n<h3>rel=\"sponsored\"</h3>\n<p>Use:</p>\n<p>&lt;a href=\"https://example.com\" rel=\"sponsored\"&gt;</p>\n<p>Example</p>\n<p>&lt;/a&gt;</p>\n<p>for advertising, paid placements, and other sponsored relationships.</p>\n<p>Google says sponsored is preferred for paid links, although nofollow remains an acceptable way to qualify them.</p>\n<div style=\"width:100%;margin:28px 0 32px;border:1px solid #e2e8f0;border-left:3px solid #e51d48;border-radius:7px;background:#fff;overflow:hidden;box-sizing:border-box;box-shadow:0 3px 12px rgba(11,31,68,.05);\">\n<div style=\"display:flex;align-items:center;min-height:40px;padding:0 16px;background:#0b1f44;box-sizing:border-box;\"><span style=\"color:#fff;font-size:13px;line-height:1;font-weight:700;\">Sponsored link example </span></div>\n<pre style=\"margin:0;padding:18px 20px;background:#f4f7fb;overflow-x:auto;box-sizing:border-box;\">\r\n<code style=\"color:#17233c;font-family:Consolas,'Liberation Mono',monospace;font-size:14px;line-height:1.8;white-space:pre;\">&lt;a href=\"https://example.com/\" rel=\"sponsored\"&gt;\r\n  Example company\r\n&lt;/a&gt;</code></pre>\n</div>\n<p>Examples include:</p>\n<ul>\n<li>Sponsored articles</li>\n<li>Paid placements</li>\n<li>Advertisements</li>\n<li>Commercial sponsorships</li>\n</ul>\n<h3>rel=\"ugc\"</h3>\n<p>Use:</p>\n<p>&lt;a href=\"https://example.com\" rel=\"ugc\"&gt;</p>\n<p>Example</p>\n<p>&lt;/a&gt;</p>\n<p>for links created within user-generated content.</p>\n<p>Examples include:</p>\n<ul>\n<li>Forum posts</li>\n<li>Blog comments</li>\n<li>Community discussions</li>\n<li>User-submitted content</li>\n</ul>\n<p>Google recommends ugc for links in user-generated content such as comments and forum posts.</p>\n<div style=\"width:100%;margin:28px 0 32px;border:1px solid #e2e8f0;border-left:3px solid #1677e8;border-radius:7px;background:#fff;overflow:hidden;box-sizing:border-box;box-shadow:0 3px 12px rgba(11,31,68,.05);\">\n<div style=\"display:flex;align-items:center;min-height:40px;padding:0 16px;background:#0b1f44;box-sizing:border-box;\"><span style=\"color:#fff;font-size:13px;line-height:1;font-weight:700;\">UGC link example </span></div>\n<pre style=\"margin:0;padding:18px 20px;background:#f4f7fb;overflow-x:auto;box-sizing:border-box;\">\r\n<code style=\"color:#17233c;font-family:Consolas,'Liberation Mono',monospace;font-size:14px;line-height:1.8;white-space:pre;\">&lt;a href=\"https://example.com/\" rel=\"ugc\"&gt;\r\n  Example resource\r\n&lt;/a&gt;</code></pre>\n</div>\n<h3>Quick Comparison</h3>\n<table>\n<tbody>\n<tr>\n<td><strong>Link type</strong></td>\n<td><strong>Recommended qualification</strong></td>\n</tr>\n<tr>\n<td>Normal editorial link</td>\n<td>No rel required</td>\n</tr>\n<tr>\n<td>Paid/sponsored link</td>\n<td>rel=\"sponsored\"</td>\n</tr>\n<tr>\n<td>User-generated link</td>\n<td>rel=\"ugc\"</td>\n</tr>\n<tr>\n<td>Untrusted or otherwise specially qualified link</td>\n<td>rel=\"nofollow\"</td>\n</tr>\n<tr>\n<td>Multiple applicable relationships</td>\n<td>Multiple values can be combined</td>\n</tr>\n</tbody>\n</table>\n<p>For example:</p>\n<p>&lt;a href=\"https://example.com\" rel=\"ugc nofollow\"&gt;</p>\n<p>Example</p>\n<p>&lt;/a&gt;</p>\n<p>Google supports multiple rel values when appropriate.</p>\n<h2>When Should You Use Nofollow Links?</h2>\n<p>Use nofollow when the relationship calls for it and you do not want the normal association between your site and the linked page.</p>\n<p>Common situations include:</p>\n<h3><strong>1. You do not trust the destination</strong></h3>\n<p>If you're linking to a site that you cannot confidently endorse, nofollow may be appropriate.</p>\n<h3><strong>2. The link does not fit a more specific qualification</strong></h3>\n<p>If the link isn't a paid placement or UGC link but you still want to qualify it, nofollow may be suitable.</p>\n<h3><strong>3. Certain user-generated links</strong></h3>\n<p>Depending on your implementation, user-generated links may use:</p>\n<p>rel=\"ugc\"</p>\n<p>or:</p>\n<p>rel=\"ugc nofollow\"</p>\n<h3><strong>4. Paid links</strong></h3>\n<p>For paid relationships, sponsored is Google's preferred qualification, although nofollow is still acceptable.</p>\n<h2>When Should You Use a Normal Dofollow/Standard Link?</h2>\n<p>A normal link is appropriate when you're linking naturally to a resource you are comfortable referencing.</p>\n<p>For example, suppose you're writing an SEO article and want to reference Google's documentation.</p>\n<p>You could use a standard link because you are citing a resource that is relevant to the subject.</p>\n<p>Google explicitly says you do not need to use nofollow on every external link. It recommends using nofollow when you do not trust the source rather than applying it universally.</p>\n<p>This is an important distinction:</p>\n<p><strong>External link ≠ automatically nofollow</strong></p>\n<p>and:</p>\n<p><strong>External link ≠ automatically dofollow for SEO purposes</strong></p>\n<p>The relationship and purpose of the link should determine how it is implemented.</p>\n<h2>Should Internal Links Be Nofollow?</h2>\n<p>Generally, normal internal links should remain standard crawlable links.</p>\n<div style=\"width:100%;margin:28px 0 32px;border:1px solid #e2e8f0;border-left:3px solid #1677e8;border-radius:7px;background:#fff;overflow:hidden;box-sizing:border-box;box-shadow:0 3px 12px rgba(11,31,68,.05);\">\n<div style=\"display:flex;align-items:center;min-height:40px;padding:0 16px;background:#0b1f44;box-sizing:border-box;\"><span style=\"color:#fff;font-size:13px;line-height:1;font-weight:700;\">Internal link example </span></div>\n<pre style=\"margin:0;padding:18px 20px;background:#f4f7fb;overflow-x:auto;box-sizing:border-box;\">\r\n<code style=\"color:#17233c;font-family:Consolas,'Liberation Mono',monospace;font-size:14px;line-height:1.8;white-space:pre;\">&lt;a href=\"/blog/seo/what-are-backlinks-guide/\"&gt;\r\n  What backlinks are\r\n&lt;/a&gt;</code></pre>\n</div>\n<p>For example:</p>\n<p>&lt;a href=\"/blog/seo/what-are-backlinks-guide/\"&gt;</p>\n<p>what backlinks are</p>\n<p>&lt;/a&gt;</p>\n<p>There is normally no reason to add:</p>\n<p>rel=\"nofollow\"</p>\n<p>simply because the link is internal.</p>\n<p>Internal links help users and search engines understand the relationship between pages.</p>\n<p>Google recommends using crawlable links and descriptive anchor text, and specifically says internal links can help users and Google understand your site and discover other pages.</p>\n<h3><strong>Do Not Use Nofollow as a Replacement for:</strong></h3>\n<ul>\n<li>noindex</li>\n<li>Canonicalization</li>\n<li>Robots.txt</li>\n<li>Proper internal architecture</li>\n<li>Removing unnecessary pages</li>\n</ul>\n<p>Each of these mechanisms solves a different problem.</p>\n<p>If a page should not appear in Google's index, use an appropriate indexing control rather than trying to achieve the same outcome by adding nofollow to internal links.</p>\n<h2>Are Nofollow Links Bad for SEO?</h2>\n<p>No.</p>\n<p>A nofollow link should not automatically be considered a bad link.</p>\n<p>Its value depends on what you are trying to achieve.</p>\n<p>For example, a nofollow link from a relevant publication could still generate:</p>\n<ul>\n<li>Referral traffic</li>\n<li>Brand awareness</li>\n<li>New visitors</li>\n<li>Audience discovery</li>\n<li>Business relationships</li>\n<li>Content exposure</li>\n<li>Potential secondary opportunities</li>\n</ul>\n<p>Imagine a major industry publication mentions your company and links to your website using rel=\"nofollow\".</p>\n<p>Even if that link is not treated like a standard followed editorial backlink, the publication's audience may still click it.</p>\n<p>Those visitors may then:</p>\n<ul>\n<li>Read your content</li>\n<li>Share your resources</li>\n<li>Mention your company elsewhere</li>\n<li>Link to your website from another publication</li>\n<li>Become potential customers</li>\n</ul>\n<p>So evaluating a link only by its dofollow or nofollow status can miss its actual business value.</p>\n<h2>Can Nofollow Links Help Rankings?</h2>\n<p>The safest answer is:</p>\n<p><strong>Do not treat a nofollow link as equivalent to a normal followed link for ranking purposes.</strong></p>\n<p>At the same time, do not assume that a nofollow link has absolutely no SEO relevance.</p>\n<p>Google treats link qualification attributes as signals, and the destination URL may also be discovered through other sources.</p>\n<p>More importantly, nofollow links can have indirect value through:</p>\n<ul>\n<li>Referral traffic</li>\n<li>Visibility</li>\n<li>Brand discovery</li>\n<li>Audience development</li>\n<li>Content exposure</li>\n<li>Natural link acquisition</li>\n</ul>\n<p>Therefore, the goal of <a href=\"https://www.w3era.com/blog/seo/what-is-link-building-guide/\"><strong>link building</strong></a> should not be:</p>\n<p>“Get 100% dofollow backlinks.”</p>\n<p>A better goal is:</p>\n<p><strong>Earn relevant, useful, natural links and mentions that support your website, audience, and content ecosystem.</strong></p>\n<h2>Dofollow vs Nofollow vs Sponsored vs UGC</h2>\n<table>\n<tbody>\n<tr>\n<td><strong>Attribute</strong></td>\n<td><strong>Primary purpose</strong></td>\n<td><strong>Example</strong></td>\n</tr>\n<tr>\n<td>Standard link</td>\n<td>Normal editorial/reference link</td>\n<td>Citing a useful SEO resource</td>\n</tr>\n<tr>\n<td>nofollow</td>\n<td>Qualify a link when you don't want normal association</td>\n<td>Untrusted external destination</td>\n</tr>\n<tr>\n<td>sponsored</td>\n<td>Identify paid or sponsored relationship</td>\n<td>Paid article placement</td>\n</tr>\n<tr>\n<td>ugc</td>\n<td>Identify user-generated link</td>\n<td>Forum or comment link</td>\n</tr>\n</tbody>\n</table>\n<p>The important thing is to choose the attribute based on the <strong>relationship</strong>, not simply because one option sounds better for SEO.</p>\n<h2>How to Check Whether a Link Is Nofollow or Dofollow</h2>\n<p>You don't need an expensive SEO tool to inspect an individual link.</p>\n<h3>Method 1: Inspect the HTML</h3>\n<p>Right-click the link and choose <strong>Inspect</strong>.</p>\n<p>Look for:</p>\n<h3><strong>Standard link</strong></h3>\n<p>&lt;a href=\"https://example.com\"&gt;</p>\n<p>Example</p>\n<p>&lt;/a&gt;</p>\n<h3><strong>Nofollow link</strong></h3>\n<p>&lt;a href=\"https://example.com\" rel=\"nofollow\"&gt;</p>\n<p>Example</p>\n<p>&lt;/a&gt;</p>\n<h3><strong>Sponsored link</strong></h3>\n<p>&lt;a href=\"https://example.com\" rel=\"sponsored\"&gt;</p>\n<p>Example</p>\n<p>&lt;/a&gt;</p>\n<h3><strong>UGC link</strong></h3>\n<p>&lt;a href=\"https://example.com\" rel=\"ugc\"&gt;</p>\n<p>Example</p>\n<p>&lt;/a&gt;</p>\n<p>This is the simplest way to understand what the page is actually implementing.</p>\n<h2>Method 2: View Page Source</h2>\n<p>You can also use:</p>\n<p><strong>Ctrl + U</strong></p>\n<p>Then search for:</p>\n<p>nofollow</p>\n<p>or:</p>\n<p>rel=</p>\n<p>This can help you identify how links are marked in the raw HTML.</p>\n<h2>Method 3: Use an SEO Crawler</h2>\n<p>For larger websites, manually inspecting thousands of links isn't practical.</p>\n<p>Tools such as:</p>\n<ul>\n<li>Screaming Frog</li>\n<li>Sitebulb</li>\n<li>Other backlink analysis platforms</li>\n</ul>\n<p>can help identify link attributes at scale.</p>\n<p>A crawler-based audit can help answer questions such as:</p>\n<ul>\n<li>Which pages contain nofollow links?</li>\n<li>Which internal links are nofollowed?</li>\n<li>Which external links are qualified?</li>\n<li>Which pages receive the most internal links?</li>\n<li>Which pages have very few internal links?</li>\n<li>Are important commercial pages receiving contextual internal links?</li>\n</ul>\n<p>For larger websites, this is much more useful than manually checking links one by one.</p>\n<h2>How to Find High-Quality Dofollow Backlink Opportunities</h2>\n<p>The goal of link building should not be to find websites that simply offer “dofollow <a href=\"https://www.w3era.com/blog/seo/what-are-backlinks-guide/\"><strong>backlinks</strong></a>.”</p>\n<p>Instead, evaluate the opportunity from several angles.</p>\n<h3>Step 1: Check topical relevance</h3>\n<p>Ask:</p>\n<p><strong>Does this website actually cover subjects related to my industry?</strong></p>\n<p>A relevant website is generally a stronger contextual fit than an unrelated site with a high third-party authority metric.</p>\n<h3>Step 2: Evaluate the actual page</h3>\n<p>Don't evaluate only the domain.</p>\n<p>Look at:</p>\n<ul>\n<li>Page topic</li>\n<li>Existing content</li>\n<li>Audience</li>\n<li>Search visibility</li>\n<li>Outbound links</li>\n<li>Editorial quality</li>\n<li>Context in which your link would appear</li>\n</ul>\n<h3>Step 3: Look for genuine editorial opportunities</h3>\n<p>Strong opportunities can include:</p>\n<ul>\n<li>Original research</li>\n<li>Expert contributions</li>\n<li><a href=\"https://www.w3era.com/blog/seo/what-is-digital-pr/\"><strong>Digital PR</strong></a></li>\n<li>Industry studies</li>\n<li>Useful resources</li>\n<li>Data-driven articles</li>\n<li>Editorial mentions</li>\n<li>Relevant partnerships</li>\n<li>Genuine guest contributions where appropriate</li>\n</ul>\n<h3>Step 4: Make the destination useful</h3>\n<p>A website is more likely to earn meaningful links when the destination page actually provides something worth referencing.</p>\n<p>That could be:</p>\n<ul>\n<li>Original research</li>\n<li>A detailed guide</li>\n<li>A unique data set</li>\n<li>A useful tool</li>\n<li>A practical framework</li>\n<li>A strong case study</li>\n<li>A genuinely helpful resource</li>\n</ul>\n<h3>Step 5: Think beyond the attribute</h3>\n<p>Instead of asking:</p>\n<p>“Is this link dofollow?”</p>\n<p>also ask:</p>\n<p>“Why would a real reader click this link?”</p>\n<p>That question produces a much healthier link-building strategy.</p>\n<h2>Are DA, DR and Authority Score the Same as Google's Authority?</h2>\n<p>No.</p>\n<p>SEO platforms provide their own proprietary metrics.</p>\n<p>For example:</p>\n<ul>\n<li>Domain Authority</li>\n<li>Domain Rating</li>\n<li>Authority Score</li>\n</ul>\n<p>can be useful for comparing websites within a particular tool, but they should not be presented as Google's official ranking metrics.</p>\n<p>A backlink should therefore not be evaluated using a single third-party score.</p>\n<p>Look at the complete context:</p>\n<p><strong>Relevance + quality + audience + editorial context + link placement + destination usefulness</strong></p>\n<h2>What Makes a High-Quality Backlink?</h2>\n<p>A <a href=\"https://www.w3era.com/blog/seo/high-quality-backlink/\"><strong>high-quality backlink</strong></a> is not simply a link from a website with a large authority score.</p>\n<p>Consider these characteristics:</p>\n<h3><strong>Relevant</strong></h3>\n<p>The source discusses a related subject.</p>\n<h3><strong>Contextual</strong></h3>\n<p>The link appears naturally within useful content.</p>\n<h3><strong>Editorial</strong></h3>\n<p>The website has a legitimate reason to reference the destination.</p>\n<h3><strong>Useful</strong></h3>\n<p>The destination genuinely helps the reader.</p>\n<h3><strong>Discoverable</strong></h3>\n<p>The linking page itself can be found and accessed by users and search engines.</p>\n<h3><strong>Natural</strong></h3>\n<p>The link was not created primarily to manipulate rankings.</p>\n<h3><strong>Appropriate anchor text</strong></h3>\n<p>The anchor describes the destination without unnatural keyword stuffing.</p>\n<p>Google recommends descriptive, concise and relevant anchor text and says the words surrounding a link also provide context. When building visibility in a specific market, those same principles apply to the wider SEO strategy, including <a href=\"https://www.w3era.com/seo/services/uk/\"><strong>SEO strategy services UK</strong></a> where geographic relevance and audience intent are important considerations.</p>\n<h2>What Is Anchor Text and Why Does It Matter?</h2>\n<p><a href=\"https://www.w3era.com/blog/seo/what-is-anchor-text/\"><strong>Anchor text</strong></a> is the visible text users click to follow a link.</p>\n<p>For example:</p>\n<p>&lt;a href=\"/seo-guide\"&gt;</p>\n<p>complete SEO guide</p>\n<p>&lt;/a&gt;</p>\n<p>The anchor text is:</p>\n<p><strong>complete SEO guide</strong></p>\n<p>Good anchor text should help the reader understand what they will find after clicking.</p>\n<p>Examples:</p>\n<h3><strong>Too generic</strong></h3>\n<p>Click here</p>\n<h3><strong>Better</strong></h3>\n<p>SEO audit guide</p>\n<h3><strong>More descriptive</strong></h3>\n<p>learn how to perform an SEO audit</p>\n<p>The anchor should remain natural.</p>\n<p>Google specifically recommends descriptive and reasonably concise anchor text and warns against cramming excessive keywords into links.</p>\n<p>For internal links, this becomes especially important because descriptive anchors help establish relationships between pages within the website.</p>\n<h2>What Is a Natural Backlink Profile?</h2>\n<p>There is no universal rule saying that a website needs:</p>\n<ul>\n<li>70% dofollow links</li>\n<li>30% nofollow links</li>\n</ul>\n<p>or any other fixed ratio.</p>\n<p>A natural backlink profile can contain many different types of links from:</p>\n<ul>\n<li>Editorial websites</li>\n<li>Industry publications</li>\n<li>Communities</li>\n<li>Forums</li>\n<li>Social platforms</li>\n<li>Directories</li>\n<li>Resource pages</li>\n<li>News websites</li>\n<li>Partners</li>\n<li>Reviews</li>\n<li>Sponsored relationships</li>\n<li>User-generated content</li>\n</ul>\n<p>The exact distribution varies by website, industry, audience and acquisition history.</p>\n<p>Therefore, chasing an arbitrary dofollow/nofollow percentage is usually less useful than building a diverse, relevant and natural link profile.</p>\n<h2>Common Nofollow and Dofollow Mistakes</h2>\n<h3>Mistake 1: Adding rel=\"dofollow\"</h3>\n<p>There is no need to do this.</p>\n<p>Normal links don't require a dofollow attribute.</p>\n<h3>Mistake 2: Treating every nofollow link as worthless</h3>\n<p>Nofollow links can still bring traffic, exposure and brand discovery.</p>\n<h3>Mistake 3: Nofollowing every external link</h3>\n<p>Google specifically advises against using nofollow on every external link. Use it when the relationship warrants it.</p>\n<h3>Mistake 4: Nofollowing normal internal links</h3>\n<p>Important internal links should generally remain crawlable and descriptive.</p>\n<h3>Mistake 5: Using nofollow to control indexing</h3>\n<p>Nofollow is not a substitute for noindex.</p>\n<h3>Mistake 6: Ignoring sponsored</h3>\n<p>Paid links should be appropriately qualified. Google prefers rel=\"sponsored\" for paid placements.</p>\n<h3>Mistake 7: Ignoring UGC links</h3>\n<p>Forums and comments can use rel=\"ugc\" where appropriate.</p>\n<h3>Mistake 8: Buying links purely to manipulate rankings</h3>\n<p>Google classifies buying or selling links for ranking purposes and several other manipulative link practices as link spam.</p>\n<h3>Mistake 9: Measuring link quality only by DA or DR</h3>\n<p>Third-party metrics are useful for analysis but shouldn't replace actual relevance and quality evaluation.</p>\n<h3>Mistake 10: Forcing exact-match anchor text everywhere</h3>\n<p>Anchor text should describe the destination naturally. Excessive keyword manipulation can create an unnatural link profile and can conflict with Google's spam policies.</p>\n<h2>Is a Nofollow Link Better Than No Link?</h2>\n<p>It depends on the objective.</p>\n<p>Suppose a relevant publication wants to mention your company but qualifies the link with nofollow.</p>\n<p>The link can still:</p>\n<ul>\n<li>Put your brand in front of a relevant audience</li>\n<li>Send referral visitors</li>\n<li>Increase exposure</li>\n<li>Help people discover your resources</li>\n<li>Create future relationship opportunities</li>\n</ul>\n<p>So the decision should not be:</p>\n<p><strong>Dofollow = valuable</strong></p>\n<p><strong>Nofollow = worthless</strong></p>\n<p>Instead:</p>\n<p><strong>Relevant link + useful context + appropriate relationship = potential value</strong></p>\n<h2>Should You Try to Get Only Dofollow Backlinks?</h2>\n<p>No.</p>\n<p>A more sustainable link-building strategy focuses on earning relevant mentions and links from appropriate sources.</p>\n<p>For example, an SEO agency might naturally earn links through:</p>\n<ul>\n<li>Original SEO research</li>\n<li>Industry surveys</li>\n<li>SEO case studies</li>\n<li>Digital PR campaigns</li>\n<li>Expert commentary</li>\n<li>Useful SEO resources</li>\n<li>Data studies</li>\n<li>Comprehensive guides</li>\n<li>Industry partnerships</li>\n<li>Community participation</li>\n</ul>\n<p>Some of these links may be followed, while others may be qualified.</p>\n<p>The objective should be <strong>building authority and visibility through genuinely useful content and relationships</strong>, not achieving a particular link-attribute ratio.</p>\n<h2>What Does Google Consider Link Spam?</h2>\n<p>Google's spam policies identify several manipulative link-building practices, including:</p>\n<ul>\n<li>Buying or selling links for ranking purposes</li>\n<li>Excessive reciprocal link exchanges</li>\n<li>Automated link creation</li>\n<li>Low-quality directory links</li>\n<li>Keyword-rich or hidden links</li>\n<li>Widely distributed template/footer links</li>\n<li>Manipulative forum-comment links</li>\n<li>Low-value content created primarily to manipulate ranking signals</li>\n</ul>\n<p>Google also states that paid advertising and sponsorship links can be used when they are appropriately qualified with nofollow or sponsored.</p>\n<p>This distinction is important:</p>\n<p><strong>Paid link placement itself isn't automatically the problem.</strong></p>\n<p>The problem is using links in ways that violate Google's policies by attempting to manipulate ranking signals.</p>\n<h2>A Simple Decision Framework for Link Attributes</h2>\n<p>When adding an outbound link, ask these questions in order.</p>\n<h3><strong>Is it a normal editorial/reference link?</strong></h3>\n<p><strong>Yes →</strong> Use a standard link.</p>\n<div style=\"width:100%;margin:30px 0;padding:22px 24px;border:1px solid #dfe6ef;border-radius:9px;background:#f8fafc;box-sizing:border-box;box-shadow:0 4px 16px rgba(11,31,68,.05);\">\n<div style=\"display:flex;align-items:center;gap:12px;margin-bottom:18px;\"><span style=\"display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#1677e8;color:#fff;font-size:17px;font-weight:700;\">✓ </span> <strong style=\"color:#0b1f44;font-size:18px;line-height:1.3;\"> Normal editorial link? </strong></div>\n<div style=\"padding:15px 18px;border-radius:7px;background:#fff;border-left:3px solid #1677e8;color:#303b4d;font-size:16px;line-height:1.6;\"><strong style=\"color:#1677e8;\">YES →</strong> Use a standard crawlable link.</div>\n<div style=\"margin-top:12px;padding:14px 18px;border-radius:7px;background:#fff;color:#596579;font-size:14px;line-height:1.6;\">No special <code style=\"color:#e51d48;\">rel</code> qualification is normally required.</div>\n</div>\n<h3><strong>Is it paid or sponsored?</strong></h3>\n<p><strong>Yes →</strong> Use rel=\"sponsored\".</p>\n<h3><strong>Is it user-generated?</strong></h3>\n<p><strong>Yes →</strong> Consider rel=\"ugc\".</p>\n<h3><strong>Is it an untrusted link or one you don't want your site associated with normally?</strong></h3>\n<p><strong>Yes →</strong> Use rel=\"nofollow\" where appropriate.</p>\n<h3><strong>Are multiple relationships applicable?</strong></h3>\n<p><strong>Yes →</strong> Multiple rel values can be combined.</p>\n<p>For example:</p>\n<p>&lt;a href=\"https://example.com\" rel=\"ugc nofollow\"&gt;</p>\n<p>Example</p>\n<p>&lt;/a&gt;</p>\n<p>Google supports multiple qualifying values.</p>\n<h2>Practical Examples</h2>\n<h3>Example 1: Blog citation</h3>\n<p>You're writing an SEO article and reference a reputable research study.</p>\n<p>&lt;a href=\"https://example.com/research\"&gt;</p>\n<p>SEO research study</p>\n<p>&lt;/a&gt;</p>\n<p>A normal editorial link is appropriate when there is no special relationship that needs qualification.</p>\n<h3>Example 2: Sponsored article</h3>\n<p>A company pays for an article placement.</p>\n<p>&lt;a href=\"https://example.com\" rel=\"sponsored\"&gt;</p>\n<p>Example company</p>\n<p>&lt;/a&gt;</p>\n<h3>Example 3: Forum post</h3>\n<p>A user posts a link inside a community discussion.</p>\n<p>&lt;a href=\"https://example.com\" rel=\"ugc\"&gt;</p>\n<p>Example resource</p>\n<p>&lt;/a&gt;</p>\n<h3>Example 4: Untrusted external resource</h3>\n<p>You reference a website but do not want to associate your site with it in the normal way.</p>\n<p>&lt;a href=\"https://example.com\" rel=\"nofollow\"&gt;</p>\n<p>External resource</p>\n<p>&lt;/a&gt;</p>\n<h3>Example 5: Internal SEO article</h3>\n<p>You have an article about backlinks and want to explain link building.</p>\n<p>&lt;a href=\"/blog/seo/what-is-link-building-guide\"&gt;</p>\n<p>link building</p>\n<p>&lt;/a&gt;</p>\n<p>A normal internal link is generally appropriate.</p>\n<h2>How Nofollow and Dofollow Fit Into a Modern SEO Strategy</h2>\n<p>Modern SEO should not treat links as isolated technical objects.</p>\n<p>Think of the system as:</p>\n<p><strong>Content → Relevance → Entities → Context → Internal links → External references → Authority → Discovery → Search visibility</strong></p>\n<p>A backlink is only one part of that system.</p>\n<p>For example, an SEO article about technical SEO may naturally link to a technical SEO resource. A link-building guide may reference an editorial-link guide. A page about anchor text may connect to a backlink guide.</p>\n<p>This creates a connected information architecture that helps both users and search engines understand relationships between pages.</p>\n<p>Google recommends using descriptive internal links to help users and Google understand a site's content and discover other pages. Google recommends using descriptive internal links to help users and Google understand a site's content and discover other pages. For businesses targeting the US market, the same principles can be applied across localized content, internal linking, authority building, and search visibility as part of a broader <a href=\"https://www.w3era.com/seo/services/usa/\"><strong>SEO strategy in the USA</strong></a>.</p>\n<div style=\"width:100%;margin:55px 0 50px;padding:42px 25px;background:linear-gradient(110deg,#1497d4 0%,#4f78b5 38%,#a03d83 65%,#f41446 100%);border-radius:18px;box-sizing:border-box;text-align:center;overflow:hidden;\">\n<h2 style=\"margin:0 0 14px;color:#fff;font-size:34px;line-height:1.25;font-weight:800;letter-spacing:-.5px;\">Ready to Turn Your Link Strategy Into SEO Growth?</h2>\n<p style=\"max-width:760px;margin:0 auto 25px;color:#fff;font-size:17px;line-height:1.65;font-weight:500;\">Build a stronger search presence with a data-driven SEO strategy covering content, technical SEO, internal linking, and authority building.</p>\n<a href=\"https://www.w3era.com/get-a-free-quote/\" style=\"display:inline-block;padding:13px 28px;background:linear-gradient(90deg,#f41446 0%,#ed1747 48%,#1497d4 100%);color:#fff;text-decoration:none;font-size:16px;line-height:1.2;font-weight:700;border-radius:30px;box-shadow:0 5px 15px rgba(0,0,0,.18);transition:all .25s ease;\">Get Your Free SEO Strategy </a></div>\n<h2>Conclusion</h2>\n<p>The difference between nofollow and dofollow links is more nuanced than the traditional:</p>\n<p><strong>“Dofollow passes SEO value, nofollow doesn't.”</strong></p>\n<p>A more accurate way to understand links is to look at their <strong>purpose, relationship, relevance, context and implementation</strong>.</p>\n<p>A normal editorial link does not need a rel attribute. A paid placement can use rel=\"sponsored\". User-generated links can use rel=\"ugc\". And rel=\"nofollow\" can be used when you do not want to associate your site with a destination or prefer Google not to crawl that destination from your site.</p>\n<p>For SEO, the goal should not be to collect as many dofollow links as possible.</p>\n<p>The stronger strategy is to build a website that deserves to be referenced, create genuinely useful content, earn relevant links and mentions, maintain a strong internal linking structure, and use link attributes according to the actual relationship behind each link.</p>\n<p>That approach creates a healthier link ecosystem for both users and search engines.</p>",
+  "summary": "Nofollow and dofollow are two terms commonly used in SEO to describe how search engines may treat links. A dofollow link is the informal SEO term for a normal link without a qualifying rel attribute, while a nofollow lin",
+  "is_favourite": false,
+  "canonical_url": "https://www.w3era.com/blog/seo/nofollow-dofollow-links/",
+  "seo_meta": {
+    "slug": "blog/seo/nofollow-dofollow-links",
+    "title": "Nofollow vs Dofollow Links: Difference & SEO Impact",
+    "description": "Learn the difference between nofollow and dofollow links, how Google treats them, when to use each, and their impact on SEO.",
+    "authors": "Vikash Bharia",
+    "hreflang": "x-default",
+    "openGraph": {
+      "type": "article",
+      "title": "Nofollow vs Dofollow Links: Difference & SEO Impact",
+      "description": "Learn the difference between nofollow and dofollow links, how Google treats them, when to use each, and their impact on SEO.",
+      "authors": [
+        "Vikash Bharia"
+      ],
+      "publishedTime": "2026-09-17T13:21:48"
+    },
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "blog": {
+      "id": 1596,
+      "page": "blog",
+      "image": "https://www.w3era.com/media/images/Nofollow_vs._Dofollow_Links_Whats_the_Difference_and_How_Do_They_Affect_SEO.webp",
+      "created_at": "2026-09-17T12:35:27.034199"
+    },
+    "scripts": [
+      {
+        "type": "application/ld+json",
+        "content": {
+          "@graph": [
+            {
+              "@type": "BlogPosting",
+              "image": "https://www.w3era.com/media/images/Nofollow_vs._Dofollow_Links_Whats_the_Difference_and_How_Do_They_Affect_SEO.webp",
+              "author": {
+                "name": "Vikash Bharia",
+                "@type": "Person",
+                "image": {
+                  "@id": "https://www.w3era.com/media/Author/vikash-bharia-department-head.webp",
+                  "@type": "ImageObject",
+                  "inLanguage": "en-US",
+                  "description": "As the W3era Head of Digital Marketing, Vikash Bharia oversees a multinational team of more than 150 marketing experts and has delivered more than 10,000 campaigns across industries with success. Vikash comes with a background in paid and organic channels, which enables him to develop and execute integrated campaigns that yield awareness, engagement, and return on investment. Vikash is defined by futuristically inclined leadership and is strongly results-driven."
+                }
+              },
+              "@context": "https://schema.org",
+              "headline": "Nofollow vs Dofollow Links: Difference & SEO Impact",
+              "publisher": {
+                "logo": {
+                  "url": "https://www.w3era.com/_next/image/?url=%2Fimages%2Flogo.png&w=256&q=75",
+                  "@type": "ImageObject"
+                },
+                "name": "W3era",
+                "@type": "Organization"
+              },
+              "dateModified": "2026-09-17",
+              "datePublished": "2026-09-17",
+              "mainEntityOfPage": {
+                "@id": "https://www.w3era.com/blog/seo/nofollow-dofollow-links/",
+                "@type": "WebPage"
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "name": "Do nofollow links have SEO value?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>They should not be treated as equivalent to normal followed links, but they can still provide <a href=\"https://www.w3era.com/blog/seo/referring-domains/\"><strong>referring traffic domains</strong></a>, exposure and other indirect benefits.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Can Google crawl a nofollow link?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>A nofollow link can be qualified so that Google generally does not follow it in the normal way, but the destination may still be discovered through other sources such as sitemaps or links from other websites.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Should internal links be nofollow?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Generally, normal internal links should remain crawlable. Nofollow should not be used as a general replacement for proper internal architecture or indexing controls.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What is rel=\"sponsored\"?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>It is the link qualification Google recommends for advertisements and paid or sponsored placements.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What is rel=\"ugc\"?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>It is a link qualification recommended for user-generated content such as forum posts and comments.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Do I need a specific ratio of dofollow and nofollow backlinks?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>No universal ratio applies to every website. Focus on earning relevant and natural links rather than trying to hit a fixed percentage.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Are paid links allowed?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Paid links used for advertising or sponsorship can exist, but links intended to manipulate rankings need to be appropriately qualified. Google&#39;s spam policies specifically address paid links and other manipulative link practices.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How can I check whether a link is nofollow?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Inspect the link&#39;s HTML and look for the rel attribute. You can also use an SEO crawler to audit link attributes across a larger website.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Is dofollow an HTML attribute?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>No. &ldquo;Dofollow&rdquo; is an SEO term for a normal link that does not have a qualifying rel attribute.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What is a nofollow link?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>A nofollow link contains rel=&quot;nofollow&quot; and tells Google that you do not want the normal association between your site and the linked page or would prefer Google not to crawl that destination from your site.</p>",
+                    "@type": "Answer"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

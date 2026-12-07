@@ -1,0 +1,134 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SiteHeader from '../../components/layout/SiteHeader.astro';
+import SiteFooter from '../../components/layout/SiteFooter.astro';
+import '../../components/shared/pages/ServiceV2/serviceV2.css';
+import ServiceHero from '../../features/services/components/sections/ServiceHero.astro';
+import ServiceProofAndContent from '../../features/services/components/sections/ServiceProofAndContent.astro';
+import { getIndustryListing } from '../../features/services/data-access/service-readers';
+import { stripHtml } from '../../lib/static-data';
+
+const { data, quicklinks, meta } = getIndustryListing();
+const heroGroup = data?.seo_industry?.[0] || {};
+const cards = Array.isArray(heroGroup?.card) ? heroGroup.card : [];
+
+const INDUSTRY_FAQS = [
+  {
+    id: 1,
+    question: 'What is industry-specific SEO?',
+    answer:
+      'Industry-specific SEO is a customized search engine optimization strategy designed for a particular business niche. It focuses on industry trends, customer search intent, competitors, and regulations to improve rankings, traffic, and conversions.',
+  },
+  {
+    id: 2,
+    question: 'Why do businesses need customized SEO strategies?',
+    answer:
+      'Every industry has different audiences, competition levels, and search behaviors. A tailored approach ensures better keyword targeting, relevant content, and higher conversion rates compared to generic SEO.',
+  },
+  {
+    id: 3,
+    question: 'Which industries benefit most from SEO?',
+    answer:
+      'Healthcare, legal, ecommerce, SaaS, real estate, hospitality, finance, and local service businesses all rely heavily on search visibility to attract customers and generate qualified leads.',
+  },
+  {
+    id: 4,
+    question: 'How long does industry SEO take to show results?',
+    answer:
+      'Industry SEO typically takes 3 to 6 months to show measurable improvements, depending on competition, website authority, and strategy execution.',
+  },
+  {
+    id: 5,
+    question: 'Does W3era provide SEO services for niche industries?',
+    answer:
+      'Yes, W3era creates customized strategies for specialized local services, B2B verticals, and ecommerce niches based on your audience behavior and market trends.',
+  },
+];
+
+const breadcrumbs = [{ label: 'SEO by Industry' }];
+---
+<BaseLayout
+  title={meta?.title || 'Industry-Specific SEO Services | W3era'}
+  description={meta?.description}
+  meta={meta}
+  bodyClass="w3-v2-root"
+>
+  <SiteHeader />
+  <main id="main-content">
+    <div class="w3-svc-root">
+      <ServiceHero
+        title={heroGroup?.title || 'Industry-Specific SEO Services'}
+        description={heroGroup?.description}
+        badgeText="50+ Industries Served · Tailored Search Playbooks"
+        primaryLabel="Get Industry SEO Proposal"
+        primaryHref="#service-proposal-form"
+        secondaryLabel="Explore All SEO Services"
+        secondaryHref="/seo/services/"
+        breadcrumbs={breadcrumbs}
+      />
+
+      <section class="bg-white py-14 sm:py-16 border-b border-slate-100">
+        <div class="w3-svc-container">
+          <div class="max-w-2xl mb-10">
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-[#F1F8FC] text-[#045E8B] text-xs font-semibold uppercase tracking-wide">
+              Specialized Verticals
+            </span>
+            <h2 class="mt-3 text-[26px] sm:text-[34px] font-bold text-[#333333] tracking-tight leading-[1.18]">
+              Explore SEO Strategies by{' '}
+              <span class="text-[#1090D0]">Your Industry</span>
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {cards.map((elem: any) => {
+              const slug = (elem.slug || '').replace(/^\/+|\/+$/g, '');
+              const href = slug ? `/seo-by-industry/${slug}/` : '/seo-by-industry/';
+              return (
+                <article class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-[0_6px_22px_rgba(16,14,46,0.03)] hover:border-[#1090D0]/50 transition-colors flex flex-col justify-between">
+                  <div>
+                    <div class="relative w-full aspect-[16/10] bg-[#F8FAFC] border-b border-slate-100 overflow-hidden">
+                      <img
+                        src={elem.image || '/images/casephoto.png'}
+                        alt={elem.image_alt || elem.title || 'Industry SEO'}
+                        loading="lazy"
+                        class="absolute inset-0 h-full w-full object-cover"
+                      />
+                    </div>
+                    <div class="p-5 sm:p-6">
+                      <h3 class="text-lg font-bold text-[#333333] leading-snug">
+                        {elem.title}
+                      </h3>
+                      {elem.description && (
+                        <p class="mt-2 text-sm text-[#535353] line-clamp-3 leading-relaxed">
+                          {stripHtml(elem.description)}
+                        </p>
+                      )}
+                    </div>
+                  </div>
+                  <div class="px-5 sm:px-6 pb-5 pt-3 border-t border-slate-100">
+                    <a
+                      href={href}
+                      class="inline-flex items-center gap-1.5 text-sm font-semibold text-[#DA103F] hover:underline"
+                    >
+                      <span>Explore Industry SEO</span>
+                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 12h14" />
+                        <path d="m12 5 7 7-7 7" />
+                      </svg>
+                    </a>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      <ServiceProofAndContent
+        quicklinks={quicklinks}
+        faqData={{ title: 'Industry SEO FAQs', cards: INDUSTRY_FAQS }}
+      />
+    </div>
+  </main>
+  <SiteFooter />
+</BaseLayout>

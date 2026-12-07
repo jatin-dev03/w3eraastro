@@ -1,0 +1,322 @@
+{
+  "id": 1289,
+  "page": "blog",
+  "slug_link": "schema-markup-types-complete-guide",
+  "tag": {},
+  "image": "https://www.w3era.com/media/images/Schema-Markup-Types-A-Complete-Guide-for-Every-Page-Type-2026.webp",
+  "image_alt": "Schema Markup Types: A Complete Guide for Every Page Type 2026",
+  "excel_upload": null,
+  "title": "Schema Markup Types: A Complete Guide for Every Page Type 2026",
+  "blog_date": "2026-05-11",
+  "faq_title": "FAQs",
+  "category": "SEO",
+  "category_slug": "seo",
+  "reading_time": 5,
+  "tag_blogs": [
+    {
+      "id": 833,
+      "title": "Google Clarifies AEO & GEO for AI Search: You Need to Know Everything",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-clarifies-aeo-and-geo-ai-search-era",
+      "blog_date": "2026-12-04",
+      "image": "https://www.w3era.com/media/images/W3Era-AEO-GEO-AI-Search-Feature-Image.webp",
+      "image_alt": "Google Clarifies AEO & GEO for AI Search",
+      "summary": ""
+    },
+    {
+      "id": 378,
+      "title": "The Future of Search: How AI is Personalizing Search Intent",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "future-of-search-how-ai-personalizing-search-intent",
+      "blog_date": "2026-12-03",
+      "image": "https://www.w3era.com/media/images/ai_personalized_search_original_feature_1024x462.webp",
+      "image_alt": "The Future of Search: How AI is Personalizing Search Intent",
+      "summary": "The future of search is AI-driven, focusing on personalized, intuitive results that anticipate user needs while addressing ethical concerns like privacy and bias. Businesses must adapt by prioritizing user-centric content, transparency, and ethical AI practices to stay competitive in this evolving landscape."
+    },
+    {
+      "id": 1636,
+      "title": "How to Choose Your Next Service Area Using Search Demand and Booked Jobs",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "how-to-choose-your-next-service-area",
+      "blog_date": "2026-11-25",
+      "image": "https://www.w3era.com/media/images/how-to-choose-your-next-service-area.webp",
+      "image_alt": "How to Choose a Service Area for Your Business",
+      "summary": ""
+    },
+    {
+      "id": 1277,
+      "title": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "forum-posting-sites-list",
+      "blog_date": "2026-11-28",
+      "image": "https://www.w3era.com/media/images/Forum_Posting_Sites_List_for_SEO_2027_High-Authority_Forum_Submission_Sites_1.webp",
+      "image_alt": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "summary": ""
+    }
+  ],
+  "blog_author": {
+    "name": "Vikash Bharia",
+    "slug": "vikash-bharia",
+    "designation": "Digital Marketing Head",
+    "profile_image": "https://www.w3era.com/media/Author/vikash-bharia-department-head.webp",
+    "description": "<div>As the W3era Head of Digital Marketing, Vikash Bharia oversees a multinational team of more than 150 marketing experts and has delivered more than 10,000 campaigns across industries with success. Vikash comes with a background in paid and organic channels, which enables him to develop and execute integrated campaigns that yield awareness, engagement, and return on investment. Vikash is defined by futuristically inclined leadership and is strongly results-driven.</div>"
+  },
+  "recent_news": [
+    {
+      "id": 1604,
+      "title": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "category": {
+        "id": 21,
+        "name": "Digital Marketing",
+        "category_slug": "digital-marketing",
+        "description": null,
+        "news_description": null
+      },
+      "slug_link": "dpdp-act-2026",
+      "blog_date": "2026-09-26",
+      "image": "https://www.w3era.com/media/images/How-Indias-New-Data-Privacy-Rules-Are-Changing-Digital-Marketing.jpg?format=webp&quality=40",
+      "image_alt": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "summary": ""
+    },
+    {
+      "id": 1511,
+      "title": "Google Adds New FAQ Section to AI Max Help Document, And Quietly Removes API Warning",
+      "category": {
+        "id": 23,
+        "name": "Google Updates",
+        "category_slug": "google-updates",
+        "description": "<h1>Stay Ahead with the Latest Google Algorithm Updates</h1>\r\n\r\n<p>Google constantly refines its search algorithm to deliver more relevant and trustworthy results&mdash;impacting everything from rankings to visibility. In this blog category, we break down every major Google update, from core algorithm changes to spam filters and helpful content rollouts. Whether you&rsquo;re an SEO expert or a business owner, understanding these updates helps you adapt faster, avoid penalties, and maintain your competitive edge. Learn how each change affects site performance, what actions to take, and how to future-proof your SEO strategy in a rapidly evolving search landscape.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-ai-max-faq-update",
+      "blog_date": "2026-07-09",
+      "image": "https://www.w3era.com/media/images/google-ai-max-faq-update.webp",
+      "image_alt": "Google AI Max FAQ Update",
+      "summary": ""
+    },
+    {
+      "id": 1506,
+      "title": "Google Search Console Now Lets Creators Track Instagram, TikTok, X, and YouTube Performance",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-search-console-social-performance",
+      "blog_date": "2026-07-08",
+      "image": "https://www.w3era.com/media/images/google-search-console-social-performance.webp",
+      "image_alt": "Google Search Console Social Performance",
+      "summary": ""
+    },
+    {
+      "id": 1501,
+      "title": "Google Confirms It Does Not Use llms-author.txt or Content-Signal Headers",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-lcp-fixes",
+      "blog_date": "2026-07-07",
+      "image": "https://www.w3era.com/media/images/google-lcp-fixes.webp",
+      "image_alt": "Google LCP Fixes",
+      "summary": ""
+    },
+    {
+      "id": 1490,
+      "title": "Google Business Profile Review Penalties Are Now Additive  Repeat Violations, Double the Restriction",
+      "category": {
+        "id": 26,
+        "name": "Local Seo",
+        "category_slug": "local-seo",
+        "description": "<h1>Local SEO Blog: Dominate Your Local Market</h1>\r\n\r\n<p>Targeting customers in a specific region? Our Local SEO blog shares everything from Google Business Profile optimization to citation building and local link strategies. Learn how to rank for &ldquo;near me&rdquo; searches, improve map pack visibility, and turn local traffic into loyal customers.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-business-profile-review-penalties",
+      "blog_date": "2026-07-04",
+      "image": "https://www.w3era.com/media/images/google-business-profile-review-penalties.webp",
+      "image_alt": "google-business-profile-review-penalties",
+      "summary": ""
+    }
+  ],
+  "blog_faq": [
+    {
+      "faq_title": "What is the most important schema markup for SEO in 2026?",
+      "faq_description": "<p>The most important schema depends on the page type. Local businesses should prioritize the LocalBusiness schema. Ecommerce websites should prioritize Product, Offer, Review, and AggregateRating schema. Blogs should use the Article or BlogPosting schema. FAQPage can still structure answers, but FAQ rich results are no longer appearing in Google Search after May 7, 2026.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What format should I use for schema markup, JSON-LD or Microdata?",
+      "faq_description": "<p>Use JSON-LD. Google supports JSON-LD, Microdata, and RDFa, but recommends JSON-LD because it is usually easier to implement and maintain.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Does schema markup directly improve rankings?",
+      "faq_description": "<p>Schema markup does not guarantee higher rankings by itself. Its value comes from helping Google understand page content and making eligible pages qualify for supported rich result features.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How do I test my schema markup?",
+      "faq_description": "<p>Use Google&rsquo;s Rich Results Test to check whether your structured data qualifies for supported Google rich results. You can also use the Schema.org Validator to check broader Schema.org validity. Google also recommends using URL Inspection after deployment to confirm how Google sees the page.<br />\r\n&nbsp;</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Can I have multiple schema types on one page?",
+      "faq_description": "<p>Yes. Many pages benefit from multiple schema types. A service page could include LocalBusiness, Service, FAQPage, BreadcrumbList, and Review schema if all of those elements are visible and relevant to the page.<br />\r\n&nbsp;</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "Does schema markup help with AI Overviews?",
+      "faq_description": "<p>Schema can help AI systems understand entities, facts, relationships, and answers more clearly, but it should not be treated as a guaranteed AI Overview trigger. The best approach is to combine accurate structured data with clear content, visible FAQs, strong author signals, and well-organized page sections.</p>",
+      "faq_publish": true
+    }
+  ],
+  "body": "<blockquote>\n<p>Schema markup is structured data code added to web pages to help Google understand page context and qualify content for rich results such as products, reviews, events, breadcrumbs, local business details, videos, and articles. In 2026, the best schema type depends on the page type: LocalBusiness for local pages, Product and AggregateRating for ecommerce, Article or BlogPosting for content pages, Event for event pages, Person or Physician for professional profiles, and BreadcrumbList for site hierarchy. Use JSON-LD, Google’s recommended and easiest-to-maintain format.</p>\n</blockquote>\n<p>Schema markup is one of the most practical technical SEO opportunities for websites in 2026. Businesses implementing structured data should also follow a broader <strong><a href=\"https://www.w3era.com/blog/seo/technical-seo-complete-guide/\">technical SEO complete guide</a></strong> to improve crawlability, indexing, and overall site architecture. Many businesses add basic Organization or LocalBusiness schema and stop there, but the real value comes from matching the right structured data to the right page. This <strong>schema markup types complete guide 2026</strong> explains which schema belongs on homepages, service pages, product pages, blogs, local landing pages, events, FAQs, and professional profile pages.</p>\n<div class=\"keyTakeWay\">\n<p><strong><span style=\"font-size:16px;\">Key Takeaways</span></strong></p>\n<ul>\n<li>Implement schema in JSON-LD format because Google recommends it as the easiest format to maintain.</li>\n<li>Use the LocalBusiness schema for physical businesses, service-area businesses, and local landing pages.</li>\n<li>Use Product, Offer, Review, and AggregateRating schema for ecommerce pages.</li>\n<li>Use Article or BlogPosting schema for blogs, guides, and editorial content.</li>\n<li>Use the FAQPage carefully because FAQ rich results are no longer appearing in Google Search as of May 7, 2026.</li>\n<li>Use the BreadcrumbList schema to clarify page hierarchy and improve search understanding.</li>\n<li>Test every implementation with Google’s Rich Results Test and Schema Markup Validator before publishing.</li>\n</ul>\n</div>\n<h2>What Is Schema Markup and Why It Matters in 2026</h2>\n<p>Schema markup is a structured data vocabulary that helps search engines understand what a page is about. Instead of forcing Google to interpret raw page content alone, schema gives direct clues about the page’s entity, topic, author, product, location, price, review, event, or business details.</p>\n<p>Schema.org is much larger than Google’s rich result system. The current Schema.org vocabulary includes hundreds of types and thousands of properties, but not every valid schema type produces a Google rich result. That difference matters. A schema can be technically valid and still not create a visible search enhancement.</p>\n<p>In 2026, schema matters for three reasons. First, it helps search engines understand page context. Second, it makes pages eligible for supported rich results. Third, it gives AI-driven search systems cleaner entity and answer signals to interpret. Google’s official position is still clear: structured data helps Google understand page content and may power richer search appearances, but it must follow quality guidelines and match visible page content.</p>\n<h2>How to Implement Schema — JSON-LD Format</h2>\n<p>The best answer to how to add schema markup to website pages is simple: use JSON-LD. Google supports JSON-LD, Microdata, and RDFa, but JSON-LD is recommended because it is easier to add, update, troubleshoot, and scale across templates. Before deployment, validate implementation against a <strong><a href=\"https://www.w3era.com/blog/seo/technical-seo-checklist/\">technical SEO checklist</a></strong> to avoid indexing or structured data errors.</p>\n<p><strong>A basic JSON-LD block looks like this:</strong></p>\n<pre>\r\n<code>&lt;script type=\"application/ld+json\"&gt;\r\n{\r\n \"@context\": \"https://schema.org\",\r\n \"@type\": \"Organization\",\r\n \"name\": \"Example Company\",\r\n \"url\": \"https://www.example.com\",\r\n \"logo\": \"https://www.example.com/logo.png\",\r\n \"sameAs\": [\r\n   \"https://www.linkedin.com/company/example\",\r\n   \"https://www.facebook.com/example\"\r\n ]\r\n}\r\n&lt;/script&gt;</code>\r\n</pre>\n<p>You can place JSON-LD in the &lt;head&gt; or &lt;body&gt; of a page. The important point is accuracy. Do not mark up content that is hidden from users. Do not add fake reviews. Do not use an irrelevant schema just because a competitor uses it. The structured data guidelines from Google make it very clear that poor quality or irrelevant structured data can make it impossible for rich results to display.</p>\n<h2>LocalBusiness Schema — For Every Local Page</h2>\n<p>If your business has a physical address or service area, then you need to use the LocalBusiness schema. It enables search engines to comprehend the business name, address, phone number, opening hours, geo coordinates, service area, nature of the business, and website URL.</p>\n<p>Apply local business schema to these:</p>\n<ul>\n<li>Homepage</li>\n<li>Contact page</li>\n<li>Location landing pages</li>\n<li>Service-area pages</li>\n<li>Store pages</li>\n<li>Clinic, office, branch, or franchise pages</li>\n</ul>\n<p><strong>Example:</strong></p>\n<pre>\r\n<code>&lt;script type=\"application/ld+json\"&gt;\r\n{\r\n \"@context\": \"https://schema.org\",\r\n \"@type\": \"LocalBusiness\",\r\n \"name\": \"Example Plumbing Services\",\r\n \"image\": \"https://www.example.com/plumbing-team.jpg\",\r\n \"url\": \"https://www.example.com\",\r\n \"telephone\": \"+1-555-123-4567\",\r\n \"address\": {\r\n   \"@type\": \"PostalAddress\",\r\n   \"streetAddress\": \"123 Main Street\",\r\n   \"addressLocality\": \"Dallas\",\r\n   \"addressRegion\": \"TX\",\r\n   \"postalCode\": \"75201\",\r\n   \"addressCountry\": \"US\"\r\n },\r\n \"geo\": {\r\n   \"@type\": \"GeoCoordinates\",\r\n   \"latitude\": \"32.7767\",\r\n   \"longitude\": \"-96.7970\"\r\n },\r\n \"openingHours\": \"Mo-Fr 08:00-18:00\",\r\n \"areaServed\": {\r\n   \"@type\": \"City\",\r\n   \"name\": \"Dallas\"\r\n }\r\n}\r\n&lt;/script&gt;</code>\r\n</pre>\n<p>If you have more than one location, make a unique LocalBusiness schema for each location page. Avoid repeating the address schema on all city pages when the business doesn't have a physical presence in the city.</p>\n<h2>FAQPage Schema — The AI Overview Feed</h2>\n<p>FAQ content is still useful, but faq schema markup needs careful framing in 2026. Google’s FAQ documentation now says that as of May 7, 2026, FAQ rich results are no longer appearing in Google Search. Google will remove the FAQ search appearance, rich result report, and Rich Results Test support in June 2026, with Search Console API support ending in August 2026.</p>\n<p>That means the FAQPage schema should not be sold as a way to win FAQ dropdowns in Google Search. Rather, use it to formulate questions and answers comprehensible to users and for machine understanding.</p>\n<p><strong>Example</strong>:</p>\n<pre>\r\n<code>&lt;script type=\"application/ld+json\"&gt;\r\n{\r\n \"@context\": \"https://schema.org\",\r\n \"@type\": \"FAQPage\",\r\n \"mainEntity\": [\r\n   {\r\n     \"@type\": \"Question\",\r\n     \"name\": \"What is schema markup?\",\r\n     \"acceptedAnswer\": {\r\n       \"@type\": \"Answer\",\r\n       \"text\": \"Schema markup is structured data code that helps search engines understand the meaning and context of a web page.\"\r\n     }\r\n   },\r\n   {\r\n     \"@type\": \"Question\",\r\n     \"name\": \"Which schema format is best?\",\r\n     \"acceptedAnswer\": {\r\n       \"@type\": \"Answer\",\r\n       \"text\": \"JSON-LD is the recommended format because it is easier to implement and maintain.\"\r\n     }\r\n   }\r\n ]\r\n}\r\n&lt;/script&gt;</code>\r\n</pre>\n<p>Only use FAQPage if there is FAQ content visible on the page. Don't overload the page with a hundred or more general questions at the end of each page.</p>\n<h2>Article and BlogPosting Schema — For Content Pages</h2>\n<p>Article and BlogPosting schema are suitable for blogs, news updates, guides, research pages, opinion pieces and editorial resources. These schema types contribute to defining a headline, an author, a publisher, an image, date published, date modified, and the main content entity. Structured content performs better when paired with a strong <strong><a href=\"https://www.w3era.com/blog/seo/header-tags-h1-h2-seo-guide/\">header tags SEO guide 2026</a></strong> strategy that improves topical hierarchy and content clarity.</p>\n<p>Use Article schema for:</p>\n<ul>\n<li>Blog posts</li>\n<li>News articles</li>\n<li>SEO guides</li>\n<li>Research articles</li>\n<li>Thought leadership pages</li>\n<li>Industry updates</li>\n</ul>\n<p>Example fields to include:</p>\n<ul>\n<li>headline</li>\n<li>description</li>\n<li>image</li>\n<li>author</li>\n<li>publisher</li>\n<li>datePublished</li>\n<li>dateModified</li>\n<li>mainEntityOfPage</li>\n</ul>\n<p>For E-E-A-T, the author should not be an empty name. Add a real Person entity where possible, then connect it to an author profile page, sameAs links, job title, credentials, or organization. This is especially important for finance, legal, healthcare, technical, and professional advice content.</p>\n<h2>Product and AggregateRating Schema — For E-Commerce</h2>\n<p>Product schema markup is one of the most valuable ecommerce schema types. Google’s supported Product structured data can show product information such as price, availability, and review ratings in search results.</p>\n<p>For broader product-page optimization strategies, businesses should also follow an <strong><a href=\"https://www.w3era.com/blog/seo/ecommerce-seo-complete-guide/\">e-commerce SEO complete guide</a></strong> covering category structure, internal linking, and product-page SEO.</p>\n<p><strong>To use Product schema on:</strong></p>\n<ul>\n<li>Product detail pages</li>\n<li>Product variant pages</li>\n<li>Software product pages</li>\n<li>Digital product pages</li>\n<li>Bookable product pages</li>\n<li>Marketplace listings</li>\n</ul>\n<p>Product, Offer, AggregateRating, Review, and Brand schema are all common elements of a good ecommerce page.</p>\n<p><strong>Example</strong>:</p>\n<pre>\r\n<code>&lt;script type=\"application/ld+json\"&gt;\r\n{\r\n \"@context\": \"https://schema.org\",\r\n \"@type\": \"Product\",\r\n \"name\": \"Wireless Security Camera\",\r\n \"image\": \"https://www.example.com/camera.jpg\",\r\n \"description\": \"A smart wireless security camera with night vision and motion alerts.\",\r\n \"sku\": \"CAM-1001\",\r\n \"brand\": {\r\n   \"@type\": \"Brand\",\r\n   \"name\": \"SecureView\"\r\n },\r\n \"offers\": {\r\n   \"@type\": \"Offer\",\r\n   \"url\": \"https://www.example.com/wireless-security-camera\",\r\n   \"priceCurrency\": \"USD\",\r\n   \"price\": \"129.99\",\r\n   \"availability\": \"https://schema.org/InStock\"\r\n },\r\n \"aggregateRating\": {\r\n   \"@type\": \"AggregateRating\",\r\n   \"ratingValue\": \"4.7\",\r\n   \"reviewCount\": \"128\"\r\n }\r\n}\r\n&lt;/script&gt;</code>\r\n</pre>\n<p>If ratings are not real, visible and from users, they should not be added. Structured data quality can be caused by fake or hidden ratings.</p>\n<h2>Person and Physician Schema — For Professional Sites</h2>\n<p>Person schema works well for a variety of professionals including author pages, experts, founders, consultants, lawyers, doctors, accountants, coaches, and public-facing persons. Physician schema is more specific, and should only be used when the page is clearly a medical page, in the context of a medical professional.</p>\n<p>Healthcare businesses implementing Physician schema should also review this <strong><a href=\"https://www.w3era.com/blog/seo/medical-seo-guide-doctors-clinics/\">medical SEO guide 2026</a></strong> for E-E-A-T, local visibility, and healthcare-specific optimization strategies.</p>\n<p>Person/Physician schema on:</p>\n<ul>\n<li>Doctor profile pages</li>\n<li>Lawyer profile pages</li>\n<li>Author pages</li>\n<li>Consultant pages</li>\n<li>Leadership pages</li>\n<li>Expert contributor pages</li>\n</ul>\n<p>Useful properties include:</p>\n<ul>\n<li>name</li>\n<li>jobTitle</li>\n<li>worksFor</li>\n<li>alumniOf</li>\n<li>affiliation</li>\n<li>knowsAbout</li>\n<li>sameAs</li>\n<li>medicalSpecialty, where relevant</li>\n<li>url</li>\n<li>image</li>\n</ul>\n<p>In the healthcare industry, by helping to establish expertise, specialization, and affiliation, the Physician schema can complement E-E-A-T. Nonetheless, schema will not substitute actual trust signals like qualifications, review quality, medical accuracy, citations and transparent editorial review.</p>\n<h2>Event Schema — For Events and Ticketed Experiences</h2>\n<p>Event schema is designed for pages promoting concerts, webinars, workshops, conferences, meetups, festivals, classes, and ticketed experiences. Google’s search gallery lists Event as a supported structured data feature that can show organized events in rich results.</p>\n<p>Use the Event schema for the page that contains:</p>\n<ul>\n<li>Event name</li>\n<li>Start date</li>\n<li>End date</li>\n<li>Location or virtual event URL</li>\n<li>Ticket or registration offer</li>\n<li>Organizer</li>\n<li>Event status</li>\n<li>Event attendance mode</li>\n</ul>\n<p>Use eventAttendanceMode to specify if the event is online, offline or mixed. Use the eventStatus when the event is postponed, canceled, rescheduled or moved online.</p>\n<h2>BreadcrumbList Schema — For Every Page</h2>\n<p>BreadcrumbList schema is used to communicate with the search engine the context of a page within a site’s hierarchy. It's helpful for nearly any page that is indexable, except for one-page websites.</p>\n<p><strong>Example:</strong></p>\n<pre>\r\n<code>&lt;script type=\"application/ld+json\"&gt;\r\n{\r\n \"@context\": \"https://schema.org\",\r\n \"@type\": \"BreadcrumbList\",\r\n \"itemListElement\": [\r\n   {\r\n     \"@type\": \"ListItem\",\r\n     \"position\": 1,\r\n     \"name\": \"Home\",\r\n     \"item\": \"https://www.example.com\"\r\n   },\r\n   {\r\n     \"@type\": \"ListItem\",\r\n     \"position\": 2,\r\n     \"name\": \"SEO Services\",\r\n     \"item\": \"https://www.example.com/seo-services\"\r\n   },\r\n   {\r\n     \"@type\": \"ListItem\",\r\n     \"position\": 3,\r\n     \"name\": \"Technical SEO\",\r\n     \"item\": \"https://www.example.com/seo-services/technical-seo\"\r\n   }\r\n ]\r\n}\r\n&lt;/script&gt;</code>\r\n</pre>\n<p>Breadcrumb schema is easy to implement and beneficial for content structure. It provides search systems with cleaner hierarchies, even if the rich result display evolves over time.</p>\n<h2>HowTo and Recipe Schema — For Instructional Content</h2>\n<p>HowTo or Recipe schema are used for the description of step-by-step instructions pages or recipes, respectively.</p>\n<p>If using the HowTo schema for:</p>\n<ul>\n<li>DIY guides</li>\n<li>Repair steps</li>\n<li>Setup tutorials</li>\n<li>Installation walkthroughs</li>\n<li>Process-based instructional pages</li>\n</ul>\n<p>For use with Recipe schema use:</p>\n<ul>\n<li>Cooking blogs</li>\n<li>Food publisher pages</li>\n<li>Recipe databases</li>\n<li>Nutrition-focused food content</li>\n</ul>\n<p>But in 2026, HowTo should not be viewed as a huge opportunity for Google because of its large numbers. HowTo rich results had been reduced and eventually scrapped from Google search previously. Use it where appropriate and in line with the page's architecture and not for the sake of something ranking. In addition, Google has simplified less popular rich results in its search results and reporting in Search Console, dropping support for some types of structured data.</p>\n<h2>Schema Types by Page — Quick Reference Table</h2>\n<table border=\"1\" cellpadding=\"8\" cellspacing=\"0\">\n<tbody>\n<tr>\n<th>Page Type</th>\n<th>Recommended Schema Types</th>\n<th>Main Benefit</th>\n</tr>\n<tr>\n<td>Homepage</td>\n<td>Organization, WebSite, WebPage</td>\n<td>Defines brand entity, logo, social profiles, and official website</td>\n</tr>\n<tr>\n<td>About Page</td>\n<td>AboutPage, Organization, Person</td>\n<td>Builds trust and explains brand background</td>\n</tr>\n<tr>\n<td>Contact Page</td>\n<td>ContactPage, Organization, PostalAddress, ContactPoint</td>\n<td>Clarifies contact and location details</td>\n</tr>\n<tr>\n<td>Service Page</td>\n<td>Service, Organization, LocalBusiness, FAQPage</td>\n<td>Defines the service, provider, and user questions</td>\n</tr>\n<tr>\n<td>Local Landing Page</td>\n<td>LocalBusiness, Service, Place, BreadcrumbList</td>\n<td>Supports local relevance and service-area clarity</td>\n</tr>\n<tr>\n<td>Blog Post</td>\n<td>BlogPosting, Article, Person, BreadcrumbList</td>\n<td>Defines author, headline, date, and topic</td>\n</tr>\n<tr>\n<td>News Article</td>\n<td>NewsArticle, ImageObject, Person, Organization</td>\n<td>Supports editorial and timely content understanding</td>\n</tr>\n<tr>\n<td>Product Page</td>\n<td>Product, Offer, AggregateRating, Review, Brand</td>\n<td>Enables product details, price, availability, and ratings</td>\n</tr>\n<tr>\n<td>Product Category Page</td>\n<td>CollectionPage, ItemList, BreadcrumbList</td>\n<td>Explains grouped products and page hierarchy</td>\n</tr>\n<tr>\n<td>FAQ Page</td>\n<td>FAQPage</td>\n<td>Structures visible questions and answers, but no Google FAQ rich result after May 7, 2026</td>\n</tr>\n<tr>\n<td>Q&amp;A Page</td>\n<td>QAPage, Question, Answer</td>\n<td>Best for pages with one question and multiple user answers</td>\n</tr>\n<tr>\n<td>Video Page</td>\n<td>VideoObject</td>\n<td>Helps Google understand video content, thumbnail, duration, and clips</td>\n</tr>\n<tr>\n<td>Event Page</td>\n<td>Event, Offer, Place, Organization</td>\n<td>Supports event discovery and ticket visibility</td>\n</tr>\n<tr>\n<td>Recipe Page</td>\n<td>Recipe, NutritionInformation, AggregateRating</td>\n<td>Adds recipe details such as ingredients, time, nutrition, and ratings</td>\n</tr>\n<tr>\n<td>Job Page</td>\n<td>JobPosting, Organization, Place</td>\n<td>Supports job listing visibility</td>\n</tr>\n<tr>\n<td>Course Page</td>\n<td>Course, CourseInstance, Organization</td>\n<td>Defines course provider, title, and learning details</td>\n</tr>\n<tr>\n<td>Author Profile</td>\n<td>ProfilePage, Person</td>\n<td>Strengthens expert identity and author trust</td>\n</tr>\n<tr>\n<td>Medical Profile</td>\n<td>Physician, Person, MedicalOrganization</td>\n<td>Clarifies healthcare expertise and specialty</td>\n</tr>\n<tr>\n<td>Software Page</td>\n<td>SoftwareApplication, Offer, AggregateRating</td>\n<td>Supports app details, price, rating, and platform</td>\n</tr>\n<tr>\n<td>Real Estate Page</td>\n<td>Accommodation, Place, Offer</td>\n<td>Clarifies property, rental, or accommodation details</td>\n</tr>\n</tbody>\n</table>\n<h2>Common Schema Mistakes to Avoid</h2>\n<p>The most serious schema problem is to insert extra markups not found on the page. Google has guidelines for quality, and they prohibit the following from being displayed: hidden content, misleading content, fake reviews, irrelevant markup, and incorrect structured data.</p>\n<p>There are some common errors, such as:</p>\n<ul>\n<li>Adding the LocalBusiness schema to each page that has different fake locations</li>\n<li>Using Product schema on a service page</li>\n<li>Adding AggregateRating without displaying reviews</li>\n<li>Remembering the sight, cost, or availability of products on pages, etc.</li>\n<li>When you do not publish news and you mark your blog posts as NewsArticle, it will be ignored.</li>\n<li>If there are no FAQs available online, add FAQPage markup.</li>\n<li>Employing old schema types as a key SEO strategy</li>\n<li>Avoid ignoring warnings in Search Console after deployment.</li>\n</ul>\n<p>The schema should make the page clearer, not more complicated. Large websites often rely on <strong><a href=\"https://www.w3era.com/seo/services/technical-seo/\">technical SEO services</a></strong> to audit structured data issues, fix markup conflicts, and maintain compliance with Google’s structured data guidelines.</p>\n<h2>Conclusion</h2>\n<p>A schema markup guide for 2026 isn't about using as many schema types as you can on every page. It is the art of choosing the right markup for the intended use. All local businesses must have the LocalBusiness and Service schema. It is important that ecommerce websites include the product schema, offer schema, review schema and aggregateRating schema. Blogs must have an Article or BlogPosting schema. A person or Physician schema is needed for professional sites. Well-structured, accurate and visible data should be present on all relevant pages to help search engines and AI to understand the confidence of the page.</p>",
+  "summary": "Schema markup is structured data code added to web pages to help Google understand page context and qualify content for rich results such as products, reviews, events, breadcrumbs, local business details, videos, and art",
+  "is_favourite": false,
+  "canonical_url": "https://www.w3era.com/blog/seo/schema-markup-types-complete-guide/",
+  "seo_meta": {
+    "slug": "blog/seo/schema-markup-types-complete-guide",
+    "title": "12 Schema Markup Types & When to Use Each (2026 Guide)",
+    "description": "Article, LocalBusiness, Product, FAQ, Review, Event schema and more — see exactly which type fits your page, with copy-paste code examples.",
+    "authors": "Vikash Bharia",
+    "hreflang": "x-default",
+    "openGraph": {
+      "type": "article",
+      "title": "Schema Markup Types 2026: Complete Guide for Every Page | W3Era",
+      "description": "Complete schema markup guide for 2026. Covers Article, LocalBusiness, Product, FAQ, Review, Person, and Event schema with examples and rich results eligibility.",
+      "authors": [
+        "Vikash Bharia"
+      ],
+      "publishedTime": "2026-05-11T13:12:29"
+    },
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "blog": {
+      "id": 1289,
+      "page": "blog",
+      "image": "https://www.w3era.com/media/images/Schema-Markup-Types-A-Complete-Guide-for-Every-Page-Type-2026.webp",
+      "created_at": "2026-05-11T13:11:21.746964"
+    },
+    "scripts": [
+      {
+        "type": "application/ld+json",
+        "content": {
+          "@graph": {
+            "@type": "BlogPosting",
+            "image": "https://www.w3era.com/media/images/Schema-Markup-Types-A-Complete-Guide-for-Every-Page-Type-2026.webp",
+            "author": {
+              "name": "Vikash Bharia",
+              "@type": "Person",
+              "image": {
+                "@id": "https://www.w3era.com/media/Author/vikash-bharia-department-head.webp",
+                "@type": "ImageObject",
+                "inLanguage": "en-US",
+                "description": "As the W3era Head of Digital Marketing, Vikash Bharia oversees a multinational team of more than 150 marketing experts and has delivered more than 10,000 campaigns across industries with success. Vikash comes with a background in paid and organic channels, which enables him to develop and execute integrated campaigns that yield awareness, engagement, and return on investment. Vikash is defined by futuristically inclined leadership and is strongly results-driven."
+              }
+            },
+            "@context": "https://schema.org",
+            "headline": "Schema Markup Types 2026: Complete Guide for Every Page | W3Era",
+            "publisher": {
+              "logo": {
+                "url": "https://www.w3era.com/_next/image/?url=%2Fimages%2Flogo.png&w=256&q=75",
+                "@type": "ImageObject"
+              },
+              "name": "W3era",
+              "@type": "Organization"
+            },
+            "mainEntity": {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "name": "What is the most important schema markup for SEO in 2026?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "The most important schema depends on the page type. Local businesses should prioritize LocalBusiness schema. Ecommerce websites should use Product, Offer, Review, and AggregateRating schema. Blogs should use Article or BlogPosting schema. FAQPage can still structure answers, but FAQ rich results are no longer appearing in Google Search after May 7, 2026.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What format should I use for schema markup, JSON-LD or Microdata?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Use JSON-LD. Google supports JSON-LD, Microdata, and RDFa, but recommends JSON-LD because it is easier to implement, maintain, and update across websites.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Does schema markup directly improve rankings?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Schema markup does not directly improve rankings by itself. Its main benefit is helping Google better understand page content and making eligible pages qualify for supported rich result features.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How do I test my schema markup?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Use Google's Rich Results Test to check whether your structured data qualifies for supported Google rich results. You can also use the Schema.org Validator to test broader Schema.org validity and URL Inspection in Google Search Console to verify how Google sees the page.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Can I have multiple schema types on one page?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Yes. Many pages benefit from multiple schema types. For example, a service page may include LocalBusiness, Service, FAQPage, BreadcrumbList, and Review schema when those elements are visible and relevant to the page.",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "Does schema markup help with AI Overviews?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "Schema markup can help AI systems better understand entities, facts, relationships, and answers, but it is not a guaranteed trigger for AI Overviews. The best approach combines structured data with clear content, visible FAQs, strong author signals, and organized page sections.",
+                    "@type": "Answer"
+                  }
+                }
+              ]
+            },
+            "dateModified": "2026-05-11",
+            "datePublished": "2026-05-11",
+            "mainEntityOfPage": {
+              "@id": "https://www.w3era.com/blog/seo/schema-markup-types-complete-guide/",
+              "@type": "WebPage"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+---
+import { getBlogListing } from '../../blog/data-access/blog-readers';
+import FaqAccordion from '../../../components/ui/FaqAccordion';
+import { readEndpoint } from '../../../lib/static-data';
+
+const { recentBlogs } = getBlogListing(1);
+const faqRaw = readEndpoint<any>('faq/');
+const faqCards = (faqRaw?.faq?.[0]?.card ?? faqRaw?.results ?? []).slice(0, 6).map((f: any, i: number) => ({
+  id: f.id ?? i,
+  question: f.question || f.title || '',
+  answer: f.answer || f.description || '',
+})).filter((f: any) => f.question && f.answer);
+---
+<section class="bg-[#F8FAFC] py-14 sm:py-20 border-b border-slate-100">
+  <div class="w3-v2-container">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-7">
+        <div class="flex items-end justify-between gap-4 mb-6">
+          <div>
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-[#F1F8FC] text-[#045E8B] text-xs font-semibold uppercase tracking-wide">
+              Latest Insights
+            </span>
+            <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-[#100E2E]">Search Marketing Guides</h2>
+          </div>
+          <a href="/blog/" class="text-sm font-semibold text-[#1090D0] hover:underline shrink-0">
+            All Articles →
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          {recentBlogs.slice(0, 4).map((post) => (
+            <article class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm flex flex-col">
+              {post.image && (
+                <a href={`/blog/${post.category.category_slug}/${post.slug_link}/`} class="block aspect-[16/9] overflow-hidden bg-slate-100">
+                  <img
+                    src={post.image}
+                    alt={post.image_alt || post.title}
+                    loading="lazy"
+                    class="h-full w-full object-cover hover:scale-105 transition-transform duration-300"
+                  />
+                </a>
+              )}
+              <div class="p-5 flex-1 flex flex-col justify-between">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wide text-[#EF1649]">
+                    {post.category.name}
+                  </span>
+                  <h3 class="mt-1.5 text-base font-bold text-[#100E2E] leading-snug">
+                    <a href={`/blog/${post.category.category_slug}/${post.slug_link}/`} class="hover:text-[#1090D0]">
+                      {post.title}
+                    </a>
+                  </h3>
+                </div>
+                <p class="mt-3 text-xs text-[#7E8287]">{post.blog_date}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+
+      <div class="lg:col-span-5">
+        <span class="inline-flex items-center px-3 py-1 rounded-full bg-[#FEF1F4] text-[#EF1649] text-xs font-semibold uppercase tracking-wide">
+          Common Questions
+        </span>
+        <h2 class="mt-2 mb-6 text-2xl sm:text-3xl font-bold text-[#100E2E]">Frequently Asked Questions</h2>
+        <FaqAccordion client:visible items={faqCards} />
+      </div>
+    </div>
+  </div>
+</section>

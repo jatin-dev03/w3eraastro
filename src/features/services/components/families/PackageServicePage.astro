@@ -1,0 +1,58 @@
+---
+import ServiceHero from '../sections/ServiceHero.astro';
+import ClientTrustSection from '../../../home/components/ClientTrustSection.astro';
+import ServicePricing from '../sections/ServicePricing.astro';
+import ServiceOverview from '../sections/ServiceOverview.astro';
+import ServiceProofAndContent from '../sections/ServiceProofAndContent.astro';
+
+interface Props {
+  service: any;
+}
+
+const { service } = Astro.props;
+const { data, profile, slug, clutch, quicklinks } = service;
+const parts = slug.split('/').filter(Boolean);
+const breadcrumbs = parts.map((p: string, idx: number) => ({
+  label: p.replace(/-/g, ' '),
+  href: idx < parts.length - 1 ? `/${parts.slice(0, idx + 1).join('/')}/` : undefined,
+}));
+const apiClients = Array.isArray(data?.clients?.card) ? data.clients.card : undefined;
+const contentSections = [
+  { key: 'cs1', title: data?.contentsection1?.title, description: data?.contentsection1?.description },
+  { key: 'cs2', title: data?.contentsection2?.title, description: data?.contentsection2?.description },
+  { key: 'cs3', title: data?.contentsection3?.title, description: data?.contentsection3?.description },
+];
+---
+<div class="w3-svc-root">
+  <ServiceHero
+    title={data?.title || 'Search Marketing Packages'}
+    description={data?.description}
+    badgeText={profile.badge}
+    primaryLabel={profile.primaryLabel}
+    primaryHref={profile.primaryHref}
+    secondaryLabel={data?.link_text || profile.secondaryLabel}
+    secondaryHref={data?.link_url || profile.secondaryHref}
+    trustPoints={profile.trustPoints}
+    breadcrumbs={breadcrumbs}
+    variant="pricing"
+  />
+  <ClientTrustSection apiClients={apiClients} showHeader={false} />
+  <ServicePricing
+    pricingPackages={data?.pricing_packages}
+    ourPackage={data?.our_package}
+    packageCategory={data?.packagecategory}
+  />
+  <ServiceOverview
+    aboutservice={data?.aboutservice}
+    serviceTypes={data?.service_type}
+    serviceCard3={data?.service_card3}
+  />
+  <ServiceProofAndContent
+    caseStudiesData={data?.CaseStudies}
+    clutch={clutch}
+    contentSections={contentSections}
+    quicklinks={quicklinks}
+    faqData={data?.service_packages_faq}
+    slug={slug}
+  />
+</div>

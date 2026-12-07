@@ -1,0 +1,28 @@
+User-agent: *
+Disallow: /website-seo-analyzer/domain/*
+Disallow: /tool/output
+Disallow: /tool-new/
+Disallow: /tool-old/
+Disallow: /tag/
+Disallow: /feed/
+Disallow: /staging/
+Disallow: /professional-seo-services/
+Disallow: /digital-marketing-services/
+Disallow: /google-ads-agency/
+Disallow: /*?__hstc
+Disallow: /*?__hssc
+Disallow: /*?__hsfp
+Disallow: /*?_gl=
+Disallow: /*&_gl=
+Allow: /_next/image
+
+
+
+Sitemap: https://www.w3era.com/sitemap.xml
+Sitemap: https://www.w3era.com/blog-sitemap.xml
+Sitemap: https://www.w3era.com/sem-sitemap.xml
+Sitemap: https://www.w3era.com/casestudies-sitemap.xml
+Sitemap: https://www.w3era.com/seotools-sitemap.xml
+Sitemap: https://www.w3era.com/authors-sitemap.xml
+Sitemap: https://www.w3era.com/pages-sitemap.xml
+Sitemap: https://www.w3era.com/news-sitemap.xml

@@ -1,0 +1,310 @@
+{
+  "id": 1365,
+  "page": "blog",
+  "slug_link": "image-seo-optimization-guide",
+  "tag": {},
+  "image": "https://www.w3era.com/media/images/Image-SEO-2026-How-to-Optimize-Images-for-Google-Search.webp",
+  "image_alt": "Image SEO 2026: How to Optimize Images for Google Search",
+  "excel_upload": null,
+  "title": "Image SEO 2026: How to Optimize Images for Google Search",
+  "blog_date": "2026-05-27",
+  "faq_title": "FAQs",
+  "category": "SEO",
+  "category_slug": "seo",
+  "reading_time": 5,
+  "tag_blogs": [
+    {
+      "id": 833,
+      "title": "Google Clarifies AEO & GEO for AI Search: You Need to Know Everything",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-clarifies-aeo-and-geo-ai-search-era",
+      "blog_date": "2026-12-04",
+      "image": "https://www.w3era.com/media/images/W3Era-AEO-GEO-AI-Search-Feature-Image.webp",
+      "image_alt": "Google Clarifies AEO & GEO for AI Search",
+      "summary": ""
+    },
+    {
+      "id": 378,
+      "title": "The Future of Search: How AI is Personalizing Search Intent",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "future-of-search-how-ai-personalizing-search-intent",
+      "blog_date": "2026-12-03",
+      "image": "https://www.w3era.com/media/images/ai_personalized_search_original_feature_1024x462.webp",
+      "image_alt": "The Future of Search: How AI is Personalizing Search Intent",
+      "summary": "The future of search is AI-driven, focusing on personalized, intuitive results that anticipate user needs while addressing ethical concerns like privacy and bias. Businesses must adapt by prioritizing user-centric content, transparency, and ethical AI practices to stay competitive in this evolving landscape."
+    },
+    {
+      "id": 1636,
+      "title": "How to Choose Your Next Service Area Using Search Demand and Booked Jobs",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "how-to-choose-your-next-service-area",
+      "blog_date": "2026-11-25",
+      "image": "https://www.w3era.com/media/images/how-to-choose-your-next-service-area.webp",
+      "image_alt": "How to Choose a Service Area for Your Business",
+      "summary": ""
+    },
+    {
+      "id": 1277,
+      "title": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "forum-posting-sites-list",
+      "blog_date": "2026-11-28",
+      "image": "https://www.w3era.com/media/images/Forum_Posting_Sites_List_for_SEO_2027_High-Authority_Forum_Submission_Sites_1.webp",
+      "image_alt": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "summary": ""
+    }
+  ],
+  "blog_author": {
+    "name": "Vikash Bharia",
+    "slug": "vikash-bharia",
+    "designation": "Digital Marketing Head",
+    "profile_image": "https://www.w3era.com/media/Author/vikash-bharia-department-head.webp",
+    "description": "<div>As the W3era Head of Digital Marketing, Vikash Bharia oversees a multinational team of more than 150 marketing experts and has delivered more than 10,000 campaigns across industries with success. Vikash comes with a background in paid and organic channels, which enables him to develop and execute integrated campaigns that yield awareness, engagement, and return on investment. Vikash is defined by futuristically inclined leadership and is strongly results-driven.</div>"
+  },
+  "recent_news": [
+    {
+      "id": 1604,
+      "title": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "category": {
+        "id": 21,
+        "name": "Digital Marketing",
+        "category_slug": "digital-marketing",
+        "description": null,
+        "news_description": null
+      },
+      "slug_link": "dpdp-act-2026",
+      "blog_date": "2026-09-26",
+      "image": "https://www.w3era.com/media/images/How-Indias-New-Data-Privacy-Rules-Are-Changing-Digital-Marketing.jpg?format=webp&quality=40",
+      "image_alt": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "summary": ""
+    },
+    {
+      "id": 1511,
+      "title": "Google Adds New FAQ Section to AI Max Help Document, And Quietly Removes API Warning",
+      "category": {
+        "id": 23,
+        "name": "Google Updates",
+        "category_slug": "google-updates",
+        "description": "<h1>Stay Ahead with the Latest Google Algorithm Updates</h1>\r\n\r\n<p>Google constantly refines its search algorithm to deliver more relevant and trustworthy results&mdash;impacting everything from rankings to visibility. In this blog category, we break down every major Google update, from core algorithm changes to spam filters and helpful content rollouts. Whether you&rsquo;re an SEO expert or a business owner, understanding these updates helps you adapt faster, avoid penalties, and maintain your competitive edge. Learn how each change affects site performance, what actions to take, and how to future-proof your SEO strategy in a rapidly evolving search landscape.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-ai-max-faq-update",
+      "blog_date": "2026-07-09",
+      "image": "https://www.w3era.com/media/images/google-ai-max-faq-update.webp",
+      "image_alt": "Google AI Max FAQ Update",
+      "summary": ""
+    },
+    {
+      "id": 1506,
+      "title": "Google Search Console Now Lets Creators Track Instagram, TikTok, X, and YouTube Performance",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-search-console-social-performance",
+      "blog_date": "2026-07-08",
+      "image": "https://www.w3era.com/media/images/google-search-console-social-performance.webp",
+      "image_alt": "Google Search Console Social Performance",
+      "summary": ""
+    },
+    {
+      "id": 1501,
+      "title": "Google Confirms It Does Not Use llms-author.txt or Content-Signal Headers",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-lcp-fixes",
+      "blog_date": "2026-07-07",
+      "image": "https://www.w3era.com/media/images/google-lcp-fixes.webp",
+      "image_alt": "Google LCP Fixes",
+      "summary": ""
+    },
+    {
+      "id": 1490,
+      "title": "Google Business Profile Review Penalties Are Now Additive  Repeat Violations, Double the Restriction",
+      "category": {
+        "id": 26,
+        "name": "Local Seo",
+        "category_slug": "local-seo",
+        "description": "<h1>Local SEO Blog: Dominate Your Local Market</h1>\r\n\r\n<p>Targeting customers in a specific region? Our Local SEO blog shares everything from Google Business Profile optimization to citation building and local link strategies. Learn how to rank for &ldquo;near me&rdquo; searches, improve map pack visibility, and turn local traffic into loyal customers.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-business-profile-review-penalties",
+      "blog_date": "2026-07-04",
+      "image": "https://www.w3era.com/media/images/google-business-profile-review-penalties.webp",
+      "image_alt": "google-business-profile-review-penalties",
+      "summary": ""
+    }
+  ],
+  "blog_faq": [
+    {
+      "faq_title": "Does alt text help images rank on Google?",
+      "faq_description": "<p>Yes. Googlebot reads alt text as the primary description of an image, using it alongside file names, captions, and structured data to judge relevance. Descriptive, accurate alt text improves image search visibility. Just keep it natural and avoid keyword stuffing.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What is image SEO?",
+      "faq_description": "<p>Image SEO is the practice of optimizing images so search engines can discover, understand, and rank them. It covers descriptive filenames, alt text, compression, modern formats like WebP and AVIF, structured data, and sitemaps, improving visibility across Google Images, Google Lens, and standard search results.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How do I optimize images for Google Images?",
+      "faq_description": "<p>Use descriptive, hyphenated file names and meaningful alt text, then compress images and serve them in WebP or AVIF format. Submit an image sitemap, place visuals near relevant content, and add Product schema for ecommerce images to unlock rich results and Google Lens visibility.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What is the best image format for SEO in 2026?",
+      "faq_description": "<p>AVIF gives the best compression (up to 50% smaller than JPEG), while WebP is the safest default with 96%+ browser support. Use JPEG as a photo fallback, PNG only when transparency is needed, and SVG for logos and icons.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How does image optimization improve page speed?",
+      "faq_description": "<p>Unoptimized images are typically the heaviest files on a page, slowing Largest Contentful Paint. Compressing images, switching to WebP or AVIF, and serving correctly sized files via srcset can cut LCP by one to two seconds on mobile, directly strengthening Core Web Vitals scores.</p>",
+      "faq_publish": true
+    }
+  ],
+  "body": "<blockquote>\n<p>Image optimization helps your website rank higher in Google Images, appear in Google Lens results, load faster on mobile, and score better on Core Web Vitals. In 2026, strong image SEO means compressing files, using modern formats like WebP and AVIF, writing descriptive alt text, adding structured data, and keeping images contextually relevant. Properly optimized images support organic search performance, accessibility for screen reader users, AI Overview visibility, and a better experience for every visitor, whether they browse on desktop, mobile, or through visual search tools.</p>\n</blockquote>\n<p>Most websites spend months perfecting their written content, then upload images named IMG_4829.jpg without a second thought. That oversight quietly costs traffic every single day. Images now appear across web results, AI summaries, Google Discover, and visual search, meaning they influence far more than just the Google Images tab. Whether you run a blog, an online store, or a local service website, this image seo optimization guide 2026 walks you through every technical and strategic step to make your visuals work as hard as your words do.</p>\n<div class=\"keyTakeWay\">\n<p><strong><span style=\"font-size:16px;\">Key Takeaways</span></strong></p>\n<ul>\n<li><strong>Image SEO is a major traffic channel in 2026</strong> — Images now appear across web results, AI Overviews, Google Discover, and Google Lens, not just the Images tab. Teams that optimize visuals can capture significant traffic that most competitors are ignoring entirely.</li>\n<li><strong>File names and alt text are your two highest-impact signals</strong> — Descriptive, hyphenated file names and accurate alt text are the primary ways Google understands what an image depicts. Both are simple to fix and directly affect where and how often your images appear in search.</li>\n<li><strong>Modern formats and compression directly affect rankings</strong> — AVIF and WebP dramatically reduce file sizes without hurting quality, which speeds up page loading and improves Core Web Vitals scores, a confirmed Google ranking signal.</li>\n<li><strong>Structured data connects images to rich results and Google Len</strong>s — Adding Product, Article, or Recipe schema markup helps Google surface your images in Shopping panels, image carousels, and Lens results, especially valuable for ecommerce businesses chasing visual search traffic.</li>\n<li><strong>Technical mistakes silently kill image performance</strong> — Lazy-loading hero images, skipping image dimensions, uploading uncompressed files, and never checking Google Search Console for indexing gaps are among the most common errors that quietly drag down rankings, speed, and visibility month after month.</li>\n</ul>\n</div>\n<h2>Why Image SEO Matters More in 2026</h2>\n<p>Search has become far more visual, far more mobile, and far more AI-driven than it was even two years ago. Google now surfaces images not just inside its dedicated Images tab but across standard web results, shopping panels, AI Overviews, and Google Discover feeds. At the same time, page speed and user experience signals have grown stronger, as ranking inputs and images are by far the largest contributors to page weight on most websites.</p>\n<p>For businesses, this shift creates a real opportunity. Most competitors still treat image optimization as a minor afterthought. Teams that build a proper visual search optimization strategy in 2026 can capture meaningful traffic from channels others are leaving completely untouched.</p>\n<h3>Google Lens and Visual Search Growth</h3>\n<p>Google Lens has moved well beyond a novelty feature. Users now point their phone camera at a product in a store, a screenshot from social media, or an object on their desk, and search directly from that image. This behavior is especially common among younger audiences, and it creates a distinct search channel with its own ranking logic.</p>\n<p>For ecommerce sites, Google Lens optimization is particularly valuable. When a potential buyer photographs a competitor's product and searches for similar items, well-optimized <strong><a href=\"https://www.w3era.com/blog/seo/product-page-seo-guide/\">product images</a></strong> can capture that intent before a single text query is typed. Visual product discovery is no longer a future possibility; it is happening at scale right now. To show up in these results, your images need clarity, context, high resolution, and properly connected structured data, not just good alt text.</p>\n<h3>Images in AI Overviews</h3>\n<p>Google's AI Overviews pulls images from web pages when those visuals support or enrich the generated summary. However, it is important to be clear here: there is no confirmed, direct ranking signal that forces an image into an AI Overview. What seems to help is strong contextual alignment: images that sit near relevant headings, carry descriptive captions, are supported by accurate structured data, and appear on pages with high topical authority.</p>\n<p>In practical terms, if your page is already being cited in AI Overviews, ensuring your images are well-labeled, properly formatted, and contextually connected to the surrounding content gives them a better chance of appearing alongside your page's mention. For AI SEO and answer engine optimization, you can help build pages structured to support both AI citation and visual discovery.</p>\n<h3>Core Web Vitals and Image Performance</h3>\n<p>Images are the single most common cause of Core Web Vitals failures across the web. According to the HTTP Archive Web Almanac, images typically account for more than 50% of a page's total byte weight on both mobile and desktop. That has a direct impact on Largest Contentful Paint (LCP), which measures how fast the main visible content appears on screen.</p>\n<p>Google has confirmed Core Web Vitals as a ranking signal within its page experience system. A slow-loading hero image can push your LCP past the 2.5-second \"good\" threshold, which affects not just ranking position but also how Google's AI systems evaluate your page's quality and reliability. Meanwhile, images without explicitly declared dimensions contribute to Cumulative Layout Shift (CLS), where content jumps around as assets load, frustrating users and signaling a poor experience to Google.</p>\n<h2>File Name Optimization</h2>\n<p>The filename your image carries when it leaves your camera or design tool is almost never the right name to publish it under. Yet most websites upload images exactly as they come, screenshot_2025.png, photo3.jpg, final_v2.webp, with no thought given to how those names communicate meaning to a search engine.</p>\n<p>File names are one of the first signals Google uses to understand what an image depicts. Fixing them takes almost no time per image, scales easily with a small process change, and directly affects image discoverability on Google. It is one of the simplest wins available.</p>\n<h3>Descriptive File Names vs IMG_001.jpg</h3>\n<p>The difference between a weak and a strong file name is not subtle. Consider these three versions of the same image:</p>\n<ul>\n<li>Bad: IMG_4829.jpg tells Google absolutely nothing</li>\n<li>Better: blue-running-shoes.jpg communicates subject and color</li>\n<li>Best: blue-running-shoes-lightweight-mens.jpg adds material context and audience</li>\n</ul>\n<p>The \"best\" version does not keyword-stuff. It simply describes the image accurately and specifically. For a recipe blog, that might be homemade-sourdough-bread-crusty-loaf.jpg. For a local plumber, it might be emergency-pipe-repair-london-kitchen.jpg. The goal is always clarity, not density.</p>\n<h3>Keyword Placement in File Names</h3>\n<p>There are a few rules worth following consistently. Keep file names lowercase; uppercase letters can cause URL case-sensitivity issues on some servers. Use hyphens to separate words, never underscores (which Google treats as joined characters in some contexts) and never spaces (which create messy encoded URLs). Keep names short but specific; three to six words is usually enough. Most importantly, name the image based on what it actually shows, not what keyword you want to rank for. If the file name does not match the image, that mismatch creates a weak or misleading signal.</p>\n<h2>Alt Text Optimization</h2>\n<p>Alt text, the alt attribute on an HTML image tag, is one of the most well-established and most frequently mishandled parts of image SEO. It exists for two overlapping reasons: accessibility and search understanding. Both matter, and they often get sacrificed when alt text is written quickly or left generic.</p>\n<p>Screen reader users rely on alt text to understand what an image shows when they cannot see it. Googlebot Image reads alt text as its primary textual signal for what an image depicts and how it relates to the surrounding content. Getting this right benefits both real users and search crawlers.</p>\n<h3>What Alt Text Is and How Google Uses It</h3>\n<p>When Googlebot crawls your page, it cannot see your images the way a human does, though Google's multimodal AI systems are increasingly capable of analyzing visual content directly. Even so, alt text remains the most direct and reliable way to tell Google what an image shows. Google's own documentation calls alt text a key signal for understanding image relevance, and it uses that relevance to decide when and where to surface your images in search results.</p>\n<p>A screen reader, meanwhile, reads the alt text aloud to a visually impaired user who cannot see the image. If the alt text says \"image,\" \"photo,\" or nothing meaningful, that user gets no information at all. Writing useful alt text is, therefore, both an SEO action and an accessibility obligation, and those two goals point in exactly the same direction.</p>\n<h3>Alt Text Formula: [Primary Keyword] + [Context]</h3>\n<p>A practical formula helps write better alt text faster, especially at scale. Start with what the image actually shows, then add the most relevant descriptive context.</p>\n<p>For a blog image: alt=\"SEO checklist on a whiteboard with five steps highlighted.\"</p>\n<p>For a product image: alt=\"Blue Nike Air Zoom running shoes, men's size 10, side view.\"</p>\n<p>For a local business image: alt=\"Certified plumber repairing burst pipe under kitchen sink, Manchester.\"</p>\n<p>Notice that none of these force an exact keyword into an unnatural position. They describe what the image shows clearly and concisely. Keyword context appears naturally because the description is accurate. Aim for 10 to 15 words long enough to be descriptive, short enough to remain readable. SEO content optimization can help you build scalable alt text systems for large websites and content libraries.</p>\n<h3>When to Leave Alt Text Empty</h3>\n<p>Not every image needs alt text. Decorative images, dividers, background patterns, abstract textures, and purely stylistic icons add nothing to a page's content understanding. For these, use an empty alt attribute: alt=\"\". This tells screen readers to skip the image entirely, creating a cleaner experience for visually impaired users who would otherwise hear \"image\" announced repeatedly without any useful information. It also tells Google that this image does not contain meaningful content, which is accurate and helps avoid weak signals.</p>\n<h2>Image Format and Compression</h2>\n<p>The format you choose for an image and the way you compress it before publishing are two of the most direct levers you have over page speed. They affect how many kilobytes a browser must download, how long that takes on a mobile connection, and therefore how fast your Largest Contentful Paint resolves. Format and compression also determine whether you are serving the best visual quality possible at the smallest practical file size, which matters for user experience as much as for search performance.</p>\n<p>In 2026, this is no longer a choice between just JPEG and PNG. The landscape has expanded, and choosing the right format for the right context makes a measurable difference.</p>\n<h3>WebP vs JPEG vs PNG vs AVIF in 2026</h3>\n<p>Each format has a specific job to do:</p>\n<ul>\n<li><strong>WebP</strong>: The practical standard for most web images. WebP produces files 25–35% smaller than JPEG at comparable visual quality, with near-universal browser support (96%+ globally). It handles both photographic content and graphics with transparency. It is the safest default for broad compatibility.</li>\n<li><strong>AVIF</strong>: The highest-compression option in 2026. AVIF files can be 50% smaller than JPEG at equivalent quality. Browser support has reached approximately 90% (Chrome, Firefox, Safari 16+), making it viable as a primary format where encoding time allows. Best for pre-encoded assets like hero images and product photography.</li>\n<li><strong>JPEG</strong> is still the appropriate choice for complex photographs when support for modern formats is uncertain or a fallback is needed. Avoid it as a primary delivery format where WebP or AVIF are supported.</li>\n<li><strong>PNG:</strong> Use only when transparency is required, and SVG is not suitable. PNG files are generally larger than WebP equivalents; they should not be the default format for photos.</li>\n<li><strong>SVG;</strong> Ideal for logos, icons, and simple illustrations. SVG files scale perfectly at any resolution without increasing file size, making them the right choice for brand assets.</li>\n</ul>\n<p>Using the &lt;picture&gt; element lets you serve multiple formats with proper fallbacks, letting the browser choose the best option it supports.</p>\n<h3>Compression Tools: Squoosh, ShortPixel, TinyPNG</h3>\n<p>Compression reduces file size by removing data that the human eye rarely notices. There are two types:</p>\n<p><strong>Lossless compression</strong> removes redundant data without affecting visible quality. It is ideal for logos, screenshots, and images where sharpness is critical.</p>\n<p><strong>Lossy compression</strong> discards some visual data to achieve much smaller file sizes. For most web photographs, a quality setting of 75–85% produces images that look identical to the original at a fraction of the file size.</p>\n<p>Tools that handle this well include:</p>\n<ul>\n<li><strong>Squoosh</strong> (by Google) Free, browser-based, excellent for manual optimization with real-time previews</li>\n<li><strong>ShortPixel</strong> WordPress plugin that automates compression on upload with both lossy and lossless options</li>\n<li><strong>TinyPNG / TinyJPEG</strong> Simple API-based compression, widely used in build pipelines</li>\n</ul>\n<p>For teams publishing at volume, integrating compression into the upload or build process is far more reliable than relying on manual optimization per image.</p>\n<h3>Serving Next-Gen Formats</h3>\n<p>Serving the right format is only half the picture. Serving the right size for each device is equally important. A 2400px-wide image delivered to a 375px-wide mobile screen wastes bandwidth, slows loading, and inflates LCP times even if the format is AVIF.</p>\n<p>The srcset attribute and the sizes attribute let browsers select the most appropriately sized image for the viewport:</p>\n<p>html</p>\n<p>&lt;img</p>\n<p>srcset=\"product-400.webp 400w, product-800.webp 800w, product-1200.webp 1200w\"</p>\n<p>sizes=\"(max-width: 600px) 400px, (max-width: 900px) 800px, 1200px\"</p>\n<p>src=\"product-800.webp\"</p>\n<p>alt=\"Blue Nike Air Zoom running shoes, side profile.\"</p>\n<p>&gt;</p>\n<p>Combined with a CDN that supports automatic format negotiation, this approach ensures every visitor gets the fastest possible image for their device and browser.</p>\n<h2>Structured Data for Images</h2>\n<p>Structured data lets you provide Google with explicit, machine-readable information about your images and the surrounding content. Without it, Google infers meaning from text signals, alt text, and visual analysis. With it, you can confirm meaning directly, unlocking rich results, product snippets, image carousels, and better visibility in shopping surfaces. Technical SEO services cover structured data implementation as part of a full crawlability and indexing audit.</p>\n<h3>ImageObject Schema</h3>\n<p>ImageObject from Schema.org allows you to describe an image precisely: its URL, dimensions, caption, creator, licensing information, and content context. This is particularly useful for editorial content, photographic portfolios, and any page where image authorship or licensing matters. It also reinforces entity clarity for Google's knowledge systems, helping the search engine connect your images to the topics and entities they illustrate.</p>\n<p>json</p>\n<p>{</p>\n<p>\"@context\": \"https://schema.org\",</p>\n<p>\"@type\": \"ImageObject\",</p>\n<p>\"url\": \"https://example.com/images/sourdough-bread.webp\",</p>\n<p>\"name\": \"Homemade Sourdough Bread\",</p>\n<p>\"description\": \"Freshly baked sourdough loaf on a wooden board, golden crust\",</p>\n<p>\"width\": \"1200\",</p>\n<p>\"height\": \"800\",</p>\n<p>\"encodingFormat\": \"image/webp\"</p>\n<p>}</p>\n<h3>Recipe, Product, and Article Image Markup</h3>\n<p>Different page types use image markup in different ways, and each has its own eligibility for rich results:</p>\n<ul>\n<li><strong>Product pages</strong> use Product schema with an image property pointing to a clean, accessible image URL. Google uses this for Shopping panels, image search rich results, and Google Lens product matching. Minimum recommended width: 1200px.</li>\n<li><strong>Recipe pages</strong> use the Recipe schema with an image property and, optionally, step-by-step images. Recipe results in Google Images are among the most click-rich formats available.</li>\n<li><strong>Article and blog pages</strong> use the Article or BlogPosting schema, with an image property that references the hero image. This actually supports Top Stories eligibility, and it helps Google sort out the editorial relationship between your wording and the visuals, too. For each type, make sure the image URL in the schema matches the image shown on the page. When there’s a mismatch between what the schema says and what people can see, it becomes a common validation complication that shows up in Google Search Console.</li>\n</ul>\n<h2>Core Web Vitals and Images</h2>\n<p>Image handling is often one of the quickest and highest-impact levers for improving Core Web Vitals scores. And compared with JavaScript tweaks or server response time adjustments, image improvements are usually more straightforward: compress, resize, preload, and declare the dimensions. The result is not just theoretical; you usually get measurable gains, like better LCP, reduced CLS, plus stronger page experience signals that then flow directly into Google’s ranking logic. Website speed optimization covers full Core Web Vitals audits and implementation.</p>\n<h3>LCP: Largest Contentful Paint and Hero Images</h3>\n<p>The hero image, the large banner or featured visual at the top of most pages, is the Largest Contentful Paint element on the majority of websites. That means it is the image Google uses when measuring your LCP score.</p>\n<p>Practical fixes include:</p>\n<ul>\n<li><strong>Preload the LCP image</strong> in the &lt;head&gt; using &lt;link rel=\"preload\" as=\"image\"&gt;</li>\n<li><strong>Add </strong><strong>fetchpriority=\"high\"</strong> to the LCP image element to signal browser priority</li>\n<li><strong>Compress and convert</strong> the hero image to AVIF or WebP</li>\n<li><strong>Avoid oversized banners</strong>; a 3000px image displayed at 1200px wastes download time</li>\n<li><strong>Use the correct declared dimensions</strong> in the HTML to avoid layout shifts</li>\n</ul>\n<p>A well-optimized hero image can reduce LCP by one to two seconds on mobile, a difference that visibly changes user experience and measurably affects ranking.</p>\n<h3>CLS: Layout Shift from Unspecified Image Dimensions</h3>\n<p>Cumulative Layout Shift measures how much the page layout moves as content loads. Images without declared width and height attributes are one of the top contributors to high CLS scores. When the browser doesn’t know an image's size before the image downloads, it cannot lock in the proper space, so the text and other elements slide around as the image shows up.</p>\n<p>The fix is simple: always include width and height attributes on every &lt;img&gt; tag:</p>\n<p>html</p>\n<p>&lt;img src=\"product.webp\" alt=\"...\" width=\"800\" height=\"600\" loading=\"lazy\"&gt;</p>\n<p>This instruction tells the browser to set aside the exact needed area, so you don’t get that layout shifting effect when the image loads in.</p>\n<h3>Lazy Loading Best Practices</h3>\n<p>Lazy loading, on the other hand, postpones the image fetch until the user scrolls past it, which reduces the initial page weight and makes the above-the-fold content feel faster. Still, it has to be used selectively, not everywhere, or it can become a problem.</p>\n<ul>\n<li><strong>Never lazy-load hero images or LCP elements.</strong> Doing so delays the most critical visual on the page and directly inflates LCP scores, one of the most common performance mistakes in 2026 audits.</li>\n<li><strong>Do lazy-load everything below the fold.</strong> Any image the user cannot see on initial page load is a good candidate: loading=\"lazy\" in the &lt;img&gt; tag handles this natively in all modern browsers.</li>\n</ul>\n<h2>Image Sitemaps</h2>\n<p>Googlebot discovers most images by crawling your HTML. However, some images are loaded dynamically via JavaScript, hosted on CDN subdomains, or embedded in pages that are not well-linked internally. In those situations, normal crawling may miss them entirely, meaning those images never get indexed and never appear in search results.</p>\n<p>An image sitemap kinda bridges that gap. It tells Google, very directly, about images it might not select, and it gives each image a clear route toward indexing.</p>\n<h3>When Image Sitemaps Matter</h3>\n<p>Image sitemaps are especially useful for:</p>\n<ul>\n<li><strong>E-Commerce product catalogs</strong> thousands of product images across variant pages</li>\n<li><strong>JavaScript-rendered image galleries</strong> are loaded by scripts that Googlebot may not execute</li>\n<li><strong>Large media websites or portfolios</strong> have high image volume, with many pages not deeply linked</li>\n<li><strong>Images on pages with thin internal link equity</strong>, new pages, or orphan content</li>\n<li><strong>CDN-hosted images</strong> on subdomains not obviously associated with your main domain</li>\n</ul>\n<h3>How to Create and Submit an Image Sitemap</h3>\n<p>You can either tuck image-specific markup into the XML sitemap you already have, or make a separate image sitemap file for it. WordPress folks can usually handle this via plugins like Yoast SEO or Rank Math; they also cover image sitemap generation. For custom CMS setups, image sitemaps are generated programmatically directly from your content database.</p>\n<p>Once you create the sitemap, submit it to Google Search Console under the Sitemaps section. Then keep an eye on the Images tab in the Coverage report regularly to spot pictures that are found but not indexed, and address any issues.</p>\n<h2>Image SEO for WooCommerce and eCommerce</h2>\n<p>Product images are among the highest-stakes images on the web. They influence whether a potential customer clicks, whether Google serves your product in a Shopping panel, and whether a Google Lens user recognizes your item from a camera-based search. Poor image SEO on product pages not only hurts organic rankings; it also directly reduces conversions. For store owners, this process works best when combined with a complete <strong><a href=\"https://www.w3era.com/blog/seo/woocommerce-seo-complete-guide/\">WooCommerce SEO Complete Guide</a></strong> covering product pages, category optimization, technical SEO, and structured data implementation.</p>\n<h3>Product Image File Names and Alt Text</h3>\n<p>Every product image file name should describe the product specifically: type, color, model, material, and angle where relevant. For example:</p>\n<ul>\n<li>leather-brown-chelsea-boot-mens-side-view.webp</li>\n<li>organic-cotton-white-t-shirt-crew-neck-front.webp</li>\n<li>stainless-steel-french-press-600ml-matte-black.webp</li>\n</ul>\n<p>Alt text follows the same logic. Use the product name, its distinguishing attributes, and the view type:</p>\n<p>alt=\"Matte black stainless steel French press, 600ml capacity, front view.\"</p>\n<h3>Product Schema and Image Markup</h3>\n<p>Product schema connects your product images to Google's Shopping and Lens systems. Include the image property with a high-resolution URL (1200px+ width), alongside name, brand, offers (with price and availability), and SKU or GTIN. Ensure these values match what is visible on the page schema, as conflicts with visible content can trigger rich result penalties in Search Console.</p>\n<h3>Image Speed for Product Pages</h3>\n<p>Product pages kind of end up with a lot of images anyway: main photos, zoom-enabled high-res versions, multiple-angle shots, and thumbnail galleries. If there isn't any real performance plan, that whole stack can push LCP past what people consider acceptable, plus it can bloat mobile page weight, sometimes a lot more than expected.</p>\n<p>Some practical moves are: serve thumbnails at the display size (not some giant, oversized thing), lazy-load the gallery images below the main product view, use a CDN that supports automatic format conversion, and keep auditing the pages in PageSpeed Insights regularly. It helps catch regressions before they become obvious.</p>\n<h3>Visual Search for eCommerce Discovery</h3>\n<p>For Google Lens shoppers actively looking for products, the images have to look crisp, high-resolution, and clearly distinct from the rest. Go with a contrasting background (white or a neutral tone for most items), photograph from multiple angles, and spread the light evenly so you avoid heavy shadows that hide shape and texture. Each angle provides additional data points for Google’s visual recognition systems, which improves the odds that your product shows up when someone photographs something similar.</p>\n<h2>Image SEO Checklist for 2026</h2>\n<p>Before publishing any page with significant image content, run through this checklist alongside your broader <strong><a href=\"https://www.w3era.com/blog/seo/on-page-seo-checklist/\">On-Page SEO Checklist 2026</a></strong>. It covers the most impactful technical and content-side optimizations, and it works for blogs, landing pages, ecommerce sites, and local business websites alike.</p>\n<table>\n<tbody>\n<tr>\n<td><strong>#</strong></td>\n<td><strong>Checklist Item</strong></td>\n<td><strong>Priority</strong></td>\n</tr>\n<tr>\n<td>1</td>\n<td>Use descriptive, hyphenated file names</td>\n<td>High</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Add meaningful alt text to all content images</td>\n<td>High</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Use alt=\"\" for purely decorative images</td>\n<td>High</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Compress all images before uploading</td>\n<td>High</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Use WebP or AVIF as the primary format</td>\n<td>High</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Fall back to JPEG for photos, PNG only for transparency</td>\n<td>Medium</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Declare width and height attributes on all &lt;img&gt; tags</td>\n<td>High</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Preload the LCP image with fetchpriority=\"high.\"</td>\n<td>High</td>\n</tr>\n<tr>\n<td>9</td>\n<td>Do not lazy-load above-the-fold or hero images</td>\n<td>High</td>\n</tr>\n<tr>\n<td>10</td>\n<td>Use loading=\"lazy\" on all below-the-fold images</td>\n<td>Medium</td>\n</tr>\n<tr>\n<td>11</td>\n<td>Add structured data where relevant (Product, Article, Recipe)</td>\n<td>Medium</td>\n</tr>\n<tr>\n<td>12</td>\n<td>Submit an image sitemap in Google Search Console</td>\n<td>Medium</td>\n</tr>\n<tr>\n<td>13</td>\n<td>Place images near the text content they relate to</td>\n<td>Medium</td>\n</tr>\n<tr>\n<td>14</td>\n<td>Add captions to images where they support understanding</td>\n<td>Low</td>\n</tr>\n<tr>\n<td>15</td>\n<td>Test all key pages in PageSpeed Insights and Lighthouse</td>\n<td>Ongoing</td>\n</tr>\n</tbody>\n</table>\n<h2>Common Image SEO Mistakes to Avoid</h2>\n<p>Even teams that understand image SEO in theory make consistent errors in practice. Most of these mistakes are fixable quickly, but left unaddressed, they silently drag down performance, rankings, and user experience month after month.</p>\n<p>The good news is that identifying these problems is straightforward using Google Search Console, PageSpeed Insights, and a basic image SEO audit.</p>\n<h3>Uploading Huge Images Without Compression</h3>\n<p>Uploading a 4MB JPEG because \"it looks great in Photoshop\" is one of the most common and most damaging image mistakes. A single unoptimized hero image can push Largest Contentful Paint past four seconds on mobile, automatically placing the page in Google's \"poor\" performance category. Run every image through a compression tool before upload, and set upload size limits in your CMS where possible.</p>\n<h3>Stuffing Keywords Into Alt Text</h3>\n<p>Alt text like alt=\"buy cheap blue running shoes best running shoes for men running shoes sale\" does not help anyone, not screen reader users, not Google, and not rankings. Google's systems are sophisticated enough to identify keyword stuffing as a low-quality signal. It also makes your page less accessible, which runs counter to E-E-A-T standards. Write alt text that a sighted person would use to describe the image to someone who cannot see it.</p>\n<h3>Using the Same Image Across Many Pages Without Context</h3>\n<p>Reusing a single generic stock photo across ten different product or service pages creates weak, repetitive visual signals. Google uses surrounding content, headings, captions, and page context to understand what an image means on a specific page. An image that appears on many pages without a unique context contributes less to each page's relevance than an image with a specific caption, nearby heading, and relevant surrounding text.</p>\n<h3>Ignoring Mobile Image Performance</h3>\n<p>Google uses mobile-first indexing; it crawls and evaluates your site based on its mobile version. Serving the same oversized desktop image on a 375px-wide phone screen wastes bandwidth, slows loading, and degrades the experience for most users on most websites. Use srcset and sizes to serve appropriately scaled images, and always verify mobile performance separately in PageSpeed Insights.</p>\n<h3>Forgetting Image Indexing Checks</h3>\n<p>It is entirely possible to have hundreds of images on your website that Google has never indexed. JavaScript rendering delays, blocked image directories in robots.txt, and thin internal link equity all prevent images from appearing in search. Check Google Search Console's Coverage and Index Status reports regularly, filter by image type, and investigate any indexing gaps in your most important visual content.</p>\n<h2>Expert Tips for Better Google Image Visibility</h2>\n<p>Beyond the technical checklist, a few strategic habits set sites with strong image search visibility apart from those that are technically compliant yet still fail to capture much visual traffic.</p>\n<p>These are the patterns that tend to separate good image SEO from great image SEO.</p>\n<h3>Match Images With Search Intent</h3>\n<p>An ecommerce product page attracts people with commercial intent who are ready to compare and buy. A how-to blog attracts people with informational intent who want to learn. The images you choose should reflect that intent. Product photography works on product pages. Step-by-step diagrams work in tutorials. Infographics work in research-type content. Using the wrong image type for the intent signals misalignment between what you are offering and what the searcher needs.</p>\n<h3>Use Original Images When Possible</h3>\n<p>Stock photography is not inherently bad, but original photography is better. Google's AI systems evaluate image authenticity as a quality signal. Original, specific, real-world photos carry stronger E-E-A-T signals than generic stock images that appear across thousands of websites. Even simple original visuals like branded screenshots, team photos, hand-drawn diagrams, or custom infographics are more valuable than widely used stock images.</p>\n<h3>Add Context Around Every Important Image</h3>\n<p>An image dropped into a page with no heading above it, no caption, and no relevant surrounding paragraph is difficult for any search engine to interpret, even with good alt text. For every image that matters to your content strategy, ensure there is:</p>\n<ul>\n<li>A relevant &lt;h2&gt; or &lt;h3&gt; heading nearby</li>\n<li>At least one paragraph of related text near the image</li>\n<li>A short, informative caption where appropriate</li>\n<li>Accurate structured data that confirms the image's subject</li>\n</ul>\n<p>This contextual layering reinforces entity clarity and semantic relevance, both of which are essential principles covered in a complete <strong><a href=\"https://www.w3era.com/blog/seo/complete-guide-to-on-page-seo/\">On-Page SEO Guide</a></strong>.</p>\n<h3>Track Image Performance in Google Search Console</h3>\n<p>Most teams monitor their text-based keyword rankings but never look at image search data. Google Search Console shows image impressions, clicks, click-through rate, and average position separately from web search data. Filter by \"Search type: Image\" to see which images are driving traffic, which are gaining impressions without clicks (a signal that titles or alt text may need work), and which pages are being indexed for image search at all. This data makes it possible to optimize what is already working and fix what is not.</p>\n<p><strong>People Also Read: <a href=\"https://www.w3era.com/blog/seo/video-seo-optimization-guide/\">Video SEO Guide 2026</a></strong></p>\n<h2>Conclusion</h2>\n<p>Image optimization is one of the highest-return, lowest-competition areas covered under professional <strong><a href=\"https://www.w3era.com/seo/services/on-page-seo/\">on-page seo services</a></strong> in 2026. It improves Google Images visibility, strengthens Core Web Vitals, supports accessibility, and positions your content for visual search and AI summaries all at once. The steps in this guide are actionable whether you run a blog, an online store, or a local business website. For a broader publishing workflow, combine these image optimization practices with a <strong><a href=\"https://www.w3era.com/blog/seo/blog-post-seo-checklist/\">complete blog SEO checklist</a></strong> before every new article goes live. The team at W3Era helps businesses turn image SEO into measurable search growth to get a structured audit of your site's image health today.</p>",
+  "summary": "Image optimization helps your website rank higher in Google Images, appear in Google Lens results, load faster on mobile, and score better on Core Web Vitals. In 2026, strong image SEO means compressing files, using mode",
+  "is_favourite": false,
+  "canonical_url": "https://www.w3era.com/blog/seo/image-seo-optimization-guide/",
+  "seo_meta": {
+    "slug": "blog/seo/image-seo-optimization-guide",
+    "title": "Image SEO 2026: Optimize Images for Google Search | W3era",
+    "description": "Learn image SEO for 2026 with tips on alt text, WebP, image compression, structured data, and Google Images ranking optimization.",
+    "authors": "Vikash Bharia",
+    "hreflang": "x-default",
+    "openGraph": {
+      "type": "article",
+      "title": "Image SEO 2026: Optimize Images for Google Search | W3era",
+      "description": "Learn image SEO for 2026 with tips on alt text, WebP, image compression, structured data, and Google Images ranking optimization.",
+      "authors": [
+        "Vikash Bharia"
+      ],
+      "publishedTime": "2026-05-27T15:07:19"
+    },
+    "robots": {
+      "index": false,
+      "follow": false
+    },
+    "blog": {
+      "id": 1365,
+      "page": "blog",
+      "image": "https://www.w3era.com/media/images/Image-SEO-2026-How-to-Optimize-Images-for-Google-Search.webp",
+      "created_at": "2026-05-27T13:41:42.710627"
+    },
+    "scripts": [
+      {
+        "type": "application/ld+json",
+        "content": {
+          "@graph": [
+            {
+              "@type": "BlogPosting",
+              "author": {
+                "name": "Vikash Bharia",
+                "@type": "Person",
+                "image": {
+                  "@id": "https://www.w3era.com/media/Author/vikash-bharia-department-head.webp",
+                  "@type": "ImageObject",
+                  "inLanguage": "en-US",
+                  "description": "As the W3era Head of Digital Marketing, Vikash Bharia oversees a multinational team of more than 150 marketing experts and has delivered more than 10,000 campaigns across industries with success. Vikash comes with a background in paid and organic channels, which enables him to develop and execute integrated campaigns that yield awareness, engagement, and return on investment. Vikash is defined by futuristically inclined leadership and is strongly results-driven."
+                }
+              },
+              "@context": "https://schema.org",
+              "headline": "Image SEO 2026: Optimize Images for Google Search | W3era",
+              "publisher": {
+                "logo": {
+                  "url": "https://www.w3era.com/_next/image/?url=%2Fimages%2Flogo.png&w=256&q=75",
+                  "@type": "ImageObject"
+                },
+                "name": "W3era",
+                "@type": "Organization"
+              },
+              "dateModified": "2026-05-27",
+              "datePublished": "2026-05-27",
+              "mainEntityOfPage": {
+                "@id": "https://www.w3era.com/blog/seo/image-seo-optimization-guide/",
+                "@type": "WebPage"
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "name": "Does alt text help images rank on Google?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Yes. Googlebot reads alt text as the primary description of an image, using it alongside file names, captions, and structured data to judge relevance. Descriptive, accurate alt text improves image search visibility. Just keep it natural and avoid keyword stuffing.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What is image SEO?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Image SEO is the practice of optimizing images so search engines can discover, understand, and rank them. It covers descriptive filenames, alt text, compression, modern formats like WebP and AVIF, structured data, and sitemaps, improving visibility across Google Images, Google Lens, and standard search results.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How do I optimize images for Google Images?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Use descriptive, hyphenated file names and meaningful alt text, then compress images and serve them in WebP or AVIF format. Submit an image sitemap, place visuals near relevant content, and add Product schema for ecommerce images to unlock rich results and Google Lens visibility.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What is the best image format for SEO in 2026?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>AVIF gives the best compression (up to 50% smaller than JPEG), while WebP is the safest default with 96%+ browser support. Use JPEG as a photo fallback, PNG only when transparency is needed, and SVG for logos and icons.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How does image optimization improve page speed?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Unoptimized images are typically the heaviest files on a page, slowing Largest Contentful Paint. Compressing images, switching to WebP or AVIF, and serving correctly sized files via srcset can cut LCP by one to two seconds on mobile, directly strengthening Core Web Vitals scores.</p>",
+                    "@type": "Answer"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

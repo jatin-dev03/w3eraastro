@@ -1,0 +1,90 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SiteHeader from '../../components/layout/SiteHeader.astro';
+import SiteFooter from '../../components/layout/SiteFooter.astro';
+import '../../components/shared/pages/SeoServicesRedesign/seoServices.css';
+import SeoServicesHero from '../../components/shared/pages/SeoServicesRedesign/SeoServicesHero';
+import SeoServicesTrustBar from '../../components/shared/pages/SeoServicesRedesign/SeoServicesTrustBar';
+import SeoCoreServicesSection from '../../components/shared/pages/SeoServicesRedesign/SeoCoreServicesSection';
+import WrankerShowcaseV2 from '../../features/home/components/WrankerShowcaseSection';
+import SeoMethodologyAndProof from '../../components/shared/pages/SeoServicesRedesign/SeoMethodologyAndProof';
+import SeoPricingAndCoverage from '../../components/shared/pages/SeoServicesRedesign/SeoPricingAndCoverage';
+import SeoKnowledgeFaqAndCta from '../../components/shared/pages/SeoServicesRedesign/SeoKnowledgeFaqAndCta';
+import { getServiceBySlug } from '../../features/services/data-access/service-readers';
+
+const service = getServiceBySlug('seo/services');
+const data = service?.data;
+const coreServicesData = data?.service_type?.find(
+  (item: any) => item?.servicetype_formate === 'formate1'
+);
+const methodologyData = data?.service_type?.find(
+  (item: any) => item?.servicetype_formate === 'formate2'
+);
+const whyW3eraData = Array.isArray(data?.service_card3)
+  ? data.service_card3.find((item: any) => item?.card_formate === 'formate3')
+  : undefined;
+const industriesData = Array.isArray(data?.service_card3)
+  ? data.service_card3.find((item: any) => item?.card_formate === 'formate2')
+  : undefined;
+const caseStudiesData = Array.isArray(data?.CaseStudies)
+  ? data.CaseStudies[0]
+  : data?.CaseStudies;
+const pricingPackages = Array.isArray(data?.pricing_packages)
+  ? data.pricing_packages
+  : [];
+---
+<BaseLayout
+  title={service?.meta?.title || 'Global SEO Services & Organic Search Growth Solutions | W3era'}
+  description={service?.meta?.description}
+  meta={service?.meta}
+  bodyClass="w3-v2-root"
+>
+  <SiteHeader />
+  <main id="main-content">
+    {service && (
+      <div class="w3-seo-root">
+        <SeoServicesHero
+          client:load
+          title={data?.title}
+          description={data?.description}
+          highlightTitle={data?.highlight_title}
+          highlightSubtitle={data?.highlight_subtitle}
+          callHref={data?.link_url || 'tel:+91-7073197281'}
+          callText={data?.link_text || 'Call Us Now'}
+        />
+        <SeoServicesTrustBar brands={data?.clients?.card} />
+        <SeoCoreServicesSection
+          client:visible
+          sectionTitle={coreServicesData?.title}
+          sectionSubtitle={coreServicesData?.description}
+          apiCards={coreServicesData?.card}
+        />
+        <WrankerShowcaseV2 client:visible />
+        <SeoMethodologyAndProof
+          client:visible
+          methodologyData={methodologyData}
+          whyW3eraData={whyW3eraData}
+          caseStudiesData={caseStudiesData}
+          clientsSayData={data?.clients_say}
+          videoContentData={data?.videocontent}
+        />
+        <SeoPricingAndCoverage
+          client:visible
+          pricingPackages={pricingPackages}
+          industriesData={industriesData}
+          locations={service.locations ?? []}
+        />
+        <SeoKnowledgeFaqAndCta
+          client:visible
+          contentSection1={data?.contentsection1}
+          contentSection2={data?.contentsection2}
+          quicklinks={service.quicklinks}
+          tags={data?.tags}
+          faqData={data?.service_packages_faq}
+          blogPosts={data?.blog}
+        />
+      </div>
+    )}
+  </main>
+  <SiteFooter />
+</BaseLayout>

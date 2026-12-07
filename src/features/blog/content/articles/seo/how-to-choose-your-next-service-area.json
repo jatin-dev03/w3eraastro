@@ -1,0 +1,289 @@
+{
+  "id": 1636,
+  "page": "blog",
+  "slug_link": "how-to-choose-your-next-service-area",
+  "tag": {},
+  "image": "https://www.w3era.com/media/images/how-to-choose-your-next-service-area.webp",
+  "image_alt": "How to Choose a Service Area for Your Business",
+  "excel_upload": null,
+  "title": "How to Choose Your Next Service Area Using Search Demand and Booked Jobs",
+  "blog_date": "2026-11-25",
+  "faq_title": "Frequently asked questions",
+  "category": "SEO",
+  "category_slug": "seo",
+  "reading_time": 10,
+  "tag_blogs": [
+    {
+      "id": 752,
+      "title": "Voice Search Optimisation: How UK Businesses Can Get Found When Customers Search by Voice",
+      "category": {
+        "id": 26,
+        "name": "Local Seo",
+        "category_slug": "local-seo",
+        "description": "<h1>Local SEO Blog: Dominate Your Local Market</h1>\r\n\r\n<p>Targeting customers in a specific region? Our Local SEO blog shares everything from Google Business Profile optimization to citation building and local link strategies. Learn how to rank for &ldquo;near me&rdquo; searches, improve map pack visibility, and turn local traffic into loyal customers.</p>",
+        "news_description": ""
+      },
+      "slug_link": "voice-search-optimisation-guide-for-uk-businesses",
+      "blog_date": "2026-11-24",
+      "image": "https://www.w3era.com/media/images/Voice_Search_Optimisation_-_How_UK_Businesses_Can_Get_Found_When_Customers_Searc_Khs96TL.webp",
+      "image_alt": "Voice Search Optimisation: How UK Businesses Can Get Found When Customers Search by Voice",
+      "summary": ""
+    },
+    {
+      "id": 833,
+      "title": "Google Clarifies AEO & GEO for AI Search: You Need to Know Everything",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-clarifies-aeo-and-geo-ai-search-era",
+      "blog_date": "2026-12-04",
+      "image": "https://www.w3era.com/media/images/W3Era-AEO-GEO-AI-Search-Feature-Image.webp",
+      "image_alt": "Google Clarifies AEO & GEO for AI Search",
+      "summary": ""
+    },
+    {
+      "id": 378,
+      "title": "The Future of Search: How AI is Personalizing Search Intent",
+      "category": {
+        "id": 16,
+        "name": "Artificial Intelligence",
+        "category_slug": "artificial-intelligence",
+        "description": "<h1>AI Blog: Transforming Digital Strategy with Intelligence</h1>\r\n\r\n<p>Explore how artificial intelligence is reshaping marketing, development, and automation. From AI chatbots and content generation to predictive analytics and search algorithms, this blog helps you understand and leverage AI for smarter business decisions. Stay updated on cutting-edge tools, ethical AI use, and real-world applications across industries.</p>",
+        "news_description": ""
+      },
+      "slug_link": "future-of-search-how-ai-personalizing-search-intent",
+      "blog_date": "2026-12-03",
+      "image": "https://www.w3era.com/media/images/ai_personalized_search_original_feature_1024x462.webp",
+      "image_alt": "The Future of Search: How AI is Personalizing Search Intent",
+      "summary": "The future of search is AI-driven, focusing on personalized, intuitive results that anticipate user needs while addressing ethical concerns like privacy and bias. Businesses must adapt by prioritizing user-centric content, transparency, and ethical AI practices to stay competitive in this evolving landscape."
+    },
+    {
+      "id": 1277,
+      "title": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "forum-posting-sites-list",
+      "blog_date": "2026-11-28",
+      "image": "https://www.w3era.com/media/images/Forum_Posting_Sites_List_for_SEO_2027_High-Authority_Forum_Submission_Sites_1.webp",
+      "image_alt": "Forum Posting Sites List for SEO (2027): High-Authority Forum Submission Sites",
+      "summary": ""
+    }
+  ],
+  "blog_author": {
+    "name": "Ashwini Rao",
+    "slug": "ashwini-rao",
+    "designation": "SEO Expert",
+    "profile_image": "https://www.w3era.com/media/Author/ashwini-rao-seo-head.webp",
+    "description": "<div>Ashwini Rao possesses extensive experience as an SEO Expert at W3era. She can provide sustainable organic growth through the accurate execution of technical SEO skills in association with content optimization techniques. Ashwini is highly educated and always stays abreast with the dominant algorithmic updates of search engines and trend forecasts, thereby being able to provide clients with intelligent, objective-oriented solutions based on the ever-changing world of digital marketing.</div>"
+  },
+  "recent_news": [
+    {
+      "id": 1604,
+      "title": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "category": {
+        "id": 21,
+        "name": "Digital Marketing",
+        "category_slug": "digital-marketing",
+        "description": null,
+        "news_description": null
+      },
+      "slug_link": "dpdp-act-2026",
+      "blog_date": "2026-09-26",
+      "image": "https://www.w3era.com/media/images/How-Indias-New-Data-Privacy-Rules-Are-Changing-Digital-Marketing.jpg?format=webp&quality=40",
+      "image_alt": "DPDP Act 2026: How India’s New Data Privacy Rules Are Changing Digital Marketing",
+      "summary": ""
+    },
+    {
+      "id": 1511,
+      "title": "Google Adds New FAQ Section to AI Max Help Document, And Quietly Removes API Warning",
+      "category": {
+        "id": 23,
+        "name": "Google Updates",
+        "category_slug": "google-updates",
+        "description": "<h1>Stay Ahead with the Latest Google Algorithm Updates</h1>\r\n\r\n<p>Google constantly refines its search algorithm to deliver more relevant and trustworthy results&mdash;impacting everything from rankings to visibility. In this blog category, we break down every major Google update, from core algorithm changes to spam filters and helpful content rollouts. Whether you&rsquo;re an SEO expert or a business owner, understanding these updates helps you adapt faster, avoid penalties, and maintain your competitive edge. Learn how each change affects site performance, what actions to take, and how to future-proof your SEO strategy in a rapidly evolving search landscape.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-ai-max-faq-update",
+      "blog_date": "2026-07-09",
+      "image": "https://www.w3era.com/media/images/google-ai-max-faq-update.webp",
+      "image_alt": "Google AI Max FAQ Update",
+      "summary": ""
+    },
+    {
+      "id": 1506,
+      "title": "Google Search Console Now Lets Creators Track Instagram, TikTok, X, and YouTube Performance",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-search-console-social-performance",
+      "blog_date": "2026-07-08",
+      "image": "https://www.w3era.com/media/images/google-search-console-social-performance.webp",
+      "image_alt": "Google Search Console Social Performance",
+      "summary": ""
+    },
+    {
+      "id": 1501,
+      "title": "Google Confirms It Does Not Use llms-author.txt or Content-Signal Headers",
+      "category": {
+        "id": 9,
+        "name": "SEO",
+        "category_slug": "seo",
+        "description": "<p>&nbsp;</p>\r\n\r\n<h1>Comprehensive SEO Insights and Strategies</h1>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>&nbsp;</p>\r\n\r\n<p>Maximize your website&rsquo;s visibility and ranking with W3era&rsquo;s&nbsp;<strong>SEO</strong>&nbsp;blog category. Stay ahead of the curve and learn the latest strategies and techniques for driving organic traffic, improving your search engine ranking, and generating leads.</p>\r\n\r\n<p>From keyword research and on-page optimization, to link building and technical SEO, you&rsquo;ll find everything you need to know to succeed in today&rsquo;s competitive online environment. Whether you&rsquo;re a beginner or an advanced user, our blog provides the insights, tools, and analysis you need to take your SEO to the next level.</p>",
+        "news_description": "<h1>Latest SEO News &amp; Updates&nbsp;</h1>"
+      },
+      "slug_link": "google-lcp-fixes",
+      "blog_date": "2026-07-07",
+      "image": "https://www.w3era.com/media/images/google-lcp-fixes.webp",
+      "image_alt": "Google LCP Fixes",
+      "summary": ""
+    },
+    {
+      "id": 1490,
+      "title": "Google Business Profile Review Penalties Are Now Additive  Repeat Violations, Double the Restriction",
+      "category": {
+        "id": 26,
+        "name": "Local Seo",
+        "category_slug": "local-seo",
+        "description": "<h1>Local SEO Blog: Dominate Your Local Market</h1>\r\n\r\n<p>Targeting customers in a specific region? Our Local SEO blog shares everything from Google Business Profile optimization to citation building and local link strategies. Learn how to rank for &ldquo;near me&rdquo; searches, improve map pack visibility, and turn local traffic into loyal customers.</p>",
+        "news_description": ""
+      },
+      "slug_link": "google-business-profile-review-penalties",
+      "blog_date": "2026-07-04",
+      "image": "https://www.w3era.com/media/images/google-business-profile-review-penalties.webp",
+      "image_alt": "google-business-profile-review-penalties",
+      "summary": ""
+    }
+  ],
+  "blog_faq": [
+    {
+      "faq_title": "Can I test a new service area before creating a city page?",
+      "faq_description": "<p>Yes. Once you can serve customers there, explain your coverage on the relevant service page and track enquiries by job-site ZIP code. Consider a dedicated page when there is enough demand and you have useful details to share, such as which services are available, when customers can book and examples of work completed in the area.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "What if I have no booking data for a nearby city?",
+      "faq_description": "<p>Start with past calls and quote requests. Check whether people search for your service in that area. If the route fits your schedule, open a few appointment slots and record qualified enquiries, completed jobs, direct costs and crew hours from day one.</p>",
+      "faq_publish": true
+    },
+    {
+      "faq_title": "How long should I test a new area?",
+      "faq_description": "<p>Allow time for customers to request quotes, book and have the work completed. Set the review date around your usual booking cycle. If one unusually large job accounts for most of the earnings, collect more results before committing extra crew time.</p>",
+      "faq_publish": true
+    }
+  ],
+  "body": "<p>A plumber gets more calls from one nearby city and completes more jobs in another. When the owner checks the first city’s calls, many are for work the crew rarely accepts. The longer drive can also leave a technician with time for one fewer job that day.</p>\n<p>If you’re choosing where to expand, start with one service. Compare what people search for, how many jobs you complete and what those jobs earn after travel and direct costs. Then pick one area to test with a few appointment slots.</p>\n<h2>How do you choose your next service area?</h2>\n<p>Choose one service and shortlist nearby cities or groups of ZIP codes your crew can reach reliably. Compare search demand, qualified enquiries, completed jobs and earnings per crew hour after direct costs. Test one area with limited appointments. Expand when you meet your job and earnings targets and can still serve existing customers on time.</p>\n<div class=\"keyTakeWay\" style=\"margin-top: 30px;\">\n<p><span style=\"font-size:16px;\"><strong>Key Takeaways</strong></span></p>\n<ul>\n<li>Compare one service across two or three areas your crew can reach at the times you plan to offer.</li>\n<li>Use search data to gauge interest and job-site ZIP codes to see where enquiries and completed jobs come from.</li>\n<li>Compare earnings per crew hour after direct costs. Count time spent travelling.</li>\n<li>Set a review date, a minimum number of completed jobs, and an earnings target before opening extra slots.</li>\n</ul>\n</div>\n<h2>1. Start with the service you want to grow</h2>\n<p>Choose a service your team delivers well and has room to take on. A <a href=\"https://www.w3era.com/seo/services/san-diego/\"><strong>San Diego plumbing company</strong></a>, for example, might want more scheduled water heater replacements. That gives the owner a clear set of searches, enquiries, and jobs to compare.</p>\n<p>Shortlist two or three areas within a workable drive of your base. Use ZIP codes from past jobs to see where your team has already worked. Check the route at the times you plan to offer appointments. A trip that fits in the morning could leave too little time for another job in the afternoon.</p>\n<p>Write down what makes an enquiry a good fit. For the plumbing company, that means a water heater replacement in a ZIP code it serves, a job type the crew handles, and a timeframe it can meet. Apply the same criteria in each area.</p>\n<h2>2. Check what people search for in each area</h2>\n<p>Start with terms people might use when they’re ready to request a quote, such as water heater replacement in La Mesa or water heater installation in Chula Vista. A search like why is my water heater leaking tells you what problem a customer has. It gives you less evidence that they’re ready to book a replacement.</p>\n<table>\n<tbody>\n<tr>\n<td><strong>Source</strong></td>\n<td><strong>What to check</strong></td>\n<td><strong>What it tells you</strong></td>\n</tr>\n<tr>\n<td>Google Search Console</td>\n<td>Queries that name the service and a candidate city, plus the pages that appear for those queries</td>\n<td>Where your site already has visibility for relevant searches</td>\n</tr>\n<tr>\n<td>Keyword research and search results</td>\n<td>Demand estimates and the types of results Google shows</td>\n<td>Whether people appear to be looking for a provider, researching prices or trying a repair themselves</td>\n</tr>\n<tr>\n<td>Calls, forms and quotes</td>\n<td>The job-site ZIP code, requested service and outcome</td>\n<td>Where people ask for work you can take on</td>\n</tr>\n</tbody>\n</table>\n<p>A city name in a Search Console query tells you which area the search mentions. Use the job-site ZIP code from the enquiry or booking record to identify where the work would take place. If both sources have little data, treat demand as uncertain and keep the first test small.</p>\n<h2>3. Compare enquiries with the jobs you completed</h2>\n<p>Use the same period for each area. Start with the last 90 days if you have enough records. For seasonal work, check the same period last year as well. Keep records with missing job-site ZIP codes in a separate group.</p>\n<p>For each area, record the number of qualified enquiries, bookings and completed jobs. Then calculate what the completed jobs earned after direct costs, such as labour, materials and travel. Divide that amount by the total crew hours, including driving and any return visits. If two technicians each spend three hours on a job, count six crew hours.</p>\n<p>If plenty of enquiries qualify but few turn into bookings, review the quotes that went nowhere. Slow replies, limited appointment slots and a price outside the customer’s budget each call for a different fix.</p>\n<h2>4. Choose one area to test</h2>\n<p>Imagine a San Diego plumbing company comparing three areas for scheduled water heater replacements. The figures are illustrative.</p>\n<table>\n<tbody>\n<tr>\n<td><strong>Area</strong></td>\n<td><strong>Estimated search demand</strong></td>\n<td><strong>Qualified enquiries</strong></td>\n<td><strong>Booked jobs</strong></td>\n<td><strong>Completed jobs</strong></td>\n<td><strong>Average completed job value</strong></td>\n<td><strong>Typical one-way drive</strong></td>\n</tr>\n<tr>\n<td>La Mesa</td>\n<td>Moderate</td>\n<td>22</td>\n<td>12</td>\n<td>11</td>\n<td>$1,850</td>\n<td>20 minutes</td>\n</tr>\n<tr>\n<td>Chula Vista</td>\n<td>Higher</td>\n<td>32</td>\n<td>9</td>\n<td>8</td>\n<td>$1,750</td>\n<td>35 minutes</td>\n</tr>\n<tr>\n<td>El Cajon</td>\n<td>Lower</td>\n<td>14</td>\n<td>7</td>\n<td>6</td>\n<td>$2,100</td>\n<td>30 minutes</td>\n</tr>\n</tbody>\n</table>\n<p><strong>La Mesa is the first area to check.</strong> It produced the most completed jobs and had the shortest typical drive. The owner can then compare what each area earns for the crew time it takes.</p>\n<ul>\n<li><strong>La Mesa:</strong> A $1,850 job with $1,250 in direct costs leaves $600. Across five crew hours, including travel, that’s <strong>$120 per crew hour</strong>.</li>\n<li><strong>Chula Vista:</strong> A $1,750 job with $1,200 in direct costs leaves $550. Across six crew hours, that’s <strong>about $92 per crew hour</strong>.</li>\n<li><strong>El Cajon:</strong> A $2,100 job with $1,450 in direct costs leaves $650. Across six crew hours, that’s <strong>about $108 per crew hour</strong>.</li>\n</ul>\n<p>Say the owner sets a test target of <strong>six completed jobs at $115 or more per crew hour</strong>. La Mesa is the strongest first choice on these figures. It has the best record of completed work and is the only area above the earnings target in this comparison. Before assigning slots, the owner should check the drive at the planned appointment times and make sure the crew can still cover existing bookings.</p>\n<h2>5. Run a small test before you expand</h2>\n<p>Pick one service, one area, and a limited number of appointments. Once you’re ready to serve the area, explain your coverage on the relevant service page. Record the job-site ZIP code when the enquiry comes in and carry it through to the booking record.</p>\n<p>Before the test starts, set a review date, a minimum number of completed jobs, and a minimum amount to earn per crew hour after direct costs. Use similar jobs in your current service area to set those targets. At the review, subtract total direct costs from total revenue for completed test jobs, then divide by total crew hours. Add slots only if the test meets both targets and the crew can still serve existing customers on time.</p>\n<table>\n<tbody>\n<tr>\n<td><strong>What happens during the test</strong></td>\n<td><strong>What to do next</strong></td>\n</tr>\n<tr>\n<td>You meet both targets and existing bookings stay on schedule</td>\n<td>Add a few slots and check that results hold as the workload grows</td>\n</tr>\n<tr>\n<td>Plenty of enquiries qualify, but few book</td>\n<td>Review response times, quote outcomes and appointment availability</td>\n</tr>\n<tr>\n<td>Jobs book, but travel or repeat visits push earnings below target</td>\n<td>Narrow the ZIP codes you cover or group jobs into set days</td>\n</tr>\n<tr>\n<td>Too few jobs come in to judge the area</td>\n<td>Check search visibility and enquiry tracking, then extend the test if you can spare the slots</td>\n</tr>\n</tbody>\n</table>\n<p>If you already operate several branches and need to decide which one to improve first, use our <a href=\"https://www.w3era.com/blog/local-seo/multi-location-seo-for-us-businesses/?utm_source=chatgpt.com\">multi-location SEO audit guide for US businesses</a>.</p>\n<p><strong>Planning to serve a new area?</strong></p>\n<p>Share the service you want to grow, the ZIP codes you cover today, and the areas you’re considering. Our team can help you assess local search demand and identify which area to test first. <a href=\"https://www.w3era.com/seo/services/san-diego/?utm_source=chatgpt.com\">Explore W3era’s SEO services for San Diego businesses</a>.</p>",
+  "summary": "A plumber gets more calls from one nearby city and completes more jobs in another. When the owner checks the first city’s calls, many are for work the crew rarely accepts. The longer drive can also leave a technician wit",
+  "is_favourite": false,
+  "canonical_url": "https://www.w3era.com/blog/seo/how-to-choose-your-next-service-area/",
+  "seo_meta": {
+    "slug": "blog/seo/how-to-choose-your-next-service-area",
+    "title": "How to Choose a Service Area for Your Business | W3era",
+    "description": "Compare search demand, completed jobs and travel costs across nearby cities and ZIP codes. Choose one service area to test before you expand.",
+    "authors": "Ashwini Rao",
+    "hreflang": "x-default",
+    "openGraph": {
+      "type": "article",
+      "title": "How to Choose a Service Area for Your Business | W3era",
+      "description": "Compare search demand, completed jobs and travel costs across nearby cities and ZIP codes. Choose one service area to test before you expand.",
+      "authors": [
+        "Ashwini Rao"
+      ],
+      "publishedTime": "2026-11-25T18:11:47"
+    },
+    "robots": {
+      "index": true,
+      "follow": true
+    },
+    "twitter": {
+      "title": "How to Choose a Service Area for Your Business | W3era",
+      "description": "Compare search demand, completed jobs and travel costs across nearby cities and ZIP codes. Choose one service area to test before you expand."
+    },
+    "blog": {
+      "id": 1636,
+      "page": "blog",
+      "image": "https://www.w3era.com/media/images/how-to-choose-your-next-service-area.webp",
+      "created_at": "2026-11-25T18:13:32.092694"
+    },
+    "scripts": [
+      {
+        "type": "application/ld+json",
+        "content": {
+          "@graph": [
+            {
+              "@type": "BlogPosting",
+              "image": "https://www.w3era.com/media/images/how-to-choose-your-next-service-area.webp",
+              "author": {
+                "name": "Ashwini Rao",
+                "@type": "Person",
+                "image": {
+                  "@id": "https://www.w3era.com/media/Author/ashwini-rao-seo-head.webp",
+                  "@type": "ImageObject",
+                  "inLanguage": "en-US",
+                  "description": "Ashwini Rao possesses extensive experience as an SEO Expert at W3era. She can provide sustainable organic growth through the accurate execution of technical SEO skills in association with content optimization techniques. Ashwini is highly educated and always stays abreast with the dominant algorithmic updates of search engines and trend forecasts, thereby being able to provide clients with intelligent, objective-oriented solutions based on the ever-changing world of digital marketing."
+                }
+              },
+              "@context": "https://schema.org",
+              "headline": "How to Choose a Service Area for Your Business | W3era",
+              "publisher": {
+                "logo": {
+                  "url": "https://www.w3era.com/_next/image/?url=%2Fimages%2Flogo.png&w=256&q=75",
+                  "@type": "ImageObject"
+                },
+                "name": "W3era",
+                "@type": "Organization"
+              },
+              "dateModified": "2026-11-25",
+              "datePublished": "2026-11-25",
+              "mainEntityOfPage": {
+                "@id": "https://www.w3era.com/blog/seo/how-to-choose-your-next-service-area/",
+                "@type": "WebPage"
+              }
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": [
+                {
+                  "name": "Can I test a new service area before creating a city page?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Yes. Once you can serve customers there, explain your coverage on the relevant service page and track enquiries by job-site ZIP code. Consider a dedicated page when there is enough demand and you have useful details to share, such as which services are available, when customers can book and examples of work completed in the area.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "What if I have no booking data for a nearby city?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Start with past calls and quote requests. Check whether people search for your service in that area. If the route fits your schedule, open a few appointment slots and record qualified enquiries, completed jobs, direct costs and crew hours from day one.</p>",
+                    "@type": "Answer"
+                  }
+                },
+                {
+                  "name": "How long should I test a new area?",
+                  "@type": "Question",
+                  "acceptedAnswer": {
+                    "text": "<p>Allow time for customers to request quotes, book and have the work completed. Set the review date around your usual booking cycle. If one unusually large job accounts for most of the earnings, collect more results before committing extra crew time.</p>",
+                    "@type": "Answer"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

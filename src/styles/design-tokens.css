@@ -1,0 +1,53 @@
+:root {
+  --pink: #ef1649;
+  --purple: #151337;
+  --grey: #f5f5f5;
+  --textGrey: #7e8287;
+  --blue: #1090d0;
+  --textPurple: #292751;
+  --lightblue: #f1f8fc;
+  --lightpink: #fef1f4;
+  --homegrey: #535353;
+  --homeblack: #333333;
+  --middleblue: #32bbff;
+  --pinkdarker: #da103f;
+  --bluedarker: #045e8b;
+  --orange: #f24a25;
+  --lightorange: #fde3d8;
+}
+
+.w3-v2-root {
+  --v2-blue: #1090d0;
+  --v2-logo-blue: #1b94d1;
+  --v2-blue-dark: #045e8b;
+  --v2-secondary-blue: #32bbff;
+  --v2-pink: #ef1649;
+  --v2-cta-pink: #da103f;
+  --v2-navy: #100e2e;
+  --v2-navy-2: #151337;
+  --v2-ink: #333333;
+  --v2-ink-secondary: #535353;
+  --v2-ink-muted: #7e8287;
+  --v2-surface-blue: #f1f8fc;
+  --v2-surface-pink: #fef1f4;
+  --v2-border: #e2e8f0;
+  --v2-border-blue: #d6eaf6;
+  --v2-white: #ffffff;
+
+  background-color: var(--v2-white);
+  color: var(--v2-ink);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.w3-v2-root ::selection {
+  background-color: var(--v2-blue);
+  color: var(--v2-white);
+}
+
+.w3-v2-root :focus-visible {
+  outline: 3px solid var(--v2-blue);
+  outline-offset: 2px;
+}
